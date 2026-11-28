@@ -1,5 +1,22 @@
 {
   "status": "success",
-  "totalResults": 0,
-  "results": []
+  "totalResults": 1,
+  "results": [
+    {
+      "title": "20 Best Black Friday Headphone Deals (2026): Up to 57% Off",
+      "description": "Get up to 57 percent off some of my favorite headphones and earbuds from Apple, Sony, Nothing, and more.",
+      "link": "https://www.wired.com/story/black-friday-headphone-deals-11-28-26/",
+      "source": "Wired",
+      "image": "https://media.wired.com/photos/6af7d0c3d135dcb52741f5c1/master/pass/The-Best-Early-Black-Friday-Headphone-Deals.jpg",
+      "published": "2026-11-28 08:43:46",
+      "category": [
+        "top",
+        "business",
+        "technology"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    }
+  ]
 }

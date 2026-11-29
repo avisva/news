@@ -1,20 +1,35 @@
 {
   "status": "success",
-  "totalResults": 1,
+  "totalResults": 2,
   "results": [
     {
-      "title": "OpenAI files counter-claims against Apple, accuses iPhone maker of stealing its technology, pressuring suppliers; and 'trapping' engineers into ...",
-      "description": "OpenAI has filed counterclaims against Apple, alleging that the tech giant undermined its supplier relationships and hoarded talent. The dispute escalated as OpenAI aims to enter the consumer hardware market, aiming at competition with Apple. OpenAI claims Apple pressured vendors to work against their interests and restricted engineers' career mobility through broad employment agreements. Apple has dismissed these claims as distractions from its original lawsuit alleging trade secret theft.",
-      "link": "https://timesofindia.indiatimes.com/technology/tech-news/openai-files-counter-claims-against-apple-accuses-iphone-maker-of-stealing-its-technology-pressuring-suppliers-and-trapping-engineers-into-/articleshow/136255288.cms",
-      "source": "The Times Of India",
-      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136255290/136255290.jpg",
-      "published": "2026-11-28 21:49:48",
+      "title": "AI Stock Bubble Explained: Are Technology Companies Overvalued in 2026?",
+      "description": "AI stock bubble concerns are growing in 2026 as technology stocks face sharp declines. Explore AI valuations, market risks and investment trends.",
+      "link": "https://www.analyticsinsight.net/stocks/ai-stock-bubble-explained-are-technology-companies-overvalued-in-2026",
+      "source": "Analytics And Insight",
+      "image": "https://media.assettype.com/analyticsinsight/2026-11-29/f3hup4rw/AI-Stock-Bubble-Explained-Are-Technology-Companies-Overvalued-in-2026.jpg",
+      "published": "2026-11-29 06:30:00",
+      "category": [
+        "business",
+        "technology"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Cyber security: the invisible threat already inside your business",
+      "description": "AI agents are making decisions inside British businesses, but most have no idea what they\u2019re doing, writes Jack Miller",
+      "link": "https://www.lbc.co.uk/article/cyber-security-the-invisible-threat-already-inside-your-business-opinion-5Hjdngn_2/",
+      "source": "London Broadcasting Company",
+      "image": "https://images.globalplayer.com/images/858761?crop=16_9&width=1200&signature=oGZep0n2Fd8-LYEzoPznVngWKq0=",
+      "published": "2026-11-29 06:30:00",
       "category": [
         "top",
         "technology"
       ],
       "country": [
-        "india"
+        "united kingdom"
       ]
     }
   ]

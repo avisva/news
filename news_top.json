@@ -1,31 +1,49 @@
 {
   "status": "success",
-  "totalResults": 15,
+  "totalResults": 19,
   "results": [
     {
-      "title": "1 killed in 2-vehicle crash on I-10 near Marana",
-      "description": "One person was killed in a two-vehicle crash on Interstate 10 near Marana Saturday morning, prompting the closure of the interstate in both directions and causing a major backup in traffic.",
-      "link": "https://tucson.com/news/local/article_0cc4deeb-549b-4f55-be1c-bc5a990f0c0b.html",
-      "source": "Tucson",
-      "image": "https://bloximages.chicago2.vip.townnews.com/tucson.com/content/tncms/assets/v3/editorial/c/0b/c0bcefe4-02ae-4871-b1e1-ca5d6eb9d114/6b0b4b283e31e.image.jpg?resize=300%2C190",
-      "published": "2026-11-28 21:50:00",
+      "title": "Harrow Council begs government to reconsider after funding for estate school scrapped",
+      "description": "The council are urging the government to reconsider the decision made earlier this year",
+      "link": "https://www.mylondon.news/news/north-london-news/harrow-council-begs-government-reconsider-34975806",
+      "source": "Mylondon",
+      "image": "https://i2-prod.mylondon.news/news/local-news/article20425718.ece/ALTERNATES/s615/1_flatsjfif.jpg",
+      "published": "2026-11-29 06:30:00",
       "category": [
         "crime",
+        "politics",
         "top"
       ],
       "country": [
-        "united states of america"
+        "united kingdom"
       ]
     },
     {
-      "title": "Tim McGraw calls '1883' the 'hardest job' he's ever done after grueling 14-hour shoot days",
-      "description": "Tim McGraw calls his '1883' role opposite Faith Hill the hardest job he's ever had, citing 14-hour days, brutal Texas heat and freezing Montana shoots.",
-      "link": "https://headtopics.com/news/tim-mcgraw-calls-1883-the-hardest-job-he-s-ever-done-90274227",
-      "source": "Headtopics",
-      "image": "https://i.headtopics.com/images/2026/11/28/foxnews/tim-mcgraw-calls-1883-the-hardest-job-he-s-ever-do-tim-mcgraw-calls-1883-the-hardest-job-he-s-ever-do-4C87D43FDCF8416BC5B3B03218D655FE.webp",
-      "published": "2026-11-28 21:50:00",
+      "title": "Shoplifter who skipped court date ordered to carry out unpaid work",
+      "description": null,
+      "link": "https://www.northern-scot.co.uk/news/shoplifter-who-skipped-court-date-ordered-to-carry-out-unpai-451266/",
+      "source": "Northern Scot",
+      "image": "https://www.northern-scot.co.uk/_media/img/V04JD0XJELTPJXX1VH6K.jpg",
+      "published": "2026-11-29 06:30:00",
+      "category": [
+        "crime",
+        "top",
+        "business"
+      ],
+      "country": [
+        "united kingdom"
+      ]
+    },
+    {
+      "title": "Sillybandz fans thought the nostalgic bracelet brand was closing. It was a joke",
+      "description": "Sillybandz says it is not going out of business after a Black Friday farewell joke fooled nostalgic fans and quickly spread across social media.",
+      "link": "https://www.silive.com/nation/2026/11/sillybandz-said-goodbye-on-black-friday-hours-later-fans-learned-the-truth.html",
+      "source": "Staten Island Ny Local News",
+      "image": "https://www.silive.com/resizer/v2/GE6TJNNDHBCORIHV6QBAFYMFPY.jpg?auth=5cec9080833c505d4e978212a4c0ca728b29d8d09a05f4ece69a631bd99763b6&smart=true&height=1200",
+      "published": "2026-11-29 06:30:00",
       "category": [
         "top",
+        "lifestyle",
         "entertainment"
       ],
       "country": [
@@ -33,14 +51,28 @@
       ]
     },
     {
-      "title": "Himachal hikes water rates, puts inter-state supply under new policy",
-      "description": "BJP has questioned the state\u2019s water-sharing arrangements, while the Congress says the revised policy safeguards Himachal\u2019s financial interests New Delhi: The Congress government in Himachal Pradesh has approved\u2026 The post Himachal hikes water rates, puts inter-state supply under new policy appeared first on The Sunday Guardian.",
-      "link": "https://sundayguardianlive.com/news/himachal-hikes-water-rates-puts-inter-state-supply-under-new-policy-329328/",
-      "source": "The Sunday Guardian",
-      "image": "https://sundayguardianlive.com/wp-content/uploads/2026/11/screenshot-2026-11-29-031953.png",
-      "published": "2026-11-28 21:50:00",
+      "title": "Try the Liverpool Echo's Sunday lazy quiz",
+      "description": "It's heavy on the Bond this week but we also have questions on Harry Potter and Wayne Rooney",
+      "link": "https://www.liverpoolecho.co.uk/news/liverpool-news/try-liverpool-echos-sunday-lazy-34976368",
+      "source": "Liverpool Echo",
+      "image": "https://i2-prod.liverpoolecho.co.uk/news/liverpool-news/article34977297.ece/ALTERNATES/s615/1_JS424479215.jpg",
+      "published": "2026-11-29 06:30:00",
       "category": [
-        "environment",
+        "top",
+        "entertainment"
+      ],
+      "country": [
+        "united kingdom"
+      ]
+    },
+    {
+      "title": "India's capital markets with greater depth, liquidity key to Viksit Bharat vision: Report",
+      "description": "India's capital markets with greater depth, liquidity key to Viksit Bharat vision: Report",
+      "link": "https://www.edexlive.com/news/indias-capital-markets-with-greater-depth-liquidity-key-to-viksit-bharat-vision-report",
+      "source": "Edex Live",
+      "image": "https://cf-images.assettype.com/edexlive/2026-11-27/cn7wwcjw/202611274026654.jpg?w=1200&h=675&auto=format%2Ccompress&fit=max&enlarge=true",
+      "published": "2026-11-29 06:30:00",
+      "category": [
         "top",
         "business"
       ],
@@ -49,134 +81,76 @@
       ]
     },
     {
-      "title": "Malia disappointed as Jarrow fall to first league defeat of the season at Seaham Red Star",
-      "description": "Jarrow suffered their first league defeat of the season at Seaham Red Star on Saturday.",
-      "link": "https://www.shieldsgazette.com/sport/football/malia-disappointed-jarrow-league-defeat-seaham-9380593",
-      "source": "Shields Gazette",
-      "image": "https://www.shieldsgazette.com/jpim-static/image/2026/11/28/21/22/Kennie-Malia.jpg?width=1200&auto=webp&trim=0%2C386%2C0%2C426",
-      "published": "2026-11-28 21:50:00",
+      "title": "It's beginning to look a lot like Christmas in Standard look back gallery",
+      "description": "TAKE a trip down memory lane with the Chester Standard archives in today's Way Back When gallery.",
+      "link": "https://www.chesterstandard.co.uk/news/26747962.nativity-santa-chester-standard-photo-archives/",
+      "source": "Chesterstandard Co Uk",
+      "image": "https://www.chesterstandard.co.uk/resources/images/21743244/",
+      "published": "2026-11-29 06:30:00",
       "category": [
-        "sports",
-        "top"
+        "tourism",
+        "top",
+        "entertainment"
       ],
       "country": [
         "united kingdom"
       ]
     },
     {
-      "title": "Southern peril 'enters new era'",
-      "description": "More than two decades of violence have left communities in the southern border provinces with little certainty about when the conflict will end.",
-      "link": "https://www.bangkokpost.com/thailand/general/3363154/southern-peril-enters-new-era",
-      "source": "Bangkok Post",
-      "image": "https://static.bangkokpost.com/media/content/20261129/c1_3363154_261129045442.jpg",
-      "published": "2026-11-28 21:50:00",
+      "title": "Royal Stars Horoscope for Sun., Nov. 29, 2026",
+      "description": "Find out what the stars have in store for you today with Georgia Nicols' predictions.",
+      "link": "https://www.dallasnews.com/arts-entertainment/horoscopes/article/royal-stars-horoscope-sun-nov-29-2026-22553169.php",
+      "source": "Dallas News",
+      "image": "https://s.hdnux.com/photos/01/63/14/67/30199283/3/rawImage.jpg",
+      "published": "2026-11-29 06:30:00",
       "category": [
-        "crime",
-        "politics",
-        "top"
-      ],
-      "country": [
-        "thailand"
-      ]
-    },
-    {
-      "title": "Mott carries Bishop Canevin to WPIAL 2A championship win over Seton LaSalle",
-      "description": "Senior running back Myontae Mott rushed for 225 yards and five touchdowns, leading Bishop Canevin to a 42-14 WPIAL Class 2A championship victory over Seton LaSalle, securing the program's first title since 2021.",
-      "link": "https://www.pennlive.com/highschoolsports/2026/11/mott-carries-bishop-canevin-to-wpial-2a-championship-win-over-seton-lasalle.html",
-      "source": "Pennlive",
-      "image": "https://www.pennlive.com/resizer/v2/KGX6OBHL75EPTL7TT6FIEIIRXY.jpg?auth=7284917f1ff6082a2ffd53c0b3417f51d9e47a7a55b8bb2201cbc1a46ae9b3cb&smart=true&height=1200",
-      "published": "2026-11-28 21:49:55",
-      "category": [
-        "sports",
-        "top"
+        "top",
+        "lifestyle",
+        "entertainment"
       ],
       "country": [
         "united states of america"
       ]
     },
     {
-      "title": "Tens of thousands attend pro-EU rally in Georgia",
-      "description": "The rally took place on the second anniversary of mass protests sparked by the government's decision to shelve EU accession talks.",
-      "link": "https://www.freemalaysiatoday.com/category/highlight/2026/11/29/tens-of-thousands-attend-pro-eu-rally-in-georgia",
-      "source": "Free Malaysia Today",
-      "image": "https://media.freemalaysiatoday.com/v3/2026/11/a494b5e0-2d5e-47d8-9ab4-04d4b88774dd-AFP---Georgia---EU---rally---29112026.webp",
-      "published": "2026-11-28 21:49:54",
-      "category": [
-        "top",
-        "politics"
-      ],
-      "country": [
-        "malaysia"
-      ]
-    },
-    {
-      "title": "Kern County authorities investigate deadly incident at Frito-Lay plant",
-      "description": "One person was found dead with a traumatic injury at the Frito-Lay plant off Highway 58 Friday evening, the Kern County Fire Department says.",
-      "link": "https://www.turnto23.com/news/local-news/kern-county-authorities-investigate-deadly-incident-at-frito-lay-plant",
-      "source": "Turn To 23 News",
-      "image": "https://ewscripps.brightspotcdn.com/dims4/default/3cc5eed/2147483647/strip/true/crop/943x495+0+2/resize/1200x630!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2F8f%2F0e%2F645433b346518a38ca740060d7b6%2Fscreenshot-2026-11-28-at-4-48-28-pm.png",
-      "published": "2026-11-28 21:49:53",
-      "category": [
-        "top"
-      ],
-      "country": [
-        "vietnam"
-      ]
-    },
-    {
-      "title": "OpenAI files counter-claims against Apple, accuses iPhone maker of stealing its technology, pressuring suppliers; and 'trapping' engineers into ...",
-      "description": "OpenAI has filed counterclaims against Apple, alleging that the tech giant undermined its supplier relationships and hoarded talent. The dispute escalated as OpenAI aims to enter the consumer hardware market, aiming at competition with Apple. OpenAI claims Apple pressured vendors to work against their interests and restricted engineers' career mobility through broad employment agreements. Apple has dismissed these claims as distractions from its original lawsuit alleging trade secret theft.",
-      "link": "https://timesofindia.indiatimes.com/technology/tech-news/openai-files-counter-claims-against-apple-accuses-iphone-maker-of-stealing-its-technology-pressuring-suppliers-and-trapping-engineers-into-/articleshow/136255288.cms",
-      "source": "The Times Of India",
-      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136255290/136255290.jpg",
-      "published": "2026-11-28 21:49:48",
-      "category": [
-        "top",
-        "technology"
-      ],
-      "country": [
-        "india"
-      ]
-    },
-    {
-      "title": "Neo-Western Thriller 'Coogan's Bluff,' Ranked Among Clint Eastwood's Greatest Films, Now Called 'Unwatchable'",
-      "description": "It's not often that an Eastwood flick is called a 'snooze-fest.'",
-      "link": "https://www.mensjournal.com/news/1968-clint-eastwood-neo-western-thriller-coogans-bluff-ranked-among-his-greatest-films-now-called-unwatchable",
-      "source": "Men's Journal",
-      "image": "https://www.mensjournal.com/.image/NDI6MDAwMDAwMDAxMjcwMDg5/coogans-bluff.jpg?profile=rss",
-      "published": "2026-11-28 21:49:44",
-      "category": [
-        "top"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Civil Defense urges caution amid forecast of thunderstorms across most Saudi regions through Thursday",
-      "description": "RIYADH \u2014 The General Directorate of Civil Defense has urged the public to exercise caution and remain in safe places amid forecasts of thunderstorms across most Saudi regions from Sunday through Thursday. It warned against approaching valleys and areas prone to flash floods. The directorate called on everyone to follow safety instructions issued through various news outlets and social media platforms. The advisory follows forecasts by the National Center for Meteorology (NCM) of thunderstorms across most Saudi regions from tomorrow, Sunday, through next Thursday. According to the forecast of the National Center for Meteorology (NCM), the Makkah region is expected to experience moderate rainfall, potentially leading to flash floods, accompanied by hail and downdraft winds that may stir up dust and sand. The Riyadh region is expected to receive moderate to heavy rainfall, potentially causing flash floods, with hail and downdraft winds that may raise dust and sand. Tabuk, Al-Jouf, Northern Borders, Eastern Province, Madinah, Hail, and Qassim regions are also expected to experience moderate to heavy rainfall, which could lead to flash floods, accompanied by hail and downdraft winds that may stir up dust and sand.",
-      "link": "https://saudigazette.com.sa/article/666595/saudi-arabia/civil-defense-urges-caution-amid-forecast-of-thunderstorms-across-most-saudi-regions-through-thursday",
-      "source": "Saudi Gazette",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/29/2801228.webp",
-      "published": "2026-11-28 21:49:35",
+      "title": "New York grasslands are disappearing. These people are pitching solutions",
+      "description": "NY grasslands are vanishing. Land trusts, farmers and advocates are pitching solutions to save short-eared owls, bobolinks & vital bird habitat.",
+      "link": "https://www.dailygazette.com/news/new-york-grasslands-bird-conservation/article_d34e6888-a293-4820-8a10-0670ac96829a.html",
+      "source": "Dailygazette.com",
+      "image": "https://bloximages.chicago2.vip.townnews.com/dailygazette.com/content/tncms/assets/v3/editorial/9/96/9961670e-3814-4b60-a809-804e7c5bc003/693b4e854a84a.image.jpg?resize=300%2C200",
+      "published": "2026-11-29 06:30:00",
       "category": [
         "environment",
         "top"
       ],
       "country": [
-        "saudi arabia"
+        "united states of america"
       ]
     },
     {
-      "title": "This Scumbag Migrant Killed an American and Walked Free",
-      "description": "The post This Scumbag Migrant Killed an American and Walked Free appeared first on \ud83d\udd14 The Liberty Daily.",
-      "link": "https://modernity.news/2026/11/28/this-scumbag-migrant-killed-an-american-and-walked-free/",
-      "source": "The Liberty Daily",
-      "image": "https://i0.wp.com/modernity.news/wp-content/uploads/2026/11/scum.jpg?fit=1280%2C720&ssl=1",
-      "published": "2026-11-28 21:49:35",
+      "title": "'The absolute best way to win': Odhr\u00e1n Mulrooney hails Douglas character after dramatic county final triumph",
+      "description": "Mulrooney hailed his side\u2019s resilience after Chris O\u2019Keeffe\u2019s injury-time goal snatched a dramatic county final victory from Barryroe",
+      "link": "https://www.echolive.ie/corksport/arid-41943747.html",
+      "source": "The Echo: Cork News And Sport",
+      "image": "https://www.echolive.ie/cms_media/module_img/10612/5306322_8_articlelarge_DSC03669.jpeg",
+      "published": "2026-11-29 06:30:00",
       "category": [
-        "crime",
-        "politics",
+        "sports",
+        "top"
+      ],
+      "country": [
+        "ireland"
+      ]
+    },
+    {
+      "title": "BYU Defeats Cincinnati 42-10 to Reach 10 Wins and Keep Playoff Hopes Alive",
+      "description": "BYU Cougars secured a dominant 42-10 victory over Cincinnati to close out the regular season with their 10th win of the year. The win keeps the team's College Football Playoff aspirations intact as running back LJ Martin returned to form and quarterback Bear Bachmeier led a resilient squad. Key players expressed confidence that their battle-tested experience and recent health make them strong contenders for a spot in the postseason.",
+      "link": "https://us.headtopics.com/news/byu-defeats-cincinnati-42-10-to-reach-10-wins-and-keep-90280067",
+      "source": "Headtopics",
+      "image": null,
+      "published": "2026-11-29 06:30:00",
+      "category": [
+        "sports",
         "top"
       ],
       "country": [
@@ -184,29 +158,46 @@
       ]
     },
     {
-      "title": "Burnham\u2019s rejoiner push is colliding with far-right threat to the EU",
-      "description": "While Britain seeks to reset relations with the European Union, the bloc is facing pressure from within from populist and nationalist figures like France\u2019s Marine Le Pen.",
-      "link": "https://www.afr.com/world/europe/burnham-s-rejoiner-push-is-colliding-with-far-right-threat-to-the-eu-20261129-p61i0w",
-      "source": "Afr",
-      "image": null,
-      "published": "2026-11-28 21:49:34",
+      "title": "Chilling prospect for too many: A sticking plaster won't fix this brutal winter energy crisis",
+      "description": "This week Sue Lee talks about soaring January energy bills, why Government handouts fall short, and her unexpected night out at the pantomime.",
+      "link": "https://www.inyourarea.co.uk/news/chilling-prospect-for-too-many-a-sticking-plaster-wont-fix-this-brutal-winter-energy-crisis",
+      "source": "Inyourarea.co.uk",
+      "image": "https://images-cropper-prod.inyourarea.co.uk/unsafe/700x394/smart/harvester-img-c5cf2240327c98b7fd320496e896b3e4.jpg",
+      "published": "2026-11-29 06:30:00",
       "category": [
+        "environment",
         "top",
-        "politics"
+        "business"
       ],
       "country": [
-        "australia"
+        "united kingdom"
       ]
     },
     {
-      "title": "FAA investigate alleged wing clipping of two planes on Reagan airport runaway",
-      "description": null,
-      "link": "https://uk.news.yahoo.com/faa-investigate-alleged-wing-clipping-214933119.html",
-      "source": "Yahoo! News",
-      "image": "https://s.yimg.com/lo/mysterio/api/f61730d8b3b2b32cf483f209d5d77a9f910497c26cead31e2db39bc4bbbe0e98/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_577%2F1abb78fe0661221e15fa61170d41085a.jpg",
-      "published": "2026-11-28 21:49:33",
+      "title": "Motor finance compensation: If the regulator can't get its sums right, what hope is there for consumers?",
+      "description": "Compensation miscalculations are just another way that motorists have been let down by the systems built to protect them, writes Dean Dunham KC",
+      "link": "https://www.lbc.co.uk/article/motor-finance-compensation-insurance-scandal-opinion-5Hjdngk_2/",
+      "source": "London Broadcasting Company",
+      "image": "https://images.globalplayer.com/images/858703?crop=16_9&width=1200&signature=gdU_Tw7taSjr1eGJgaBibTkhaFI=",
+      "published": "2026-11-29 06:30:00",
       "category": [
-        "crime",
+        "top",
+        "business"
+      ],
+      "country": [
+        "united kingdom"
+      ]
+    },
+    {
+      "title": "If charitable foundations want accountability, they should be ready to explain who and what they fund",
+      "description": "Scotland\u2019s salmon farmers are facing threats to their livelihoods, but the charitable foundations funding campaigns against the industry should be prepared to answer questions too, writes Tavish Scott",
+      "link": "https://www.lbc.co.uk/article/charitable-foundations-should-explain-decisions-opinion-5Hjdngm_2/",
+      "source": "London Broadcasting Company",
+      "image": "https://images.globalplayer.com/images/858729?crop=16_9&width=1200&signature=jyv9tUJaBVSoaJ-GNWHznf7birg=",
+      "published": "2026-11-29 06:30:00",
+      "category": [
+        "environment",
+        "lifestyle",
         "top"
       ],
       "country": [
@@ -214,14 +205,90 @@
       ]
     },
     {
-      "title": "Former Hull FC rugby player smashes brutal Movember fundraiser in just under 24 hours",
-      "description": "This challenge was about pushing my limits, but this so much more than a physical challenge",
-      "link": "https://www.hulldailymail.co.uk/news/hull-east-yorkshire-news/former-hull-fc-rugby-player-11258985",
-      "source": "Hull Daily Mail",
-      "image": "https://i2-prod.hulldailymail.co.uk/incoming/article11259716.ece/ALTERNATES/s615/3_Hum-28112026-mike_03.jpg",
-      "published": "2026-11-28 21:49:23",
+      "title": "Cyber security: the invisible threat already inside your business",
+      "description": "AI agents are making decisions inside British businesses, but most have no idea what they\u2019re doing, writes Jack Miller",
+      "link": "https://www.lbc.co.uk/article/cyber-security-the-invisible-threat-already-inside-your-business-opinion-5Hjdngn_2/",
+      "source": "London Broadcasting Company",
+      "image": "https://images.globalplayer.com/images/858761?crop=16_9&width=1200&signature=oGZep0n2Fd8-LYEzoPznVngWKq0=",
+      "published": "2026-11-29 06:30:00",
+      "category": [
+        "top",
+        "technology"
+      ],
+      "country": [
+        "united kingdom"
+      ]
+    },
+    {
+      "title": "Neglecting ME is a price Britain can no longer afford",
+      "description": "Overlooking ME is costing the UK over \u00a320 billion, writes Sonya Chowdhury",
+      "link": "https://www.lbc.co.uk/article/neglecting-me-is-a-price-britain-can-no-longer-afford-opinion-5Hjdngp_2/",
+      "source": "London Broadcasting Company",
+      "image": "https://images.globalplayer.com/images/858618?crop=16_9&width=1200&signature=dbiVsVdwjq2DcW2QTGHBgOIWlw8=",
+      "published": "2026-11-29 06:30:00",
+      "category": [
+        "top",
+        "business"
+      ],
+      "country": [
+        "united kingdom"
+      ]
+    },
+    {
+      "title": "Seven new property hotspots challenging England\u2019s favourites",
+      "description": null,
+      "link": "https://www.telegraph.co.uk/money/property/buying-selling/seven-new-property-hotspots-challenge-england-old-favourite/",
+      "source": "The Telegraph",
+      "image": "https://www.telegraph.co.uk/content/dam/briefs/2026/11/23/TELEMMGLPICT000512775206_17954469548740_trans_NvBQzQNjv4BqZjHC1CawyhCYfmdoGgKrwEikPYR0xYwuEBLwP9UFqPg.jpeg",
+      "published": "2026-11-29 06:30:00",
+      "category": [
+        "business",
+        "top"
+      ],
+      "country": [
+        "united kingdom"
+      ]
+    },
+    {
+      "title": "Europe\u2019s most popular ski resorts \u2013 ranked and rated",
+      "description": null,
+      "link": "https://www.telegraph.co.uk/travel/ski/resort-guides/europe-popular-ski-resorts-ranked/",
+      "source": "The Telegraph",
+      "image": "https://www.telegraph.co.uk/content/dam/travel/2026/11/16/TELEMMGLPICT000511861818_17948277510670_trans_NvBQzQNjv4BqpVlberWd9EgFPZtcLiMQf0Rf_Wk3V23H2268P_XkPxc.jpeg",
+      "published": "2026-11-29 06:30:00",
       "category": [
         "sports",
+        "top"
+      ],
+      "country": [
+        "united kingdom"
+      ]
+    },
+    {
+      "title": "Burnham must retreat from nostalgia to avoid economic disaster",
+      "description": null,
+      "link": "https://www.telegraph.co.uk/business/2026/11/29/burnham-retreat-from-nostalgia-to-avoid-economic-disaster/",
+      "source": "The Telegraph",
+      "image": "https://www.telegraph.co.uk/content/dam/business/2026/11/28/TELEMMGLPICT000512795595_17958690947040_trans_NvBQzQNjv4BqeDExoFC7pq2Un4xEDlda9UeG8l-FsfXazAT0L3-7A9Q.jpeg",
+      "published": "2026-11-29 06:30:00",
+      "category": [
+        "business",
+        "top",
+        "environment"
+      ],
+      "country": [
+        "united kingdom"
+      ]
+    },
+    {
+      "title": "Netflix subscribers set to pay towards licence fee to save BBC",
+      "description": null,
+      "link": "https://www.telegraph.co.uk/news/2026/11/29/netflix-amazon-disney-viewers-pay-towards-bbc-licence-fee/",
+      "source": "The Telegraph",
+      "image": "https://www.telegraph.co.uk/content/dam/news/2026/11/29/TELEMMGLPICT000512889316_17959182614620_trans_NvBQzQNjv4BqA7N2CxnJWnYI3tCbVBgu9T0aesusvN1TE7a0ddd_esI.jpeg",
+      "published": "2026-11-29 06:30:00",
+      "category": [
+        "entertainment",
         "top"
       ],
       "country": [

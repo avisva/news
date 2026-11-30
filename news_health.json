@@ -1,5 +1,21 @@
 {
   "status": "success",
-  "totalResults": 0,
-  "results": []
+  "totalResults": 1,
+  "results": [
+    {
+      "title": "Health Insurance Open Enrollment and Key Changes for 2027",
+      "description": "The article discusses the importance of reviewing health insurance coverage during open enrollment due to significant changes coming in 2027. It advises Medicare beneficiaries to make changes by Dec. 7 and notes that millions may lose their current plans, emphasizing the need to verify doctor, prescription, and pharmacy coverage to manage household finances.",
+      "link": "https://us.headtopics.com/news/health-insurance-open-enrollment-and-key-changes-for-2027-90287284",
+      "source": "Headtopics",
+      "image": null,
+      "published": "2026-11-29 13:05:00",
+      "category": [
+        "top",
+        "health"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    }
+  ]
 }

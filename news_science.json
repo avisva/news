@@ -1,5 +1,22 @@
 {
   "status": "success",
-  "totalResults": 0,
-  "results": []
+  "totalResults": 1,
+  "results": [
+    {
+      "title": "Auroras on Other Planets",
+      "description": "The article explains how auroras form on Earth through energetic particles, an atmosphere, and a magnetic field, and discusses how similar displays occur on other planets with unique variations across the solar system.",
+      "link": "https://us.headtopics.com/news/auroras-on-other-planets-90287283",
+      "source": "Headtopics",
+      "image": null,
+      "published": "2026-11-29 13:05:00",
+      "category": [
+        "environment",
+        "science",
+        "top"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    }
+  ]
 }

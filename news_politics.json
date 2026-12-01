@@ -1,67 +1,143 @@
 {
   "status": "success",
-  "totalResults": 4,
+  "totalResults": 9,
   "results": [
     {
-      "title": "Homeless sex offender driven out of seaside town spared jail",
-      "description": "A homeless sex offender who was meant to update police weekly of his whereabouts has appeared at Suffolk Magistrates Court.",
-      "link": "https://www.ipswichstar.co.uk/news/26773683.sex-offender-caught-suffolk-spared-jail-breach/",
-      "source": "Ipswich Star",
-      "image": "https://www.ipswichstar.co.uk/resources/images/19616627/",
-      "published": "2026-11-30 13:00:00",
+      "title": "Prosecution: More Pinoys favor VP Sara's conviction due to failure to dispute allegations",
+      "description": "The increase in the number of Filipinos in favor of the conviction of Vice President Sara Duterte before the Senate impeachment court was due to her camp's failure to present evidence that will dispute allegations against her, the House prosecution said Tuesday.",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011298/prosecution-more-pinoys-favor-vp-sara-s-conviction-due-to-failure-to-dispute-allegations/story/",
+      "source": "Gma News Online",
+      "image": "https://images.gmanews.tv/webpics/2026/12/Screenshot_2026-12-01_143415_2026_12_01_14_34_54.png",
+      "published": "2026-12-01 06:36:00",
+      "category": [
+        "top",
+        "politics"
+      ],
+      "country": [
+        "philippines"
+      ]
+    },
+    {
+      "title": "Estonian municipalities want answers on who will pay for evacuation points",
+      "description": "The Association of Estonian Cities and Municipalities (ELVL) says local governments are being assigned evacuation duties without any clarity on funding or other key details.",
+      "link": "https://news.err.ee/1610211331/estonian-municipalities-want-answers-on-who-will-pay-for-evacuation-points",
+      "source": "Err",
+      "image": "https://s.err.ee/photo/crop/2026/11/30/3902560hd83ct4.jpg",
+      "published": "2026-12-01 06:36:00",
       "category": [
         "crime",
         "top",
         "politics"
       ],
       "country": [
+        "estonia"
+      ]
+    },
+    {
+      "title": "From Bans to Banishment, Is This the End of the Influencer as We Know It?",
+      "description": "The backlash against influencer culture is exposing the limits of the old creator playbook. As audiences fragment across an ever-expanding media landscape, brands are looking for new ways to identify and activate the people who matter.",
+      "link": "https://us.headtopics.com/news/from-bans-to-banishment-is-this-the-end-of-the-influencer-90336525",
+      "source": "Headtopics",
+      "image": "https://i.headtopics.com/images/2026/12/1/voguemagazine/from-bans-to-banishment-is-this-the-end-of-the-inf-from-bans-to-banishment-is-this-the-end-of-the-inf-1B366F2BA9181577E292605A9F2DE4AB-16x9.webp",
+      "published": "2026-12-01 06:36:00",
+      "category": [
+        "entertainment",
+        "top",
+        "politics"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Priyanka Gandhi Opposes Delimitation-Linked Bill, Says Congress Will Fight to Save Constitution",
+      "description": "Congress leader Priyanka Gandhi Vadra has strongly opposed the government's delimitation-linked Constitution Amendment Bill, asserting that those who believe in the Constitution should not allow it to pass.",
+      "link": "https://kolkatatoday.com/priyanka-gandhi-opposes-delimitation-linked-bill-says-congress-will-fight-to-save-constitution",
+      "source": "Kolkata Today",
+      "image": "https://kolkatatoday.com/uploads/2026/12/4729ddd8c10990b8-large.jpg",
+      "published": "2026-12-01 06:36:00",
+      "category": [
+        "top",
+        "politics"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "A better University business model",
+      "description": null,
+      "link": "https://yaledailynews.com/articles/a-better-university-business-model",
+      "source": "Yale Daily News",
+      "image": null,
+      "published": "2026-12-01 06:35:57",
+      "category": [
+        "politics",
+        "top"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "CEC seeks parties' cooperation for fair, peaceful polls",
+      "description": "Violence, ballot snatching deeply rooted in electoral culture, says Nasir Uddin",
+      "link": "https://www.thedailystar.net/news/politics/election/news/cec-seeks-parties-cooperation-fair-peaceful-polls-4337476",
+      "source": "The Daily Star",
+      "image": "https://images.thedailystar.net/sites/default/files/uploads/2023/06/18/ds-logo-share.jpeg",
+      "published": "2026-12-01 06:35:53",
+      "category": [
+        "top",
+        "politics"
+      ],
+      "country": [
+        "bangladesh"
+      ]
+    },
+    {
+      "title": "What led to chaos at Reform UK-run Norfolk County Council? - BBC",
+      "description": "What led to chaos at Reform UK-run Norfolk County Council? BBC Reform UK council leader voted out by own party BBC Reform UK council leader ousted after suspension of his chief executive The Times Great Yarmouth First to decide whether to support Reform leader for Norfolk council EDP24 Norfolk CC chief suspended The MJ",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10c3l5WVVMYW0yMmJHbkZsSFdzUGliU1poSlJFazd4QkVwNkJNQTRFSzliUURZa0Q3YVpvMzBReFA4TGZXSzhJQkVJcnlvNGIyZTYtNllkQzVGV3JTU3c?oc=5",
+      "source": "Google News",
+      "image": null,
+      "published": "2026-12-01 06:35:51",
+      "category": [
+        "politics",
+        "top"
+      ],
+      "country": [
         "united kingdom"
       ]
     },
     {
-      "title": "Trump\u2019s ballroom resembles \u2018parking deck at the airport\u2019 as structure begins to dominate",
-      "description": "After losing the midterm elections earlier this month, Trump showed off the ballroom he\u2019s building as he demonstrated the kind of detached behavior that voters around the country said was a key reason they opted to punish his party.",
-      "link": "https://www.themirror.com/news/politics/gallery/trumps-ballroom-resembles-parking-deck-2124979",
-      "source": "The Mirror Us",
-      "image": "https://i2-prod.themirror.com/incoming/article2124980.ece/ALTERNATES/s615/0_Trump-Returns-After-Thanksgiving-Washington-Dc-United-States-29-Nov-2026.jpg",
-      "published": "2026-11-30 13:00:00",
+      "title": "A sacking, a suspension and warnings of chaos at Reform-led council",
+      "description": "In just two days, the \u00a3215,000-a-year CEO was suspended and its leader was sacked by his party",
+      "link": "https://www.bbc.co.uk/news/articles/cq772zdk3k6xo",
+      "source": "The Bbc",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e9d/live/923401a0-ecdf-11f1-bea7-dbdff43ac2cf.jpg",
+      "published": "2026-12-01 06:35:51",
       "category": [
-        "politics"
+        "business",
+        "politics",
+        "top"
       ],
       "country": [
-        "united states of america"
+        "united kingdom"
       ]
     },
     {
-      "title": "Question of the Week: Do morality and character matter anymore among U.S. political, business and social leaders?",
-      "description": "Jensen Huang, who resigned in disgrace as CEO of Nvidia after it was revealed he's had multiple extra-marital affairs -- including one with a woman suspected of being a spy for China -- has been",
-      "link": "https://www.yourvalley.net/stories/question-of-the-week-do-morality-and-character-matter-anymore-among-us-political-business-and,745056",
-      "source": "The Daily Independent At Yourvalley.net",
-      "image": "https://cdn3.creativecirclemedia.com/yourvalley/large/20261031-144536-00c-QuestionsOfTheWeek.yellowNEW.jpg",
-      "published": "2026-11-30 13:00:00",
+      "title": "Denied AAP Ticket, Faridkot MLA Gurdit Singh Sekhon Switches to SAD; Sukhbir Badal Welcomes Him into the Party Fold",
+      "description": "Chandigarh, December 1, 2026 (Yes Punjab News) A day after being denied a ticket to recontest the 2027 Punjab Assembly elections, Aam Aadmi Party (AAP) MLA from Faridkot Gurdit Singh Sekhon on Tuesday quit the party and joined the Shiromani Akali Dal (SAD) in the presence of party president Sukhbir Singh Badal. Sekhon was among [\u2026] The post Denied AAP Ticket, Faridkot MLA Gurdit Singh Sekhon Switches to SAD; Sukhbir Badal Welcomes Him into the Party Fold appeared first on Yes Punjab News.",
+      "link": "https://yespunjab.com/denied-aap-ticket-faridkot-mla-gurdit-singh-sekhon-switches-to-sad-sukhbir-badal-welcomes-him-into-the-party-fold/",
+      "source": "Yes Punjab News",
+      "image": "https://yespunjab.com/wp-content/uploads/2026/12/Gurdit-Singh-Sekhon-with-Sukhbir-Badal.jpg",
+      "published": "2026-12-01 06:35:49",
       "category": [
         "top",
-        "business",
         "politics"
       ],
       "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Baltimore Baby Fund to provide cash assistance, resources for new parents",
-      "description": "Baltimore voters approved the Baltimore Baby Fund during the midterm general election, paving the way for cash payments and other resources for families with newborns. The initiative grew out of a grassroots campaign led by local school teachers and supported by several community organizations.",
-      "link": "https://www.afro.com/baltimore/baltimore-baby-fund-to-provide-cash-assistance-resources-for-new-parents-5a9f312f",
-      "source": "Afro American Newspapers",
-      "image": "https://public-assets-prod.pubgen.ai/brand_c52c4b4d-5b39-4d0a-856b-9c0c02643324/asset_44a3522f-f3a4-44ba-bb58-22edcf40ce28.jpg",
-      "published": "2026-11-30 13:00:00",
-      "category": [
-        "top",
-        "business",
-        "politics"
-      ],
-      "country": [
-        "united states of america"
+        "india"
       ]
     }
   ]

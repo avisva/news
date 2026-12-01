@@ -1,36 +1,5 @@
 {
   "status": "success",
-  "totalResults": 2,
-  "results": [
-    {
-      "title": "Brookvale Family Hub unveils edible wall to promote healthy eating",
-      "description": "Runcorn children learn healthy eating through a new edible living wall at Brookvale Family Hub, launched by Halton Borough Council, Farm Urban and health partners.",
-      "link": "https://www.runcornandwidnesworld.co.uk/news/26774147.edible-living-wall-project-launched-runcorn-family-hub/",
-      "source": "Runcorn And Widnes World",
-      "image": null,
-      "published": "2026-11-30 13:00:00",
-      "category": [
-        "top",
-        "environment",
-        "health"
-      ],
-      "country": [
-        "united kingdom"
-      ]
-    },
-    {
-      "title": "WSU College of Medicine works to improve healthcare access in rural Washington",
-      "description": "Through hands-on medical training, new residency programs, and innovative research aimed at improving patient care, WSU is helping expand rural healthcare access across Washington",
-      "link": "https://news.wsu.edu/news/2026/11/30/wsu-college-of-medicine-works-to-improve-healthcare-access-in-rural-washington/",
-      "source": "Washington State University",
-      "image": "https://wpcdn.web.wsu.edu/news/uploads/sites/2797/2026/11/Palouse-Wheat-Field-1212x800-1.jpg",
-      "published": "2026-11-30 13:00:00",
-      "category": [
-        "health"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    }
-  ]
+  "totalResults": 0,
+  "results": []
 }

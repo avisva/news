@@ -1,17 +1,17 @@
 {
   "status": "success",
-  "totalResults": 3,
+  "totalResults": 2,
   "results": [
     {
-      "title": "Tributes to Huyton dad who died after noticing something was wrong when he had sore arm",
-      "description": null,
-      "link": "https://www.liverpoolecho.co.uk/news/liverpool-news/tributes-huyton-dad-who-died-34983955",
-      "source": "Liverpool Echo",
-      "image": "https://i2-prod.liverpoolecho.co.uk/incoming/article34966546.ece/ALTERNATES/s615/0_Marc-Lonergan-pic-3.jpg",
-      "published": "2026-11-29 23:01:00",
+      "title": "Brookvale Family Hub unveils edible wall to promote healthy eating",
+      "description": "Runcorn children learn healthy eating through a new edible living wall at Brookvale Family Hub, launched by Halton Borough Council, Farm Urban and health partners.",
+      "link": "https://www.runcornandwidnesworld.co.uk/news/26774147.edible-living-wall-project-launched-runcorn-family-hub/",
+      "source": "Runcorn And Widnes World",
+      "image": null,
+      "published": "2026-11-30 13:00:00",
       "category": [
-        "crime",
         "top",
+        "environment",
         "health"
       ],
       "country": [
@@ -19,27 +19,12 @@
       ]
     },
     {
-      "title": "Sweeping reforms to boost organ transplants",
-      "description": "KUALA LUMPUR: The Health Ministry is moving to overhaul Malaysia\u2019s organ transplant services, with an additional transplant laboratory approved, plans for a centre in Sabah and groundwork underway for new legislation to govern organ and tissue transplantation.",
-      "link": "https://www.nst.com.my/news/nst-special/2026/11/1588745/sweeping-reforms-boost-organ-transplants",
-      "source": "New Straits Times",
-      "image": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/53E68F3BECFB776432E33E99F387ADA1_data.jpg",
-      "published": "2026-11-29 23:00:50",
-      "category": [
-        "top",
-        "health"
-      ],
-      "country": [
-        "malaysia"
-      ]
-    },
-    {
-      "title": "New Study Adds to Debate Over Lowering Blood Pressure in People With Diabetes",
-      "description": "A combined analysis of three trials found 16 percent fewer major heart events, but kidney concerns remain.",
-      "link": "https://www.theepochtimes.com/health/new-study-adds-to-debate-over-lowering-blood-pressure-in-people-with-diabetes-6127624",
-      "source": "The Epoch Times",
-      "image": "https://img.theepochtimes.com/assets/uploads/2026/11/27/id6130251-6127624_Following-Blood-Pressure-Target-Didnt-Significantly-Reduce-Heart-Events-in-Type-2-Diabetes-Trial-1080x720.jpg",
-      "published": "2026-11-29 23:00:47",
+      "title": "WSU College of Medicine works to improve healthcare access in rural Washington",
+      "description": "Through hands-on medical training, new residency programs, and innovative research aimed at improving patient care, WSU is helping expand rural healthcare access across Washington",
+      "link": "https://news.wsu.edu/news/2026/11/30/wsu-college-of-medicine-works-to-improve-healthcare-access-in-rural-washington/",
+      "source": "Washington State University",
+      "image": "https://wpcdn.web.wsu.edu/news/uploads/sites/2797/2026/11/Palouse-Wheat-Field-1212x800-1.jpg",
+      "published": "2026-11-30 13:00:00",
       "category": [
         "health"
       ],

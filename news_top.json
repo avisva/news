@@ -1,137 +1,92 @@
 {
   "status": "success",
-  "totalResults": 21,
+  "totalResults": 13,
   "results": [
     {
-      "title": "Tributes to Huyton dad who died after noticing something was wrong when he had sore arm",
-      "description": null,
-      "link": "https://www.liverpoolecho.co.uk/news/liverpool-news/tributes-huyton-dad-who-died-34983955",
-      "source": "Liverpool Echo",
-      "image": "https://i2-prod.liverpoolecho.co.uk/incoming/article34966546.ece/ALTERNATES/s615/0_Marc-Lonergan-pic-3.jpg",
-      "published": "2026-11-29 23:01:00",
-      "category": [
-        "crime",
-        "top",
-        "health"
-      ],
-      "country": [
-        "united kingdom"
-      ]
-    },
-    {
-      "title": "Video: Monday morning rain and wind, then much cooler",
-      "description": "Monday brings morning rain and wind to Boston, with a StormTeam 5 Weather Alert in effect for the day.",
-      "link": "https://www.wcvb.com/article/video-monday-morning-rain-and-wind-then-much-cooler/74558215",
-      "source": "Wcvb",
-      "image": "https://kubrick.htvapps.com/vidthumb/c6f2e718-f08b-4a83-b916-dbf7c0c0ab8b/92a2d53b-fa0c-4670-8497-5983a2e3c412.jpg",
-      "published": "2026-11-29 23:01:00",
-      "category": [
-        "environment",
-        "top"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Bhopal Police Arrest Three Youths With 15 Grams Of MD Drugs Worth \u20b91.5 Lakh; Car Seized During Late-Night Operation",
-      "description": "Bhopal police arrested three youths aged 18-19 after allegedly recovering 15 grams of MD drugs during a late-night operation near Jhirniya. Police seized the contraband and a car collectively worth \u20b96.5 lakh. The accused were booked under the NDPS Act, and investigations are underway to trace the narcotics supply network.",
-      "link": "https://www.freepressjournal.in/bhopal/bhopal-police-arrest-three-youths-with-15-grams-of-md-drugs-worth-15-lakh-car-seized-during-late-night-operation",
-      "source": "The Free Press Journal",
-      "image": "https://media.assettype.com/freepressjournal/2026-11-29/y3gjqgsr/Utsav-story.jpeg",
-      "published": "2026-11-29 23:01:00",
-      "category": [
-        "crime",
-        "top"
-      ],
-      "country": [
-        "india"
-      ]
-    },
-    {
-      "title": "Carbios Shatters Asia Expansion Plans After Wankai Partnership Collapse \u2013 Polymer Price Trends",
-      "description": "French biotechnology pioneer Carbios has officially terminated its joint venture with Wankai New Materials, ending plans for a 50,000-tonne PET biorecycling facility in Haining, China. While the Asian project halts amid market volatility, Carbios advances key financing guarantees for its flagship French plant in Longlaville. The post Carbios Shatters Asia Expansion Plans After Wankai Partnership Collapse \u2013 Polymer Price Trends appeared first on Polyestertime.",
-      "link": "https://www.polyestertime.com/carbios-wankai-pet-biorecycling-collapse/",
-      "source": "Polyestertime",
-      "image": "https://www.polyestertime.com/wp-content/uploads/2026/11/Wankai-PET-30-11-2026.jpg",
-      "published": "2026-11-29 23:01:00",
-      "category": [
-        "top",
-        "science",
-        "technology"
-      ],
-      "country": [
-        "india"
-      ]
-    },
-    {
-      "title": "Reconomy Boosts UK Plastic Recycling Capacity Amid New EPR Fees",
-      "description": "Reconomy\u2019s Eurokey brand has opened a \u00a320m, 138,000-square-foot plastic recycling plant in Corby, Northamptonshire. Capable of processing 38,000 tonnes of retail transit packaging annually, the site launches just as the UK confirms modulated Extended Producer Responsibility (EPR) fees for 2026/27 and prepares for tighter Plastic Packaging Tax rules in April 2027. The post Reconomy Boosts UK Plastic Recycling Capacity Amid New EPR Fees appeared first on Polyestertime.",
-      "link": "https://www.polyestertime.com/uk-plastic-recycling-facility-reconomy-corby/",
-      "source": "Polyestertime",
-      "image": "https://www.polyestertime.com/wp-content/uploads/2026/11/Reconomy-25-11-2025-min.jpg",
-      "published": "2026-11-29 23:01:00",
-      "category": [
-        "environment",
-        "top"
-      ],
-      "country": [
-        "india"
-      ]
-    },
-    {
-      "title": "How Suntory Sustainable Packaging Pioneers a Bold Circular Future",
-      "description": "Suntory Beverage & Food Iberia has transitioned its entire La Casera range to 100% recycled PET bottles while eliminating plastic rings and aligning with Europe's accelerating Packaging and Packaging Waste Regulation (PPWR) momentum. The post How Suntory Sustainable Packaging Pioneers a Bold Circular Future appeared first on Polyestertime.",
-      "link": "https://www.polyestertime.com/suntory-sustainable-packaging-circular/",
-      "source": "Polyestertime",
-      "image": "https://www.polyestertime.com/wp-content/uploads/2026/11/Suntory-Beverage-Food-Europe-30-11-2026.jpg",
-      "published": "2026-11-29 23:01:00",
-      "category": [
-        "environment",
-        "top",
-        "business"
-      ],
-      "country": [
-        "india"
-      ]
-    },
-    {
-      "title": "Trump Plastics Overcapacity Tariffs: New Section 301 Duties Target 14 Economies",
-      "description": "The U.S. Trade Representative has explicitly named plastics among the sectors targeted by new Section 301 tariffs aimed at curbing global manufacturing overcapacity across 14 major economies. Here is what the proposed duties mean for resins, equipment, and supply chains The post Trump Plastics Overcapacity Tariffs: New Section 301 Duties Target 14 Economies appeared first on Polyestertime.",
-      "link": "https://www.polyestertime.com/trump-plastics-overcapacity-tariffs/",
-      "source": "Polyestertime",
-      "image": "https://www.polyestertime.com/wp-content/uploads/2026/11/plastics-tariffs-trump-30-11-2026.jpg",
-      "published": "2026-11-29 23:01:00",
-      "category": [
-        "top",
-        "business"
-      ],
-      "country": [
-        "india"
-      ]
-    },
-    {
-      "title": "rPET Demand Brazil Mexico Rises as Virgin PET Supply Tightens",
-      "description": "rPET demand rises in Brazil and Mexico as virgin PET tightens rPET demand is strengthening in Brazil and Mexico as tighter supplies of virgin polyethylene terephthalate (PET) and weaker local currencies make imported resin more expensive to replace. Recycled PET, or rPET, is drawing more interest from film and thermoformed packaging manufacturers, as well as... The post rPET Demand Brazil Mexico Rises as Virgin PET Supply Tightens appeared first on Polyestertime.",
-      "link": "https://www.polyestertime.com/rpet-demand-brazil-mexico/",
-      "source": "Polyestertime",
-      "image": "https://www.polyestertime.com/wp-content/uploads/2026/11/rPET-Brazil-Mexico-30-11-2026.jpg",
-      "published": "2026-11-29 23:01:00",
-      "category": [
-        "top",
-        "business"
-      ],
-      "country": [
-        "india"
-      ]
-    },
-    {
-      "title": "MindWave Innovations Signs Agreement with Digital Prizm to Build and Operate VishwasChain for ...",
-      "description": "MATAWAN, N.J., Nov. 29, 2026 (GLOBE NEWSWIRE) -- via IBN \u2014 MindWave Innovations Inc. (\u201cMindWave\u201d), a subsidiary of Apimeds Pharmaceuticals US, Inc. (NYSE American: APUS), has signed a 12-month technology services agreement with Singapore-based Digital Prizm Pte. Ltd. (\u201cDigital Prizm\u201d),\u2026",
-      "link": "https://www.postregister.com/business/mindwave-innovations-signs-agreement-with-digital-prizm-to-build-and-operate-vishwaschain-for/article_bcecbae5-fb3d-58dc-a9f1-4aea2cc9a1a1.html",
-      "source": "Postregister",
+      "title": "Brookvale Family Hub unveils edible wall to promote healthy eating",
+      "description": "Runcorn children learn healthy eating through a new edible living wall at Brookvale Family Hub, launched by Halton Borough Council, Farm Urban and health partners.",
+      "link": "https://www.runcornandwidnesworld.co.uk/news/26774147.edible-living-wall-project-launched-runcorn-family-hub/",
+      "source": "Runcorn And Widnes World",
       "image": null,
-      "published": "2026-11-29 23:00:58",
+      "published": "2026-11-30 13:00:00",
+      "category": [
+        "top",
+        "environment",
+        "health"
+      ],
+      "country": [
+        "united kingdom"
+      ]
+    },
+    {
+      "title": "Homeless sex offender driven out of seaside town spared jail",
+      "description": "A homeless sex offender who was meant to update police weekly of his whereabouts has appeared at Suffolk Magistrates Court.",
+      "link": "https://www.ipswichstar.co.uk/news/26773683.sex-offender-caught-suffolk-spared-jail-breach/",
+      "source": "Ipswich Star",
+      "image": "https://www.ipswichstar.co.uk/resources/images/19616627/",
+      "published": "2026-11-30 13:00:00",
+      "category": [
+        "crime",
+        "top",
+        "politics"
+      ],
+      "country": [
+        "united kingdom"
+      ]
+    },
+    {
+      "title": "Motorist narrowly avoids train after driving through barrier",
+      "description": "Motorist narrowly avoids train after driving through barrier",
+      "link": "https://www.irishnews.com/video/motorist-narrowly-avoids-train-after-driving-through-barrier-EAI2M2E5TNHXZDQDUKCFTABKLY/",
+      "source": "The Irish News",
+      "image": "https://www.irishnews.com/resizer/v2/https%3A%2F%2Fcloudfront-eu-central-1.images.arcpublishing.com%2Firishnews%2FGRJI5DEBBVF6BNJVAWLTPIDDAM.jpg?auth=176b3e226fe4cb82a4fb57b00745bc848ed0b3ac7309430d15253f5b8831c4ea&width=1200",
+      "published": "2026-11-30 13:00:00",
+      "category": [
+        "crime",
+        "top"
+      ],
+      "country": [
+        "united kingdom"
+      ]
+    },
+    {
+      "title": "State council releases 30-year plan for Colorado forest health",
+      "description": "A volunteer council that advises Colorado lawmakers on forest health policy released its recommendations for the next 30 years of forest stewardship this week. The report was created by the Colorado Forest Health Council, a group representing state and federal agencies, nonprofits, academia, utility providers and other stakeholders in the state\u2019s forests. The long-term recommendations [\u2026]",
+      "link": "https://www.denvergazette.com/2026/11/30/state-releases-30-year-plan-for-colorado-forest-health/",
+      "source": "Denver Gazette",
+      "image": "https://www.denvergazette.com/wp-content/uploads/2026/10/092926-cg-news-mgs-Maroon-bells-ouray_015-1.jpg",
+      "published": "2026-11-30 13:00:00",
+      "category": [
+        "environment",
+        "top"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Question of the Week: Do morality and character matter anymore among U.S. political, business and social leaders?",
+      "description": "Jensen Huang, who resigned in disgrace as CEO of Nvidia after it was revealed he's had multiple extra-marital affairs -- including one with a woman suspected of being a spy for China -- has been",
+      "link": "https://www.yourvalley.net/stories/question-of-the-week-do-morality-and-character-matter-anymore-among-us-political-business-and,745056",
+      "source": "The Daily Independent At Yourvalley.net",
+      "image": "https://cdn3.creativecirclemedia.com/yourvalley/large/20261031-144536-00c-QuestionsOfTheWeek.yellowNEW.jpg",
+      "published": "2026-11-30 13:00:00",
+      "category": [
+        "top",
+        "business",
+        "politics"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Everything to Know About the 2027 Honda Civic Hybrid Infotainment System",
+      "description": "The 2027 Honda Civic Hybrid complements its fuel-saving powertrain with a user-friendly infotainment system.",
+      "link": "https://www.kbb.com/reviews/everything-to-know-about-the-2027-honda-civic-hybrid-infotainment-system/",
+      "source": "Kelley Blue Book",
+      "image": "https://www.kbb.com/wp-content/uploads/2026/11/2027_honda_civic_interior_dashboard_view-1.jpg?w=300&quality=75&strip=all",
+      "published": "2026-11-30 13:00:00",
       "category": [
         "top",
         "technology"
@@ -141,13 +96,31 @@
       ]
     },
     {
-      "title": "Capital A appoints Low Kar Chuan as CFO",
-      "description": "The post Capital A appoints Low Kar Chuan as CFO appeared first on TD (Travel Daily Media) Travel Daily Media. The post Capital A appoints Low Kar Chuan as CFO appeared first on Travel Daily Media.",
-      "link": "https://www.traveldailymedia.com/capital-a-appoints-low-kar-chuan-as-cfo/",
-      "source": null,
-      "image": "https://storage.googleapis.com/stateless-www-live-traveldailymedia/2026/11/76a699a5-capital-a-cfo_low-kar-chuan.png",
-      "published": "2026-11-29 23:00:57",
+      "title": "Baltimore Baby Fund to provide cash assistance, resources for new parents",
+      "description": "Baltimore voters approved the Baltimore Baby Fund during the midterm general election, paving the way for cash payments and other resources for families with newborns. The initiative grew out of a grassroots campaign led by local school teachers and supported by several community organizations.",
+      "link": "https://www.afro.com/baltimore/baltimore-baby-fund-to-provide-cash-assistance-resources-for-new-parents-5a9f312f",
+      "source": "Afro American Newspapers",
+      "image": "https://public-assets-prod.pubgen.ai/brand_c52c4b4d-5b39-4d0a-856b-9c0c02643324/asset_44a3522f-f3a4-44ba-bb58-22edcf40ce28.jpg",
+      "published": "2026-11-30 13:00:00",
       "category": [
+        "top",
+        "business",
+        "politics"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Midwest cranberry growers find reasons to be thankful despite smaller crop",
+      "description": null,
+      "link": "https://www.mesabitribune.com/news/local/midwest-cranberry-growers-find-reasons-to-be-thankful-despite-smaller-crop/article_dd44be8d-1896-46b1-a392-b8c8f1ce1540.html",
+      "source": "Mesabi Tribune",
+      "image": null,
+      "published": "2026-11-30 13:00:00",
+      "category": [
+        "business",
+        "environment",
         "top"
       ],
       "country": [
@@ -155,13 +128,14 @@
       ]
     },
     {
-      "title": "ACLU seeks court order blocking Trump administration\u2019s efforts to unmask ICE critics on social media",
-      "description": "WASHINGTON (AP) \u2014 The Trump administration is abusing the grand jury process in an effort to unmask social media users anonymously criticizing its immigration enforcement tactics, civil rights attorneys claim in a federal court filing Friday. A federal class action, backed by the American Civil Liberties Union, seeks a court order enjoining the Justice Department [\u2026]",
-      "link": "https://www.dailypress.net/news/2026/11/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media/",
-      "source": "Daily Press",
-      "image": "https://ogden_images.s3.amazonaws.com/www.dailypress.net/images/2026/11/29142206/AP26304630966768.jpg",
-      "published": "2026-11-29 23:00:54",
+      "title": "17 dinners to save your energy for wrapping all those Christmas gifts",
+      "description": "Keep dinner simple while the gifts wait with 17 low-fuss recipes, including quick pasta, sheet pan gnocchi, hearty soups, savory stir-fries, pizza, and slow cooker chicken. The post 17 dinners to save your energy for wrapping all those Christmas gifts appeared\u2026",
+      "link": "https://www.bhpioneer.com/news/national_world_news/17-dinners-to-save-your-energy-for-wrapping-all-those-christmas-gifts/article_ba93af7e-ab02-5a66-aeb0-bd0195613634.html",
+      "source": "Bhpioneer",
+      "image": null,
+      "published": "2026-11-30 13:00:00",
       "category": [
+        "food",
         "top"
       ],
       "country": [
@@ -169,157 +143,63 @@
       ]
     },
     {
-      "title": "Panchang Today, November 30, 2026: Krishna Saptami under Ashlesha Nakshatra",
-      "description": "Panchang November 30 Today: Check the tithi, nakshatra, yoga, and planetary transits, along with today\u2019s auspicious and inauspicious timing",
-      "link": "https://www.hindustantimes.com/astrology/horoscope/panchang-today-november-30-2026-krishna-saptami-under-ashlesha-nakshatra-101795890605582.html",
-      "source": "Hindustan Times",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/11/28/1600x900/logo/Sage_and4463_jlns_1_1795890689977_68G8_1795890690260_iQmK_ac2d63b7-22a8-4669-85ae-c612e9d46328_CB8m.png",
-      "published": "2026-11-29 23:00:53",
+      "title": "Coconino High School holds annual FAFSA Night for students and families",
+      "description": "To get students ahead of the FAFSA application deadline, CHS hosted its annual FAFSA Night.",
+      "link": "https://azdailysun.com/news/local/coconino-high-school-holds-annual-fafsa-night-for-students-and-families/article_e59c6549-5f18-4e21-aaa9-cc4cc1645db4.html",
+      "source": "Arizona Daily Sun",
+      "image": "https://bloximages.chicago2.vip.townnews.com/azdailysun.com/content/tncms/assets/v3/editorial/e/c8/ec8a4ae3-341c-4abe-ada1-fa360a4163a3/6b03b0326fe03.image.jpg?resize=300%2C207",
+      "published": "2026-11-30 13:00:00",
       "category": [
-        "top",
-        "lifestyle"
+        "education",
+        "top"
       ],
       "country": [
-        "india"
+        "united states of america"
       ]
     },
     {
-      "title": "REBECCA ENGLISH: King is a careful pragmatist when dealing with Harry",
-      "description": "Birkhall is extremely private, with minimal staff and no prying lenses, making it the perfect location to invite, say, a particularly tricky relative to tea.",
-      "link": "https://www.dailymail.com/news/royals/article-16331089/REBECCA-ENGLISH-King-careful-pragmatist-dealing-Harry.html",
-      "source": "Mail Online",
-      "image": "https://i.dailymail.com/1s/2026/11/29/21/112796927-0-image-a-34_1795986305295.jpg",
-      "published": "2026-11-29 23:00:53",
+      "title": "Plans to turn Beatles' rooftop concert building into museum get green light",
+      "description": "Most of rooftop area to be built over with new exhibition space dedicated to band's legendary 1969 performance",
+      "link": "https://www.building.co.uk/news/plans-to-turn-beatles-rooftop-concert-building-into-museum-get-green-light/5145424.article",
+      "source": "Building",
+      "image": "https://d3sux4fmh2nu8u.cloudfront.net/Pictures/1024x536/6/0/9/2042609_beatlessavile3_741903_crop.jpg",
+      "published": "2026-11-30 13:00:00",
+      "category": [
+        "entertainment",
+        "environment",
+        "top"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "The rise of robot rizz, and what it means for founders",
+      "description": "Would you follow a robot the wrong way? What if it sounded like Steve Jobs? Researchers in Denmark\u2026",
+      "link": "https://techfundingnews.com/charismatic-robots-voice-ai-founders/",
+      "source": "Techfundingnews",
+      "image": "https://techfundingnews.com/wp-content/uploads/2026/11/AllGoodSpeakers-Robot-Voice-AI-.jpg",
+      "published": "2026-11-30 13:00:00",
       "category": [
         "top",
-        "politics",
-        "entertainment"
+        "science"
       ],
       "country": [
         "united kingdom"
       ]
     },
     {
-      "title": "New soil test cuts risks",
-      "description": "Australian grain growers could soon avoid millions of dollars in hidden crop damage thanks to a breakthrough soil-testing method developed [\u2026] The post New soil test cuts risks appeared first on The Murray Valley Standard.",
-      "link": "https://murrayvalleystandard.com.au/news/2026/11/30/new-soil-test-cuts-risks/",
-      "source": "The Murray Valley Standard",
-      "image": "https://murrayvalleystandard.com.au/wp-content/uploads/2026/11/adeluni_593442_01.jpg",
-      "published": "2026-11-29 23:00:51",
-      "category": [
-        "environment",
-        "top"
-      ],
-      "country": [
-        "australia"
-      ]
-    },
-    {
-      "title": "Harassed man drinks poison at police station",
-      "description": "The elderly couple has been living away from their son.",
-      "link": "https://www.thehansindia.com/odisha/harassed-man-drinks-poison-at-police-station-1147138",
-      "source": "The Hans India",
-      "image": "https://assets.thehansindia.com/h-upload/2026/11/30/1730257-hfh.webp",
-      "published": "2026-11-29 23:00:51",
-      "category": [
-        "crime",
-        "top"
-      ],
-      "country": [
-        "india"
-      ]
-    },
-    {
-      "title": "Sweeping reforms to boost organ transplants",
-      "description": "KUALA LUMPUR: The Health Ministry is moving to overhaul Malaysia\u2019s organ transplant services, with an additional transplant laboratory approved, plans for a centre in Sabah and groundwork underway for new legislation to govern organ and tissue transplantation.",
-      "link": "https://www.nst.com.my/news/nst-special/2026/11/1588745/sweeping-reforms-boost-organ-transplants",
-      "source": "New Straits Times",
-      "image": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/53E68F3BECFB776432E33E99F387ADA1_data.jpg",
-      "published": "2026-11-29 23:00:50",
-      "category": [
-        "top",
-        "health"
-      ],
-      "country": [
-        "malaysia"
-      ]
-    },
-    {
-      "title": "The Hidden Danger at Weddings: Why \u201cCold Pyros\u201d Must Be Banned Inside Marriage Halls",
-      "description": "N Nagarajan After Anirudh\u2013Kavya\u2019s wedding, and now the wedding of a Bihar DON MLA\u2019s daughter, weddings are once again making headlines. Yet another dangerous trend at today\u2019s weddings receives far less attention: the growing use of so-called \u201ccold pyros\u201d and spark-emitting crackers inside marriage halls. Weddings are meant to be occasions of joy, celebration and... The post The Hidden Danger at Weddings: Why \u201cCold Pyros\u201d Must Be Banned Inside Marriage Halls appeared first on OrangeNews9. The post The Hidden Danger at Weddings: Why \u201cCold Pyros\u201d Must Be Banned Inside Marriage Halls appeared first on OrangeNews9.",
-      "link": "https://orangenews9.com/the-hidden-danger-at-weddings-why-cold-pyros-must-be-banned-inside-marriage-halls/",
-      "source": "Orangenews9",
-      "image": "https://orangenews9.com/wp-content/uploads/2026/11/wedding.jpeg",
-      "published": "2026-11-29 23:00:48",
-      "category": [
-        "crime",
-        "politics",
-        "top"
-      ],
-      "country": [
-        "india"
-      ]
-    },
-    {
-      "title": "Miami star WR Toney to return for ACC title game vs. Wake Forest",
-      "description": "Miami star receiver Malachi Toney \"is a go\" for next weeks' ACC Championship game vs. Wake Forest after missing the last four games with an ankle sprain.",
-      "link": "https://www.tsn.ca/ncaa/football/article/miami-star-wr-toney-to-return-for-acc-title-game-vs-wake-forest-n1-50638173/",
-      "source": "Tsn",
-      "image": "https://www.tsn.ca/resizer/v2/PXVHY7EKFNASDJJGSDTZXP2XIM.jpg?auth=29253f80ef33f4abd183c1d91dfc43517ac572df2856d3a3e0b291dabf7fdcfb&smart=true&width=5400&height=3600",
-      "published": "2026-11-29 23:00:48",
+      "title": "AI privacy demand pushes Virginia startup Hardshell to early $5M seed",
+      "description": "Backed by Good Growth Capital and Moonshots Capital, the data security firm works to prevent chatbots from accessing confidential information.",
+      "link": "https://technical.ly/entrepreneurship/hardshell-raises-early-5m-seed-as-ai-data-privacy-demand-surges/",
+      "source": "Technically",
+      "image": "https://technically-wpengine.s3.us-east-1.amazonaws.com/technically/wp-content/uploads/2026/11/andrew-Schoka-hardshell-va-scaled.jpg",
+      "published": "2026-11-30 13:00:00",
       "category": [
         "top"
       ],
       "country": [
         "united states of america"
-      ]
-    },
-    {
-      "title": "Hats off! F1 star Jackie's family hails Mail dementia campaign",
-      "description": "For years she stood trackside in unwavering support of her husband. Now, Sir Jackie hails the Daily Mail's Dementia campaign, as he stands by Lady Stewart.",
-      "link": "https://www.dailymail.com/news/article-16331093/F1-Sir-Jackie-family-hails-Mail-dementia-campaign.html",
-      "source": "Mail Online",
-      "image": "https://i.dailymail.com/1s/2026/11/29/20/112796709-0-image-a-2_1795983625312.jpg",
-      "published": "2026-11-29 23:00:46",
-      "category": [
-        "sports",
-        "top",
-        "entertainment"
-      ],
-      "country": [
-        "united kingdom"
-      ]
-    },
-    {
-      "title": "BJD seeks repeal of amended mining law",
-      "description": "\u201cThe Jharkhand government has already passed a resolution against the MMDR Act in its Assembly.",
-      "link": "https://www.thehansindia.com/odisha/bjd-seeks-repeal-of-amended-mining-law-1147140",
-      "source": "The Hans India",
-      "image": "https://assets.thehansindia.com/h-upload/2026/11/30/1730255-mp.webp",
-      "published": "2026-11-29 23:00:46",
-      "category": [
-        "top",
-        "politics",
-        "business"
-      ],
-      "country": [
-        "india"
-      ]
-    },
-    {
-      "title": "Edai Business Fair 2026 promotes sustainable agriculture with Black Soldier Fly technology in Papua New Guinea",
-      "description": "Papua New Guinea's Edai Business Fair 2026 showcased innovative Black Soldier Fly technology, transforming organic waste into sustainable animal feed and fertiliser, supporting food security and livelihoods. The post Edai Business Fair 2026 promotes sustainable agriculture with Black Soldier Fly technology in Papua New Guinea appeared first on Hams Live News English.",
-      "link": "https://www.hamslive.com/news/2026/11/edai-business-fair-2026-promotes-sustainable-agriculture-with-black-soldier-fly-technology-in-papua-new-guinea/",
-      "source": "Hams Live News English",
-      "image": "https://www.hamslive.com/news/wp-content/uploads/2026/11/newsai-edai-business-fair-2026-promotes-sustainable-agric-246.jpg",
-      "published": "2026-11-29 23:00:45",
-      "category": [
-        "environment",
-        "top",
-        "business"
-      ],
-      "country": [
-        "india"
       ]
     }
   ]

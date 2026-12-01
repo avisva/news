@@ -1,53 +1,67 @@
 {
   "status": "success",
-  "totalResults": 3,
+  "totalResults": 4,
   "results": [
     {
-      "title": "REBECCA ENGLISH: King is a careful pragmatist when dealing with Harry",
-      "description": "Birkhall is extremely private, with minimal staff and no prying lenses, making it the perfect location to invite, say, a particularly tricky relative to tea.",
-      "link": "https://www.dailymail.com/news/royals/article-16331089/REBECCA-ENGLISH-King-careful-pragmatist-dealing-Harry.html",
-      "source": "Mail Online",
-      "image": "https://i.dailymail.com/1s/2026/11/29/21/112796927-0-image-a-34_1795986305295.jpg",
-      "published": "2026-11-29 23:00:53",
+      "title": "Homeless sex offender driven out of seaside town spared jail",
+      "description": "A homeless sex offender who was meant to update police weekly of his whereabouts has appeared at Suffolk Magistrates Court.",
+      "link": "https://www.ipswichstar.co.uk/news/26773683.sex-offender-caught-suffolk-spared-jail-breach/",
+      "source": "Ipswich Star",
+      "image": "https://www.ipswichstar.co.uk/resources/images/19616627/",
+      "published": "2026-11-30 13:00:00",
       "category": [
+        "crime",
         "top",
-        "politics",
-        "entertainment"
+        "politics"
       ],
       "country": [
         "united kingdom"
       ]
     },
     {
-      "title": "The Hidden Danger at Weddings: Why \u201cCold Pyros\u201d Must Be Banned Inside Marriage Halls",
-      "description": "N Nagarajan After Anirudh\u2013Kavya\u2019s wedding, and now the wedding of a Bihar DON MLA\u2019s daughter, weddings are once again making headlines. Yet another dangerous trend at today\u2019s weddings receives far less attention: the growing use of so-called \u201ccold pyros\u201d and spark-emitting crackers inside marriage halls. Weddings are meant to be occasions of joy, celebration and... The post The Hidden Danger at Weddings: Why \u201cCold Pyros\u201d Must Be Banned Inside Marriage Halls appeared first on OrangeNews9. The post The Hidden Danger at Weddings: Why \u201cCold Pyros\u201d Must Be Banned Inside Marriage Halls appeared first on OrangeNews9.",
-      "link": "https://orangenews9.com/the-hidden-danger-at-weddings-why-cold-pyros-must-be-banned-inside-marriage-halls/",
-      "source": "Orangenews9",
-      "image": "https://orangenews9.com/wp-content/uploads/2026/11/wedding.jpeg",
-      "published": "2026-11-29 23:00:48",
+      "title": "Trump\u2019s ballroom resembles \u2018parking deck at the airport\u2019 as structure begins to dominate",
+      "description": "After losing the midterm elections earlier this month, Trump showed off the ballroom he\u2019s building as he demonstrated the kind of detached behavior that voters around the country said was a key reason they opted to punish his party.",
+      "link": "https://www.themirror.com/news/politics/gallery/trumps-ballroom-resembles-parking-deck-2124979",
+      "source": "The Mirror Us",
+      "image": "https://i2-prod.themirror.com/incoming/article2124980.ece/ALTERNATES/s615/0_Trump-Returns-After-Thanksgiving-Washington-Dc-United-States-29-Nov-2026.jpg",
+      "published": "2026-11-30 13:00:00",
       "category": [
-        "crime",
-        "politics",
-        "top"
+        "politics"
       ],
       "country": [
-        "india"
+        "united states of america"
       ]
     },
     {
-      "title": "BJD seeks repeal of amended mining law",
-      "description": "\u201cThe Jharkhand government has already passed a resolution against the MMDR Act in its Assembly.",
-      "link": "https://www.thehansindia.com/odisha/bjd-seeks-repeal-of-amended-mining-law-1147140",
-      "source": "The Hans India",
-      "image": "https://assets.thehansindia.com/h-upload/2026/11/30/1730255-mp.webp",
-      "published": "2026-11-29 23:00:46",
+      "title": "Question of the Week: Do morality and character matter anymore among U.S. political, business and social leaders?",
+      "description": "Jensen Huang, who resigned in disgrace as CEO of Nvidia after it was revealed he's had multiple extra-marital affairs -- including one with a woman suspected of being a spy for China -- has been",
+      "link": "https://www.yourvalley.net/stories/question-of-the-week-do-morality-and-character-matter-anymore-among-us-political-business-and,745056",
+      "source": "The Daily Independent At Yourvalley.net",
+      "image": "https://cdn3.creativecirclemedia.com/yourvalley/large/20261031-144536-00c-QuestionsOfTheWeek.yellowNEW.jpg",
+      "published": "2026-11-30 13:00:00",
       "category": [
         "top",
-        "politics",
-        "business"
+        "business",
+        "politics"
       ],
       "country": [
-        "india"
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Baltimore Baby Fund to provide cash assistance, resources for new parents",
+      "description": "Baltimore voters approved the Baltimore Baby Fund during the midterm general election, paving the way for cash payments and other resources for families with newborns. The initiative grew out of a grassroots campaign led by local school teachers and supported by several community organizations.",
+      "link": "https://www.afro.com/baltimore/baltimore-baby-fund-to-provide-cash-assistance-resources-for-new-parents-5a9f312f",
+      "source": "Afro American Newspapers",
+      "image": "https://public-assets-prod.pubgen.ai/brand_c52c4b4d-5b39-4d0a-856b-9c0c02643324/asset_44a3522f-f3a4-44ba-bb58-22edcf40ce28.jpg",
+      "published": "2026-11-30 13:00:00",
+      "category": [
+        "top",
+        "business",
+        "politics"
+      ],
+      "country": [
+        "united states of america"
       ]
     }
   ]

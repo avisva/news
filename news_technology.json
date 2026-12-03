@@ -1,14 +1,45 @@
 {
   "status": "success",
-  "totalResults": 1,
+  "totalResults": 3,
   "results": [
     {
-      "title": "Out of office, on the coast - Inside Gold Coast",
-      "description": null,
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iTUVhZU5OVVdWYXAwejNSVVhTbEJQRl9MWm9nWlBzb3dsa3JWWUY1bThPVzZpWFdOdE5yWlkyaWg3NXRtMklUNWtiV0xXNUtrbGRqUUFuNHA?oc=5",
-      "source": "Google News",
-      "image": null,
-      "published": "2026-12-02 03:24:57",
+      "title": "Audi, BMW, and Mercedes Strike Back in China",
+      "description": "The Audi Q9, BMW iX3, and new Mercedes models: In Guangzhou, German premium automakers are showing how they plan to regain ground in China. Size and electric powertrains are their key strategies.",
+      "link": "https://www.all-about-industries.com/audi-bmw-and-mercedes-strike-back-at-the-guangzhou-auto-show-in-china-a-5eaaff1da07508a9d3aa180b44f73ea0/",
+      "source": "All About Industries",
+      "image": "http://www.all-about-industries.com/imagerss/FI6yL9DdLdKyt9bu2mO7o0o5dRE=/500x500/smart/filters:format(jpg):quality(80)/p7i.vogel.de/wcms/f5/46/f5467f8549bf6a2c754eda84bfa09ae4/a264915-largev1.jpeg",
+      "published": "2026-12-03 05:48:00",
+      "category": [
+        "top",
+        "technology"
+      ],
+      "country": [
+        "germany"
+      ]
+    },
+    {
+      "title": "China issues national guidelines for virtual power plant participation in electricity markets",
+      "description": "China\u2019s National Development and Reform Commission (NDRC) and National Energy Administration (NEA) have released national guidelines governing the participation of virtual power plants (VPPs) in electricity markets, establishing a common regulatory framework for their large-scale commercial operation. The guidelines, issued on Nov. 20 and published on Dec. 1, build on China\u2019s April 2025 policy to [\u2026] The post China issues national guidelines for virtual power plant participation in electricity markets appeared first on Power Wattz Solar | Off Grid Solar Solutions | Battery Backups.",
+      "link": "https://www.pandwsolar.com/china-issues-national-guidelines-for-virtual-power-plant-participation-in-electricity-markets/",
+      "source": "Power Wattz Solar | Off Grid Solar Solutions | Bat",
+      "image": "https://www.pandwsolar.com/wp-content/uploads/2026/12/Chinas_Guideline_for_VPP_Connection_to_Grid.jpg",
+      "published": "2026-12-03 05:47:44",
+      "category": [
+        "business",
+        "top",
+        "technology"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Fujifilm X-T6 Debuts With Major Autofocus Upgrades And 8K Video",
+      "description": "Fujifilm has unveiled its highly anticipated X-T6 mirrorless digital camera, introducing a new image processor, improved autofocus performance and enhanced video capabilities while retaining the retro styling of its predecessor. The successor to the X-T5 features a newly developed 40.2-megapixel back-illuminated X-Trans CMOS 6 HR sensor paired with Fujifilm\u2019s new X-Processor 6 imaging engine. Fujifilm\u2026 The post Fujifilm X-T6 Debuts With Major Autofocus Upgrades And 8K Video first appeared on SmartHouse.",
+      "link": "https://www.smarthouse.com.au/fujifilm-x-t6-debuts-with-major-autofocus-upgrades-and-8k-video/",
+      "source": "Smarthouse",
+      "image": "https://www.smarthouse.com.au/wp-content/uploads/2026/12/Fujifilm-2.png",
+      "published": "2026-12-03 05:47:39",
       "category": [
         "technology"
       ],

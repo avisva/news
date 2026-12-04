@@ -1,26 +1,36 @@
 {
   "status": "success",
-  "totalResults": 1,
+  "totalResults": 2,
   "results": [
     {
-      "title": "Flo Health Acquires Elektra Health as the Company Expands into Telemedicine",
-      "description": "LONDON--(BUSINESS WIRE)--Today, Flo Health, the #1 women's health app worldwide1 used by 1 in 4 women in the U.S.2, announced its expansion into telemedicine offerings. This will further Flo's mission to support women through every phase of their hormonal health journeys, from guidance to treatment. The newly launched program, Flo Clinic, will eventually offer virtual care that meets a broad spectrum of women's reproductive, hormonal and whole-body health needs. Flo's expansion into clinical ca",
-      "link": "http://www.businesswire.com/news/home/20261203753137/en/Flo-Health-Acquires-Elektra-Health-as-the-Company-Expands-into-Telemedicine/",
-      "source": "Businesswire",
-      "image": null,
-      "published": "2026-12-03 21:27:00",
+      "title": "ASX 100's Ramsay Health Care (ASX:RHC) Meets Shareholders After a Broker Upgrade - Kalkine Media",
+      "description": "Ramsay holds its AGM after an Ord Minnett upgrade. We look at what investors may watch, from costs to insurer negotiations.",
+      "link": "https://kalkinemedia.com/au/stocks/healthcare/asx-100s-ramsay-health-care-asxrhc-meets-shareholders-after-a-broker-upgrade",
+      "source": "Kalkine Media",
+      "image": "https://kalkinemedia.com/storage/uploads/large/Vaccinenb_12_04_2026_06_42_32_024424.jpg",
+      "published": "2026-12-04 06:42:00",
       "category": [
-        "health"
+        "health",
+        "business",
+        "top"
       ],
       "country": [
-        "germany",
-        "united states of america",
-        "france",
-        "canada",
-        "australia",
-        "china",
-        "united kingdom",
-        "japan"
+        "australia"
+      ]
+    },
+    {
+      "title": "How to Choose the Best Fertility Specialist in Bangalore",
+      "description": "New Delhi [India], December 3: Choosing the right fertility specialist is one of the most important decisions for couples planning to start or expand their family. Fertility challenges can be emotionally and physically demanding, and having the right medical guidance can make the journey more informed and manageable. With several fertility clinics and specialists in [...]",
+      "link": "https://pnndigital.com/health/how-to-choose-the-best-fertility-specialist-in-bangalore/",
+      "source": "Pnn",
+      "image": "https://pnndigital.com/wp-content/uploads/2026/12/PNN-2026-12-03T180410.345.jpg",
+      "published": "2026-12-04 06:41:56",
+      "category": [
+        "health",
+        "top"
+      ],
+      "country": [
+        "pakistan"
       ]
     }
   ]

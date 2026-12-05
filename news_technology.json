@@ -1,20 +1,52 @@
 {
   "status": "success",
-  "totalResults": 1,
+  "totalResults": 3,
   "results": [
     {
-      "title": "Alex Zhang and Samuel Yeh announce NeurIPS posters on long prompts and agent failures",
-      "description": "Zhang and Yeh say they\u2019ll present Recursive Language Models and OAT at NeurIPS Atlanta on December 9.",
-      "link": "https://digg.com/ai/9kt5bemm",
-      "source": "Digg",
-      "image": null,
-      "published": "2026-12-04 22:09:51",
+      "title": "Young North Dakotans lead AI usage, but fear economic toll",
+      "description": "North Dakotans fear advanced artificial intelligence will eliminate more jobs than it creates in the state over the next decade, with younger respondents leading the way in those concerns, the latest North Dakota Poll finds. Young adults are the heaviest users of AI, with 42% of 18- to 34-year olds reporting daily or weekly use, but they are also the most distressed that AI could displace jobs,...",
+      "link": "https://www.newrockfordtranscript.com/story/2026/12/07/news/young-north-dakotans-lead-ai-usage-but-fear-economic-toll/14792.html",
+      "source": "New Rockford Transcript",
+      "image": "https://www.newrockfordtranscript.com/home/cms_data/dfault/photos/stories/id/9/2/14792/.TEMP/s_topTEMP350x200-3380.jpeg",
+      "published": "2026-12-05 07:03:00",
+      "category": [
+        "technology",
+        "business",
+        "top"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Richter retires from road department",
+      "description": "Carter Richter is retiring from road work after nearly 20 years on the job for the Eddy County Road Department. Though his technical title was blade operator, he was a jack-of-all-trades. His former boss, road superintendent Todd Weber, says that Richter consistently went above and beyond what was asked of him. \"He's been a real good employee,\" Weber said. \"He did anything...",
+      "link": "https://www.newrockfordtranscript.com/story/2026/12/07/news/richter-retires-from-road-department/14788.html",
+      "source": "New Rockford Transcript",
+      "image": "https://www.newrockfordtranscript.com/home/cms_data/dfault/photos/stories/id/8/8/14788/.TEMP/s_topTEMP350x200-7876.jpeg",
+      "published": "2026-12-05 07:03:00",
+      "category": [
+        "technology",
+        "lifestyle",
+        "top"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "TSMC announces $100B investment in its Arizona chip campus",
+      "description": "Taiwan Semiconductor Manufacturing Company (TSMC), the world's largest manufacturer of advanced chips, has announced a $100 billion investment in its Arizona-based chip-making campus.",
+      "link": "https://www.newsbytesapp.com/news/business/tsmc-invests-100b-in-arizona-chip-campus-total-us-investment-rises/story",
+      "source": "Newsbytes",
+      "image": "https://i.cdn.newsbytesapp.com/images/l15120261205102127.jpeg",
+      "published": "2026-12-05 07:02:57",
       "category": [
         "technology",
         "top"
       ],
       "country": [
-        "united states of america"
+        "india"
       ]
     }
   ]

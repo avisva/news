@@ -1,17 +1,46 @@
 {
   "status": "success",
-  "totalResults": 1,
+  "totalResults": 3,
   "results": [
     {
-      "title": "Bitcoin Crashes Below $50,000 As Quantum Computing Threat Sparks Crypto Sell-Off",
-      "description": "Bitcoin's price fell below $50,000 for the first time in three years, driven by concerns over AI and quantum computing's impact on encryption security.",
-      "link": "https://www.timesnownews.com/world/us/us-news/bitcoin-crashes-below-50000-as-quantum-computing-threat-sparks-crypto-sell-off-article-156614840",
-      "source": "Times Now News",
-      "image": null,
-      "published": "2026-12-04 22:09:48",
+      "title": "Rajnath Singh Invites Global Defence Leaders to Aero India 2027, Calls for Stronger International Partnerships",
+      "description": "Defence Minister Rajnath Singh invited defence ministers, military chiefs, senior officials and aerospace industry leaders from friendly nations to participate in Aero India 2027, emphasising joint development, co-production and resilient international defence partnerships.",
+      "link": "https://kolkatatoday.com/rajnath-singh-invites-global-leaders-aero-india-2027",
+      "source": "Kolkata Today",
+      "image": "https://kolkatatoday.com/uploads/2026/12/46761bd1ab4e6e6b-large.jpg",
+      "published": "2026-12-05 07:03:00",
       "category": [
-        "breaking",
+        "politics",
         "top"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "TSMC announces $100B investment in its Arizona chip campus",
+      "description": "Taiwan Semiconductor Manufacturing Company (TSMC), the world's largest manufacturer of advanced chips, has announced a $100 billion investment in its Arizona-based chip-making campus.",
+      "link": "https://www.newsbytesapp.com/news/business/tsmc-invests-100b-in-arizona-chip-campus-total-us-investment-rises/story",
+      "source": "Newsbytes",
+      "image": "https://i.cdn.newsbytesapp.com/images/l15120261205102127.jpeg",
+      "published": "2026-12-05 07:02:57",
+      "category": [
+        "technology",
+        "top"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "Maharashtra FDA suspends licences of Karan Johar-linked Neuma and Malaika Arora's Scarlett House Cafe after rats, cockroaches and reused oil found: Report",
+      "description": "The Maharashtra Food and Drug Administration (FDA) has suspended the food business licences of five eateries in Mumbai following inspections that revealed several hygiene and food safety violations. Among the establishments facing action are Neuma, a restaurant in Colaba associated with filmmaker Karan Johar, and Scarlett House Cafe in Bandra West, associated with actor Malaika Arora. According to the reports, the action is part of a larger inspection drive being conducted across Maharashtra under the leadership of FDA Commissioner Tukaram Mundhe. The state-wide operation has reportedly resulted in the suspension of 65 food business licences across restaurants, state transport canteens and quick-commerce warehouses. During an inspection at Neuma in Colaba, FDA officials reportedly discovered rat and cockroach infestations on the premises. Inspectors also reportedly found larvae and worms in clogged drains located near food-handling areas. According to an NDTV report, officials further raised concerns over chemicals being stored close to food-preparation equipment, along with several lapses in cleaning and sanitation practices. Scarlett House Cafe in Bandra West was also found to have multiple food safety concerns. As reported by NDTV, inspectors observed highly unhygienic conditions at the establishment and flagged the repeated use of frying oil. They also discovered an unauthorised room being used for storing raw materials. Following the inspection, the FDA suspended the cafe's food business licence with immediate effect. The action against the five Mumbai eateries forms part of a broader crackdown on food safety violations across the state. During the inspection drive, the FDA reportedly seized suspected substandard food products worth Rs 11.51 lakh and prohibited food stock valued at Rs 1.09 crore. The department has also registered 11 FIRs and arrested 12 people in connection with the violations uncovered during the operation. The ongoing inspections are aimed at identifying food safety lapses and ensuring that establishments comply with the required hygiene and food handling standards.",
+      "link": "https://www.bollywoodhungama.com/news/bollywood/maharashtra-fda-suspends-licences-of-karan-johar-linked-neuma-and-malaika-aroras-scarlett-house-cafe-after-rats-cockroaches-and-reused-oil-found-report/",
+      "source": "Bollywood Hungama",
+      "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/620x450-0512026-1.jpg-1.jpeg",
+      "published": "2026-12-05 07:02:57",
+      "category": [
+        "entertainment"
       ],
       "country": [
         "india"

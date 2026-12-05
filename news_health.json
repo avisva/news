@@ -1,21 +1,35 @@
 {
   "status": "success",
-  "totalResults": 1,
+  "totalResults": 2,
   "results": [
     {
-      "title": "Nunavik health board promotes community initiatives during activism campaign",
-      "description": "Newspaper of record for Nunavut, and the Nunavik territory of Quebec",
-      "link": "https://nunatsiaq.com/stories/article/nunavik-health-board-promotes-community-initiatives-during-activism-campaign/",
-      "source": "Nunatsiaq",
-      "image": "https://cdn.nunatsiaq.com/wp-content/uploads/2026/12/IMG_1241-1200x630.png",
-      "published": "2026-12-04 13:30:59",
+      "title": "Neuroone Medical Technologies Corp\u6536\u5230\u7d0d\u65af\u9054\u514b\u9664\u724c\u901a\u77e5",
+      "description": null,
+      "link": "https://hk.investing.com/news/sec-filings/article-93CH-1791720",
+      "source": "Investing \u9999\u6e2f",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
+      "published": "2026-12-04 22:10:00",
+      "category": [
+        "top",
+        "health"
+      ],
+      "country": [
+        "china"
+      ]
+    },
+    {
+      "title": "Blenrep's Second Act: What the Updated NCCN Guidelines Mean for Pharmacists",
+      "description": "Michael Singel, clinical pharmacy specialist at the Johns Hopkins Hospital, explains the updated NCCN guidelines for belantamab mafodotin in multiple myeloma.",
+      "link": "https://www.pharmacytimes.com/view/blenrep-s-second-act-what-the-updated-nccn-guidelines-mean-for-pharmacists",
+      "source": "Pharmacy Times",
+      "image": "https://cdn.sanity.io/images/0vv8moc6/pharmacytimes/d81b1f6182c3b1648c19c4859e475dc7596f0e8c-1080x1080.png",
+      "published": "2026-12-04 22:10:00",
       "category": [
         "health",
-        "lifestyle",
         "top"
       ],
       "country": [
-        "canada"
+        "united states of america"
       ]
     }
   ]

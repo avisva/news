@@ -1,14 +1,30 @@
 {
   "status": "success",
-  "totalResults": 3,
+  "totalResults": 4,
   "results": [
     {
-      "title": "Long Ditton Residents Fight Virgin Media O2 Over WWII Shelter",
-      "description": "Locals in Long Ditton, Surrey, oppose a Virgin Media O2 5G mast planned for a historic air raid shelter. The community demands preservation of the site for educational purposes.",
-      "link": "https://us.headtopics.com/news/long-ditton-residents-fight-virgin-media-o2-over-wwii-90450930",
-      "source": "Headtopics",
-      "image": null,
-      "published": "2026-12-04 13:31:00",
+      "title": "Prez Mahama says Otumfuo talked him out of quitting politics for a UDS lectureship",
+      "description": "He says he agreed to be Professor Mills' running mate for one term only, then was sworn in as President when Mills died.",
+      "link": "https://3news.com/news/politics/mahama-otumfuo-uds-running-mate",
+      "source": "3news",
+      "image": "https://media.3news.com/medmahamaimpact-mahamaimpact-prez-mahama-speaks-into-a-micro-1200x675.webp",
+      "published": "2026-12-04 22:10:00",
+      "category": [
+        "politics",
+        "top",
+        "education"
+      ],
+      "country": [
+        "ghana"
+      ]
+    },
+    {
+      "title": "New Canaan Police Offer Winter Vehicle Safety Tips",
+      "description": "Police have an important reminder for New Canaan residents about their vehicles during the colder winter months.",
+      "link": "https://patch.com/connecticut/newcanaan/new-canaan-police-offer-winter-vehicle-safety-tips",
+      "source": "Patch",
+      "image": "https://patch.com/img/cdn20/users/22878689/20261204/050949/styles/patch_image/public/img-3306___04170117659.jpg",
+      "published": "2026-12-04 22:09:56",
       "category": [
         "crime",
         "politics",
@@ -19,29 +35,30 @@
       ]
     },
     {
-      "title": "French police \u2018forcibly remove\u2019 journalists covering small-boat crossings - The Telegraph",
-      "description": "French police \u2018forcibly remove\u2019 journalists covering small-boat crossings The Telegraph Moment journalists covering Channel crossings held by French police as migrants board boat LBC Migrants handed life jackets as dozens wade out to small boats bound for UK & French cops watch on The Sun French riot police haul British journalists off beach while letting migrants board small boats undisturbed GB News British anti-immigration activist provokes migrants before Channel crossing Arab News",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUTdwcGQ3ZFhSdFNzZWQ4eXZrekZ4cDhfNUFQRHhOOFR1N0VYWUxWblpUN2JfUDllNXBUaTRRR0Y4WmwxYVlBbkZIMzVlaXFpcEtVNndtRUExangxWU8za3VZVWpzby1BdkwtYzRsbV9naWlLbFpRRVo0d3BOWUxxeFJLa19XUEs5aWJNRWFmUVE3RHRhSGNQbmdZLUh3V3M?oc=5",
-      "source": "Google News",
-      "image": null,
-      "published": "2026-12-04 13:31:00",
+      "title": "Federal Movers & Shakers | December 4, 2026",
+      "description": "Tracking leadership changes across the federal government",
+      "link": "https://federalnewsnetwork.com/leadership-connect/2026/12/federal-movers-shakers-december-4/",
+      "source": "Federal News Network",
+      "image": "https://federalnewsnetwork.com/wp-content/uploads/2026/07/Leadership_Connect-Logo-Stacked-social-1.png",
+      "published": "2026-12-04 22:09:55",
       "category": [
-        "politics",
-        "top"
+        "politics"
       ],
       "country": [
-        "united kingdom"
+        "united states of america"
       ]
     },
     {
-      "title": "Washington Voted to Protect Girls' Sports. A Judge Just Blocked the Measure From Taking Effect.",
-      "description": "On November 3, voters in Washington overwhelmingly passed I-638, a measure that would protect girls' sports by requiring athletes to...",
-      "link": "https://townhall.com/news/amy-curtis/2026/12/04/judge-blocks-washington-bill-to-protect-girls-sports-n2687489",
-      "source": "Townhall",
-      "image": "https://media.townhall.com/cdn/hodl/2026/23/94a01552-422f-48c4-b2fb-7f99098b76fd.jpg",
-      "published": "2026-12-04 13:30:57",
+      "title": "Data center proposal finds moderate support at Town of Massena special board meeting",
+      "description": "MASSENA -- It was a decidedly different tone at times during a special meeting of the Massena Town Board as officials took comments for more than two-and-half hours from the public. The topic ...",
+      "link": "https://northcountrynow.com/stories/data-center-proposal-finds-moderate-support-at-town-of-massena-special-board-meeting,403438",
+      "source": "North Country Now",
+      "image": "https://zeta.creativecirclecdn.com/ncn/large/20261204-145518-ea3-Data%20Center.jpg",
+      "published": "2026-12-04 22:09:50",
       "category": [
-        "politics"
+        "politics",
+        "business",
+        "top"
       ],
       "country": [
         "united states of america"

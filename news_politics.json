@@ -1,94 +1,30 @@
 {
   "status": "success",
-  "totalResults": 8,
+  "totalResults": 3,
   "results": [
     {
-      "title": "Centre asks Bihar govt to strengthen dairy cooperatives, revive defunct milk societies",
-      "description": "Centre asks Bihar govt to strengthen dairy cooperatives, revive defunct milk societies",
-      "link": "https://timesofindia.indiatimes.com/city/patna/centre-asks-bihar-govt-to-strengthen-dairy-cooperatives-revive-defunct-milk-societies/articleshow/136482169.cms",
-      "source": "The Times Of India",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136482168/136482168.jpg",
-      "published": "2026-12-05 13:27:52",
+      "title": "Editorial: A seat at the table, and a name on the card \u2014 transparency and holding to a standard",
+      "description": "Readers have noticed the changes at The Daily Courier. The front page looks different, and the news inside it reaches further than it used to, from council chambers in Prescott Valley to decisions in Phoenix and Washington that land on\u2026",
+      "link": "https://www.dcourier.com/features/editorial-a-seat-at-the-table-and-a-name-on-the-card-transparency-and-holding/article_e17193ff-b952-440a-85ab-11bb16af019d.html",
+      "source": "Prescott Daily Courier",
+      "image": null,
+      "published": "2026-12-05 21:52:00",
       "category": [
         "politics",
-        "business",
-        "top"
+        "business"
       ],
       "country": [
-        "india"
+        "united states of america"
       ]
     },
     {
-      "title": "Interior Ministry Sends Warning to Gachagua Ahead of January Protests",
-      "description": "The latest remarks come a day after Gachagua warned that Kenyans could stage massive demonstrations if concerns about the 2027 General Election were ignored.",
-      "link": "https://www.kenyans.co.ke/news/130038-murkomen-issues-warning-gachagua-over-january-protests-says-govt-ready",
-      "source": "Kenyans",
-      "image": "https://www.kenyans.co.ke/files/styles/article_style/public/images/media/murkomen_21.jpg.webp?h=fc8afe5e&itok=zhGOjfjS",
-      "published": "2026-12-05 13:27:43",
+      "title": "Texas college removes painting of Hindu deity holding Trump\u2019s severed head",
+      "description": "A graphic student painting depicting a Hindu deity holding a severed head resembling President Donald Trump has been removed from a Texas community college campus exhibit, a trustee confirmed. The post Texas college removes painting of Hindu deity holding Trump\u2019s severed head appeared first on Whatfinger Wire News.",
+      "link": "https://www.christianpost.com/news/texas-college-removes-artwork-of-hindu-deity-holding-trumps-head.html",
+      "source": "Whatfinger News",
+      "image": "https://cdn.christianpost.com/files/original/thumbnail/27/29/272965.jpg",
+      "published": "2026-12-05 21:51:55",
       "category": [
-        "politics",
-        "top"
-      ],
-      "country": [
-        "kenya"
-      ]
-    },
-    {
-      "title": "Former Dhaka city BCL leader arrested in Lalmonirhat",
-      "description": "Maksudunnabi, a former vice-president of the banned BCL's Dhaka north unit, was attempting to organise an anti-govt procession, say police",
-      "link": "https://www.thedailystar.net/news/politics/news/former-dhaka-city-bcl-leader-arrested-lalmonirhat-4353401",
-      "source": "The Daily Star",
-      "image": "https://images.thedailystar.net/sites/default/files/uploads/2023/06/18/ds-logo-share.jpeg",
-      "published": "2026-12-05 13:27:42",
-      "category": [
-        "crime",
-        "politics",
-        "top"
-      ],
-      "country": [
-        "bangladesh"
-      ]
-    },
-    {
-      "title": "Congress to Mobilize Against Assam Government's Land Revenue Hike",
-      "description": "The Congress party in Assam is gearing up for extensive protests against the government's decision to raise land revenue, which they claim adds to the financial burden on citizens already facing high prices. Gaurav Gogoi, the APCC president, criticized the Chief Minister for not recognizing the struggles of the people. He also addressed concerns regarding the recent delimitation bill, warning that it could negatively impact the Adivasi and Tea Tribe communities. With younger voters increasingly disillusioned, Gogoi believes there is a growing desire for change in the upcoming elections.",
-      "link": "https://gyanhigyan.com/national/congress-to-mobilize-against-assam-governments-land-revenue/cid19626004.htm",
-      "source": "Gyanhigyan",
-      "image": "https://gyanhigyan.com/static/c1e/client/99589/downloaded/d8b493066af0eb5bb0f0c0c1db87d0aa.webp?width=1280&height=720&resizemode=4",
-      "published": "2026-12-05 13:27:34",
-      "category": [
-        "politics",
-        "business",
-        "top"
-      ],
-      "country": [
-        "india"
-      ]
-    },
-    {
-      "title": "INEC devolves PVC collection from LGAs to wards",
-      "description": "The Independent National Electoral Commission, NEC, has devolved the collection of Permanent Voter Cards, PVCs, from local government areas, LGAs, to registration areas, RAs, nationwide. The commission stated this in a statement issued on Friday by Mohammed Haruna, National Commissioner and Chairman, Information and Voter Education Committee, in Abuja. Mr Haruna said that the decision [\u2026] The post INEC devolves PVC collection from LGAs to wards appeared first on Daily Nigerian.",
-      "link": "https://dailynigerian.com/inec-devolves-pvc-collection/",
-      "source": "Daily Nigerian News",
-      "image": "https://i0.wp.com/dailynigerian.com/wp-content/uploads/2020/09/PVC.jpg?quality=80&ssl=1",
-      "published": "2026-12-05 13:27:33",
-      "category": [
-        "politics",
-        "top"
-      ],
-      "country": [
-        "nigeria"
-      ]
-    },
-    {
-      "title": "Canada Plans Major Overhaul of Passport Checks at US Border",
-      "description": "Canada plans to introduce digital identity checks at 117 highway border crossings, reducing need to present physical passports.",
-      "link": "https://www.newsweek.com/canada-plans-major-overhaul-of-passport-checks-at-us-border-12796680",
-      "source": "Newsweek",
-      "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2197652078.jpg?w=1600&h=900&q=88",
-      "published": "2026-12-05 13:27:32",
-      "category": [
-        "technology",
         "politics",
         "top"
       ],
@@ -97,33 +33,18 @@
       ]
     },
     {
-      "title": "NA President to pay official visits to Kazakhstan, Russia",
-      "description": "The visits are made at the invitation of Kazakhstan's Kurultai Chairman Aibek Dadebay and Chairman of the State Duma of the Federal Assembly of the Russian Federation Vyacheslav Volodin, according to the Ministry of Foreign Affairs. Kazakhstan sees strong potential to expand cooperation with Viet Nam in multiple sectors Viet Nam, Kazakhstan boost experience sharing in cultural industry development Russia promotes e-commerce cooperation with Viet Nam Viet Nam, Russia promote sci-tech cooperation in security",
-      "link": "https://en.nhandan.vn/na-president-to-pay-official-visits-to-kazakhstan-russia-post170021.html",
-      "source": "B\u00e1o Nh\u00e2n D\u00e2n \u0110i\u1ec7n T\u1eed",
-      "image": "https://en-cdn.nhandan.vn/images/PGsdfWzXfw3FSVNqQeLLm0WnHh29tUBsJfHYyabQ5hzBEzymCowA03Z2xoVryK6LYANvSut4_bDWYAqsewANVuApMnwtNcn9d1DZNSpdoLJnvgPC5_QdTBZ4Ay7Ah6zW0jdStblLwua1evnw1XI8xRFdaCEMANeatwRO1Wd0bVECwsjMddfwnhX-a0MHNzM7/vna-potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-pho-chu-tich-quoc-hoi-cong-hoa-lien-bang-duc.jpg.webp",
-      "published": "2026-12-05 13:27:25",
+      "title": "Canada offers $30,000 loan support for skilled immigrants [How to apply]",
+      "description": "The government explained that people educated and trained outside Canada who intend to work in regulated occupations or compulsory trades must undergo a credential recognition process in the province or territory where they plan to work. The post Canada offers $30,000 loan support for skilled immigrants [How to apply] appeared first on Vanguard News.",
+      "link": "https://www.vanguardngr.com/2026/12/canada-offers-30000-loan-support-for-skilled-immigrants-how-to-apply/",
+      "source": "Vanguard News",
+      "image": null,
+      "published": "2026-12-05 21:51:54",
       "category": [
         "politics",
         "top"
       ],
       "country": [
-        "vietnam"
-      ]
-    },
-    {
-      "title": "UAE President and Greek PM discuss expanding strategic partnership",
-      "description": "UAE President His Highness Sheikh Mohamed bin Zayed Al Nahyan met Greek Prime Minister Kyriakos Mitsotakis on Saturday to discuss strengthening cooperation between the two countries across a range of priority sectors.",
-      "link": "https://www.dubaieye1038.com/news/local/uae-president-and-greek-pm-discuss-expanding-strategic-partnership/",
-      "source": "Dubai Eye 103.8",
-      "image": "https://mmo.aiircdn.com/265/6b14110602a6b97a61a.jpg",
-      "published": "2026-12-05 13:27:21",
-      "category": [
-        "politics",
-        "top"
-      ],
-      "country": [
-        "united arab emirates"
+        "nigeria"
       ]
     }
   ]

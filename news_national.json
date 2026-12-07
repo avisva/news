@@ -1,16 +1,32 @@
 {
   "status": "success",
-  "totalResults": 1,
+  "totalResults": 2,
   "results": [
     {
-      "title": "Kia Seltos gets discounts of up to Rs 40,000 in December 2026",
-      "description": "December benefits extend to the entire Kia India line-up, save for the EV6 and EV9.",
-      "link": "https://www.autocarindia.com/car-news/kia-seltos-gets-discounts-of-up-to-rs-40000-in-december-2026-441495",
-      "source": "Autocar India",
-      "image": "https://asset.autocarindia.com/static/news/images/20261203_092621_f7a36e99.jpg",
-      "published": "2026-12-06 06:30:00",
+      "title": "Modi Visits Madurai Temple",
+      "description": "The BJP reacted sharply saying that should the PM sit at home. He was in Tirupati and from he went to Madurai and bowed in reverence to the Thirupparankundram Deepathoon",
+      "link": "https://www.thehansindia.com/news/national/modi-visits-madurai-temple-1148998",
+      "source": "The Hans India",
+      "image": "https://assets.thehansindia.com/h-upload/2026/12/06/1732364-p.webp",
+      "published": "2026-12-06 12:55:52",
       "category": [
-        "technology",
+        "politics",
+        "top",
+        "lifestyle"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "Congress Sweeps Ladakh\u2019s Maiden Hill Council Polls, Emerges As Single Largest Force With 50 Seats",
+      "description": "Srinagar, Dec 6: In a major political verdict, the Congress has emerged as the single largest political force in Ladakh\u2019s first-ever elections to eight Autonomous Hill Development Councils, bagging 50 seats. The BJP, which was hoping for a strong show, has been restricted to just 20 seats. Independent candidates have put up a remarkable performance, [\u2026]",
+      "link": "https://roshankashmir.net/2026/12/06/congress-sweeps-ladakhs-maiden-hill-council-polls-emerges-as-single-largest-force-with-50-seats/",
+      "source": "Roshan Kashmir",
+      "image": "https://i0.wp.com/roshankashmir.net/wp-content/uploads/2026/12/IMG_20261206_182417.jpg",
+      "published": "2026-12-06 12:55:51",
+      "category": [
+        "politics",
         "top"
       ],
       "country": [

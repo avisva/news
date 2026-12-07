@@ -1,49 +1,130 @@
 {
   "status": "success",
-  "totalResults": 3,
+  "totalResults": 8,
   "results": [
     {
-      "title": "Gulf energy firms pivot on Iran war",
-      "description": "Middle East oil and gas producers are accelerating overseas investments and building stockpiles, signalling that they expect years of supply disruption as hopes fade for a durable end to US President Donald Trump\u2019s Iran war. Energy consumers will likely foot the bill for years to come.",
-      "link": "https://www.bangkokpost.com/opinion/opinion/3367886/gulf-energy-firms-pivot-on-iran-war",
-      "source": "Bangkok Post",
-      "image": "https://static.bangkokpost.com/media/content/20261207/c1_3367886.jpg",
-      "published": "2026-12-06 21:29:00",
+      "title": "Schumer to Step Down in 2028 After Decades as Democratic Leader",
+      "description": "Senate Majority Leader Chuck Schumer announces he will not seek reelection in 2028, paving the way for generational change after leading Democrats for decades and surviving a recent leadership challenge.",
+      "link": "https://us.headtopics.com/news/schumer-to-step-down-in-2028-after-decades-as-democratic-90522892",
+      "source": "Headtopics",
+      "image": "https://i.headtopics.com/images/2026/12/7/adndotcom/schumer-to-step-down-in-2028-after-decades-as-demo-schumer-to-step-down-in-2028-after-decades-as-demo-5C774EB84471381E8E635AA2DE7C9849-16x9.webp",
+      "published": "2026-12-07 11:34:00",
       "category": [
+        "top",
         "politics"
       ],
       "country": [
-        "thailand"
+        "united states of america"
       ]
     },
     {
-      "title": "A call for rebuilding global trust through accountability",
-      "description": "Khaled Al Hameidi DohaRedefining international trust requires a shift from political declarations to measurable action, stronger accountability and long-term investment in people,...",
-      "link": "https://www.qatar-tribune.com/article/268433/nation/a-call-for-rebuilding-global-trust-through-accountability",
-      "source": "Qatar Tribune",
-      "image": "https://www.qatar-tribune.com/watanqatartribune/uploads/images/2026/12/07/409794.jpg",
-      "published": "2026-12-06 21:29:00",
+      "title": "Ukraine: Zelenskyy to meet with UK's Andy Burnham in London",
+      "description": "Ukrainian President Volodymyr Zelenskyy is in the UK for a parliamentary summit and a meeting with UK Prime Minister Andy Burnham. France has warned that Russia will continue to intensify attacks against civilians.",
+      "link": "https://www.dw.com/en/ukraine-zelenskyy-to-meet-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-rdf",
+      "source": "Dw Akademie",
+      "image": "https://static.dw.com/image/80155358_804.jpg",
+      "published": "2026-12-07 11:34:00",
       "category": [
-        "politics",
-        "top"
+        "top",
+        "politics"
       ],
       "country": [
-        "qatar"
+        "germany"
       ]
     },
     {
-      "title": "Qatar supports efforts to achieve peace, stability in Afghanistan",
-      "description": "QNADohaMinister of State at the Ministry of Foreign Affairs HE Dr Mohammed bin Abdulaziz bin Saleh Al Khulaifi on Sunday opened the Meeting of Special Envoys on Afghanistan held on...",
-      "link": "https://www.qatar-tribune.com/article/268437/nation/qatar-supports-efforts-to-achieve-peace-stability-in-afghanistan",
-      "source": "Qatar Tribune",
-      "image": "https://www.qatar-tribune.com/watanqatartribune/uploads/images/2026/12/07/409798.jpg",
-      "published": "2026-12-06 21:29:00",
+      "title": "King Charles gets urgent message after secret Harry meeting: 'Alarming'",
+      "description": "King Charles gets urgent message after secret Harry meeting: 'Alarming' King Charles has been warned of huge damage to the monarch as Prince Harry's matter keeps on lingering without the monarch's clear stance. The Duke and Duchess of Sussex returned to the UK for an extended stay...",
+      "link": "https://www.geo.tv/latest/694154-king-charles-gets-urgent-message-after-secret-harry-meeting-alarming",
+      "source": "Geo Tv",
+      "image": "https://www.geo.tv/assets/uploads/updates/2026-12-07/694154_043650_updates.jpg",
+      "published": "2026-12-07 11:34:00",
       "category": [
-        "politics",
-        "top"
+        "crime",
+        "top",
+        "politics"
       ],
       "country": [
-        "qatar"
+        "pakistan"
+      ]
+    },
+    {
+      "title": "Court of Appeal upholds couple\u2019s acquittal over alleged neglect of one-year-old child in Kelantan",
+      "description": "PUTRAJAYA, Dec 7 \u2014 The Court of Appeal today upheld the acquittal and discharge of a couple accused of neglecting a one-...",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/07/court-of-appeal-upholds-couples-acquittal-over-alleged-neglect-of-one-year-old-child-in-kelantan/246370",
+      "source": "Malay Mail",
+      "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/07/378564.webp",
+      "published": "2026-12-07 11:34:00",
+      "category": [
+        "crime",
+        "top",
+        "politics"
+      ],
+      "country": [
+        "malaysia",
+        "singapore"
+      ]
+    },
+    {
+      "title": "Ukraine: Zelenskyy meets with UK's Andy Burnham in London",
+      "description": "Ukrainian President Volodymyr Zelenskyy is in the UK for a parliamentary summit and a meeting with UK Prime Minister Andy Burnham. France has warned that Russia will continue to intensify attacks against civilians.",
+      "link": "https://www.dw.com/en/ukraine-zelenskyy-meets-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-rdf",
+      "source": "Dw Akademie",
+      "image": "https://static.dw.com/image/80155358_804.jpg",
+      "published": "2026-12-07 11:34:00",
+      "category": [
+        "top",
+        "politics"
+      ],
+      "country": [
+        "germany"
+      ]
+    },
+    {
+      "title": "CFP selection outrage and Michigan's coaching search: Acho reacts, Talty reports",
+      "description": "Emmanuel Acho criticizes Indiana's CFP treatment, while John Talty reports Michigan figures gauged Kalen DeBoer's interest.",
+      "link": "https://digg.com/sports/lb3kbc4a",
+      "source": "Digg",
+      "image": null,
+      "published": "2026-12-07 11:33:58",
+      "category": [
+        "top",
+        "sports",
+        "politics"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Sharad Pawar was in favour of Delimitation six months ago, says Jitendra Awhad in Maharashtra Assembly",
+      "description": "Nagpur, Dec 7 (SocialNews.XYZ) NCP(SP) MLA, Jitendra Awhad on Monday revealed in the Maharashtra Legislative Assembly that party chief Sharad Pawar had decided to support delimitation six months ago. Participating in the debate on the... The post Sharad Pawar was in favour of Delimitation six months ago, says Jitendra Awhad in Maharashtra Assembly appeared first on Social News XYZ.",
+      "link": "https://www.socialnews.xyz/2026/12/07/sharad-pawar-was-in-favour-of-delimitation-six-months-ago-says-jitendra-awhad-in-maharashtra-assembly/",
+      "source": "Social News Xyz",
+      "image": "https://s3.socialnews.xyz/wp-content/uploads/2026/12/07/Maha_story.jpg",
+      "published": "2026-12-07 11:33:57",
+      "category": [
+        "top",
+        "politics"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "Is Britain still a safe space for Christians?",
+      "description": "But the main threat to Christianity in this country does not come from leaking roofs or dated boilers on churches",
+      "link": "https://spectator.com/article/is-britain-still-a-safe-space-for-christians/",
+      "source": "Spectator",
+      "image": "https://spectator.com/wp-content/uploads/2026/12/GettyImages-527490148.jpg",
+      "published": "2026-12-07 11:33:55",
+      "category": [
+        "politics",
+        "top",
+        "lifestyle"
+      ],
+      "country": [
+        "united states of america"
       ]
     }
   ]

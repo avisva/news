@@ -1,15 +1,31 @@
 {
   "status": "success",
-  "totalResults": 1,
+  "totalResults": 2,
   "results": [
     {
-      "title": "AMC Javelin: The Underdog Pony Car That Challenged the Mustang",
-      "description": "Despite being produced by the smaller American Motors Corporation, the AMC Javelin offered sports-car handling and style that rivaled the Ford Mustang and Camaro, proving that the underdog could compete with Detroit's Big Three.",
-      "link": "https://us.headtopics.com/news/amc-javelin-the-underdog-pony-car-that-challenged-the-90507261",
-      "source": "Headtopics",
-      "image": "https://i.headtopics.com/images/2026/12/6/carscoop/amc-javelin-the-underdog-pony-car-that-challenged--amc-javelin-the-underdog-pony-car-that-challenged--23E7559CE5EB5EA14C532E6DDF868E12-16x9.webp",
-      "published": "2026-12-06 21:29:00",
+      "title": "LG Energy Solution cyberattack: Two hackings in two weeks, here's what we know so far about the suspected ransomware attack",
+      "description": "LG Energy Solution has resumed activities across seven manufacturing sites after a brief suspension caused by a suspected cyberattack. This incident comes closely on the heels of a data leak that compromised employee email addresses. The company remains tight-lipped regarding which facilities are still affected, while authorities continue to probe into the event and its operational repercussions. This situation highlights escalating cybersecurity threats facing the interconnected industrial landscape.",
+      "link": "https://economictimes.indiatimes.com/news/international/world-news/lg-energy-solution-cyberattack-two-hackings-in-two-weeks-heres-what-we-know-so-far-about-the-suspected-ransomware-attack/articleshow/136526837.cms",
+      "source": "The Economic Times",
+      "image": "https://img.etimg.com/thumb/msid-136527561,resizemode-4,width-1200,height-900,imgsize-38546,overlay-economictimes/articleshow.jpg",
+      "published": "2026-12-07 11:33:58",
       "category": [
+        "technology",
+        "top"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "X post: DOJ says no evidence Nvidia or Jensen Huang committed a crime; chip-diversion probe continues",
+      "description": "According to NoLimitGains, Nvidia missed a quarterly filing and DOJ\u2019s China chip-diversion investigation is continuing.",
+      "link": "https://digg.com/tech/7hhwi6dk",
+      "source": "Digg",
+      "image": null,
+      "published": "2026-12-07 11:33:58",
+      "category": [
+        "crime",
         "technology",
         "top"
       ],

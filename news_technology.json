@@ -1,17 +1,33 @@
 {
   "status": "success",
-  "totalResults": 1,
+  "totalResults": 2,
   "results": [
     {
-      "title": "Tesla Drops 10.4% After SpaceX Talks Called Off",
-      "description": "Stocks fell on Wall Street on Monday as Nvidia, Tesla, and other big technology stocks weighed down the market. The S&P 500 fell 74.53 points, or 1%, to 7,222.54, the first time it's had back-to-back losses that steep since AI stocks began steadying two weeks ago. The...",
-      "link": "https://www.newser.com/story/401241/tesla-drops-104-after-spacex-talks-called-off.html",
-      "source": "Newser",
-      "image": "http://cdn.newser.com/image/1728949-0-20261207154800.jpeg?width=45&height=45&crop=Y",
-      "published": "2026-12-07 21:48:00",
+      "title": "Mahindra XEV 9e STILUXE: A Little More Luxe, A Lot More Clever",
+      "description": "Mahindra has given its flagship electric SUV a substantial rethink, introducing the XEV 9e STILUXE with more luxury, smarter technology and a rather intriguing new way of driving.",
+      "link": "https://motoringworld.in/car-news/mahindra-xev-9e-stiluxe-a-little-more-luxe-a-lot-more-clever/",
+      "source": "Motoring World",
+      "image": "https://motoringworld.in/wp-content/uploads/2026/12/Mahindra-XEV-9e-Stiluxe-1.png",
+      "published": "2026-12-08 09:43:57",
       "category": [
-        "technology",
-        "business"
+        "top",
+        "technology"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "AppViewX Strengthens Leadership Team Following Year of Growth and Product Expansion",
+      "description": "Former Microsoft, CyberArk, and SafeBreach executives join as company accelerates machine and agent identity security strategy heading into 2027. AppViewX, the leading machine and agent identity security company built for the AI and quantum enterprise, announced the appointment of Vasu Jakkal to its Board of Directors, Raman Kumar as Chief... The post AppViewX Strengthens Leadership Team Following Year of Growth and Product Expansion appeared first on CIO Influence.",
+      "link": "https://cioinfluence.com/end-point-security/appviewx-strengthens-leadership-team-following-year-of-growth-and-product-expansion/",
+      "source": "Cio Influence",
+      "image": "https://cioinfluence.com/wp-content/uploads/2024/03/7xm.xyz700472-1.jpg",
+      "published": "2026-12-08 09:43:52",
+      "category": [
+        "business",
+        "top",
+        "technology"
       ],
       "country": [
         "united states of america"

@@ -1,5 +1,22 @@
 {
   "status": "success",
-  "totalResults": 0,
-  "results": []
+  "totalResults": 1,
+  "results": [
+    {
+      "title": "A galaxy with no stars could tell us what dark matter is",
+      "description": "When you think of a galaxy, you probably think of stars. But columnist Chanda Prescod-Weinstein considers strange, possibly starless ones that could help us solve a cosmic mystery",
+      "link": "https://us.headtopics.com/news/a-galaxy-with-no-stars-could-tell-us-what-dark-matter-is-90551416",
+      "source": "Headtopics",
+      "image": "https://i.headtopics.com/images/2026/12/8/newscientist/a-galaxy-with-no-stars-could-tell-us-what-dark-mat-a-galaxy-with-no-stars-could-tell-us-what-dark-mat-0585887D59CA1140EC82EB4394B6F710-16x9.webp",
+      "published": "2026-12-08 09:44:00",
+      "category": [
+        "science",
+        "environment",
+        "top"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    }
+  ]
 }

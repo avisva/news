@@ -1,313 +1,67 @@
 {
   "status": "success",
-  "totalResults": 20,
+  "totalResults": 4,
   "results": [
     {
-      "title": "Schumer to Step Down in 2028 After Decades as Democratic Leader",
-      "description": "Senate Majority Leader Chuck Schumer announces he will not seek reelection in 2028, paving the way for generational change after leading Democrats for decades and surviving a recent leadership challenge.",
-      "link": "https://us.headtopics.com/news/schumer-to-step-down-in-2028-after-decades-as-democratic-90522892",
-      "source": "Headtopics",
-      "image": "https://i.headtopics.com/images/2026/12/7/adndotcom/schumer-to-step-down-in-2028-after-decades-as-demo-schumer-to-step-down-in-2028-after-decades-as-demo-5C774EB84471381E8E635AA2DE7C9849-16x9.webp",
-      "published": "2026-12-07 11:34:00",
-      "category": [
-        "top",
-        "politics"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Ukraine: Zelenskyy to meet with UK's Andy Burnham in London",
-      "description": "Ukrainian President Volodymyr Zelenskyy is in the UK for a parliamentary summit and a meeting with UK Prime Minister Andy Burnham. France has warned that Russia will continue to intensify attacks against civilians.",
-      "link": "https://www.dw.com/en/ukraine-zelenskyy-to-meet-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-rdf",
-      "source": "Dw Akademie",
-      "image": "https://static.dw.com/image/80155358_804.jpg",
-      "published": "2026-12-07 11:34:00",
-      "category": [
-        "top",
-        "politics"
-      ],
-      "country": [
-        "germany"
-      ]
-    },
-    {
-      "title": "King Charles gets urgent message after secret Harry meeting: 'Alarming'",
-      "description": "King Charles gets urgent message after secret Harry meeting: 'Alarming' King Charles has been warned of huge damage to the monarch as Prince Harry's matter keeps on lingering without the monarch's clear stance. The Duke and Duchess of Sussex returned to the UK for an extended stay...",
-      "link": "https://www.geo.tv/latest/694154-king-charles-gets-urgent-message-after-secret-harry-meeting-alarming",
-      "source": "Geo Tv",
-      "image": "https://www.geo.tv/assets/uploads/updates/2026-12-07/694154_043650_updates.jpg",
-      "published": "2026-12-07 11:34:00",
-      "category": [
-        "crime",
-        "top",
-        "politics"
-      ],
-      "country": [
-        "pakistan"
-      ]
-    },
-    {
-      "title": "Debenhams' 'deceptively spacious' shoe storage solution reduced from \u00a365 to \u00a342",
-      "description": "Excellent quality and easy to put together. Great-looking item and deceptively able to hold many pairs of shoes",
-      "link": "https://www.manchestereveningnews.co.uk/news/money-saving/debenhams-deceptively-spacious-shoe-storage-35009486",
-      "source": "Manchester Evening News",
-      "image": "https://i2-prod.manchestereveningnews.co.uk/article35010067.ece/alternates/s1200b/0_Debenhams-storefront.jpg",
-      "published": "2026-12-07 11:34:00",
-      "category": [
-        "top",
-        "lifestyle"
-      ],
-      "country": [
-        "united kingdom"
-      ]
-    },
-    {
-      "title": "Goldilocks and the Three Bonnie Bears review",
-      "description": "Read our review of Goldilocks and the Three Bonnie Bears at Pavilion Theatre, Glasgow. Imagine Theatre's lively, polished take on the classic fairytale",
-      "link": "https://www.thestage.co.uk/reviews/goldilocks-and-the-three-bonnie-bears-review-imagine-theatre-pavilion-theatre-glasgow",
-      "source": null,
-      "image": "https://d3s3zh7icgjwgd.cloudfront.net/AcuCustom/Sitename/DAM/381/Three-Bonnie-Bears-45.jpg",
-      "published": "2026-12-07 11:34:00",
-      "category": [
-        "top"
-      ],
-      "country": [
-        "united kingdom"
-      ]
-    },
-    {
-      "title": "Court of Appeal upholds couple\u2019s acquittal over alleged neglect of one-year-old child in Kelantan",
-      "description": "PUTRAJAYA, Dec 7 \u2014 The Court of Appeal today upheld the acquittal and discharge of a couple accused of neglecting a one-...",
-      "link": "https://www.malaymail.com/news/malaysia/2026/12/07/court-of-appeal-upholds-couples-acquittal-over-alleged-neglect-of-one-year-old-child-in-kelantan/246370",
-      "source": "Malay Mail",
-      "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/07/378564.webp",
-      "published": "2026-12-07 11:34:00",
-      "category": [
-        "crime",
-        "top",
-        "politics"
-      ],
-      "country": [
-        "malaysia",
-        "singapore"
-      ]
-    },
-    {
-      "title": "Ukraine: Zelenskyy meets with UK's Andy Burnham in London",
-      "description": "Ukrainian President Volodymyr Zelenskyy is in the UK for a parliamentary summit and a meeting with UK Prime Minister Andy Burnham. France has warned that Russia will continue to intensify attacks against civilians.",
-      "link": "https://www.dw.com/en/ukraine-zelenskyy-meets-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-rdf",
-      "source": "Dw Akademie",
-      "image": "https://static.dw.com/image/80155358_804.jpg",
-      "published": "2026-12-07 11:34:00",
-      "category": [
-        "top",
-        "politics"
-      ],
-      "country": [
-        "germany"
-      ]
-    },
-    {
-      "title": "Japan's WHI Holdings Cancels IPO After Cyberattack, Scraps Planned $2.38 Billion Valuation",
-      "description": "Japan's WHI Holdings has cancelled its planned initial public offering following a cyberattack involving the theft of personal data. The Bain Capital and GIC-backed software company is prioritising its response to the breach. Rising cybersecurity incidents have intensified investor scrutiny of corporate governance, financial risks and corporate fundraising activities across Japan",
-      "link": "https://www.freepressjournal.in/business/japans-whi-holdings-cancels-ipo-after-cyberattack-scraps-planned-238-billion-valuation",
-      "source": "The Free Press Journal",
-      "image": "https://media.assettype.com/freepressjournal/2024-07/3a141531-21dc-4bc6-af3e-059d5ebbc0eb/hacker-8003394_1280-1024x574.webp",
-      "published": "2026-12-07 11:34:00",
+      "title": "New version of farm bill delays Republicans' SNAP changes by two years",
+      "description": "(The Center Square) \u2013 Agricultural leaders in Congress unveiled the final negotiated text of the federal farm bill, which authorizes funding levels for government programs that support the agricultural industry and rural America.",
+      "link": "https://www.thecouriertimes.com/news/national/new-version-of-farm-bill-delays-republicans-snap-changes-by-two-years/article_b95d0027-a240-5ea4-8266-65b5e2bcfa04.html",
+      "source": "Thecouriertimes.com",
+      "image": null,
+      "published": "2026-12-07 21:48:00",
       "category": [
         "top",
         "business"
       ],
       "country": [
-        "india"
+        "united states of america"
       ]
     },
     {
-      "title": "What happens when women with ADHD get married?",
-      "description": "The expectations of being a wife can clash with the abilities of neurodivergent women",
-      "link": "https://www.cosmopolitan.com/uk/love-sex/relationships/a74627934/adhd-neurodivergent-women-marriage/",
-      "source": "Cosmopolitan Uk",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/b335791a-4604-4af3-bb24-8a5843ddf276.gif",
-      "published": "2026-12-07 11:34:00",
+      "title": "HelloNation Article Examines Midland, TX, New Construction Homes Featuring Expert Home Builder Chilton McKnight",
+      "description": "The article outlines the features buyers consistently prioritize when choosing new construction homes in Midland and across West Texas. MIDLAND, Texas, Dec. 7, 2026 /PRNewswire/ \u2014 What features matter most when searching for Midland, TX, new construction homes? HelloNation has published an article that provides the answer, featuring insights from Expert Home Builder Chilton McKnight of Purple Key [\u2026]",
+      "link": "https://nynewsly.com/hellonation-article-examines-midland-tx-new-construction-homes-featuring-expert-home-builder-chilton-mcknight/73045/",
+      "source": "Ny Newsly",
+      "image": "https://nynewsly.com/wp-content/themes/publisher/images/default-thumb/large.png",
+      "published": "2026-12-07 21:48:00",
       "category": [
-        "health",
         "top",
+        "business",
         "lifestyle"
-      ],
-      "country": [
-        "united kingdom"
-      ]
-    },
-    {
-      "title": "Ex-EDB manager admits to Official Secrets Act offence; kept documents in personal e-mail accounts - The Straits Times",
-      "description": "Ex-EDB manager admits to Official Secrets Act offence; kept documents in personal e-mail accounts The Straits Times",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPakZOZFczVFU1b1lKaUwxZ0VQdDZSTU1sbDFIbEdMVUpxZWdZODhwRWNNenFHeWFjR296a0E5bjdRaV95eHdoQnVRaG96Rms0Q3Q5Z01VdmpESFJObHJ3dWh1Ym01ME1CbHR1ekhpRTQwRk5PbTFyLURuTnMtSVNiS0d6TFFLV1FfN19xcW1rZnJBeXBldmFaSy12NVl3T0ViN1NHSW82OXdJVjFFWndlaHN1R2lPUFU3SFdkVy1SazZoWFIzOVpMSVRoNlZqRDBUejdGdFp1UHpCME4tcVdjNg?oc=5",
-      "source": "Google News",
-      "image": null,
-      "published": "2026-12-07 11:34:00",
-      "category": [
-        "crime",
-        "top"
-      ],
-      "country": [
-        "singapore"
-      ]
-    },
-    {
-      "title": "Alex Eala at Janice Tjen, handa na sa kanilang exhibition match bukas",
-      "description": "Alex Eala at Janice Tjen, handa na sa kanilang exhibition match bukas. Get the latest breaking news and stories in the Philippines and around the world from GMA News Online.",
-      "link": "https://www.gmanetwork.com/news/video/778150/topstories/content/alex-eala-at-janice-tjen-handa-na-sa-kanilang-exhibition-match-bukas/",
-      "source": "Gma News Online",
-      "image": "https://i3.ytimg.com/vi/zrv4ormNIhE/0.jpg",
-      "published": "2026-12-07 11:33:59",
-      "category": [
-        "entertainment",
-        "top",
-        "sports"
-      ],
-      "country": [
-        "philippines"
-      ]
-    },
-    {
-      "title": "Gerety Awards names jury members from seven Asian markets for 2027 edition",
-      "description": "The Gerety Awards has named creative, production and agency leaders from seven Asian markets, including India, to its 2027 Grand Jury, which will select the award winners and Grand Prix. The jury members from Asia include Kelly Pon, Chief Creative Officer at BBH China, and Sally Anderson, Chief Creative Officer at MetaDesign China. India will be represented by Swati Bhattacharya, who describes her role as \u201ccreative without a title.\u201d The line-up also includes Marianne Admardatine, CEO of Burson Indonesia; Yuliya Tushina, Managing Director at GForce Grey in Kazakhstan; and Penny Woo, Executive Producer at The Sweetshop Asia in Malaysia. South Korea's representatives are Jax Jung, Global Executive Creative Director at Cheil, and Hyeah Nahm, Vice President and Executive Creative Director at Publicis Groupe Korea. H\u00e0 Nguy\u1ec5n Th\u1ecb H\u1ea3i, CEO at VML, will represent Vietnam. Commenting on the jury appointments, Luc\u00eda Ongay, President and co-founder, Gerety Awards, said, \u201cI\u2019m looking forward to seeing what this Grand Jury champions. A juror who understands the culture an idea was made for can change how everyone else sees the work. That exchange is what I love about judging, and it\u2019s what we saw at Gerety Live this year when judges and winning teams came together to talk about the campaigns.\u201d Judging schedule and key dates Executive jurors will review entries online in early June before meeting in person to select the shortlist, which is scheduled to be announced June 15. The Grand Jury will evaluate the shortlisted work online in July and hold a final discussion to select the Grand Prix. The winners will be announced September 14, 2027. Entries open January 4, with the early bird deadline set for March 12, the standard deadline for April 16 and the final deadline for May 14. The awards are named after Frances Gerety, the copywriter who created the slogan \u201cA diamond is forever.\u201d They recognise advertising based on the originality of the creative idea and the quality of its execution.",
-      "link": "https://www.socialsamosa.com/industry-updates/gerety-awards-jury-members-seven-asian-markets-for-2027-edition-12874093",
-      "source": "Social Samosa",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/socialsamosa/media/media_files/2026/12/07/63-12-2026-12-07-17-03-52.jpg",
-      "published": "2026-12-07 11:33:59",
-      "category": [
-        "top",
-        "lifestyle"
-      ],
-      "country": [
-        "india"
-      ]
-    },
-    {
-      "title": "LG Energy Solution cyberattack: Two hackings in two weeks, here's what we know so far about the suspected ransomware attack",
-      "description": "LG Energy Solution has resumed activities across seven manufacturing sites after a brief suspension caused by a suspected cyberattack. This incident comes closely on the heels of a data leak that compromised employee email addresses. The company remains tight-lipped regarding which facilities are still affected, while authorities continue to probe into the event and its operational repercussions. This situation highlights escalating cybersecurity threats facing the interconnected industrial landscape.",
-      "link": "https://economictimes.indiatimes.com/news/international/world-news/lg-energy-solution-cyberattack-two-hackings-in-two-weeks-heres-what-we-know-so-far-about-the-suspected-ransomware-attack/articleshow/136526837.cms",
-      "source": "The Economic Times",
-      "image": "https://img.etimg.com/thumb/msid-136527561,resizemode-4,width-1200,height-900,imgsize-38546,overlay-economictimes/articleshow.jpg",
-      "published": "2026-12-07 11:33:58",
-      "category": [
-        "technology",
-        "top"
-      ],
-      "country": [
-        "india"
-      ]
-    },
-    {
-      "title": "CFP selection outrage and Michigan's coaching search: Acho reacts, Talty reports",
-      "description": "Emmanuel Acho criticizes Indiana's CFP treatment, while John Talty reports Michigan figures gauged Kalen DeBoer's interest.",
-      "link": "https://digg.com/sports/lb3kbc4a",
-      "source": "Digg",
-      "image": null,
-      "published": "2026-12-07 11:33:58",
-      "category": [
-        "top",
-        "sports",
-        "politics"
       ],
       "country": [
         "united states of america"
       ]
     },
     {
-      "title": "X post: DOJ says no evidence Nvidia or Jensen Huang committed a crime; chip-diversion probe continues",
-      "description": "According to NoLimitGains, Nvidia missed a quarterly filing and DOJ\u2019s China chip-diversion investigation is continuing.",
-      "link": "https://digg.com/tech/7hhwi6dk",
-      "source": "Digg",
-      "image": null,
-      "published": "2026-12-07 11:33:58",
-      "category": [
-        "crime",
-        "technology",
-        "top"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Forecasters give verdict on what El Nino means for UK winter",
+      "title": "ESL teachers honored",
       "description": null,
-      "link": "https://www.independent.co.uk/bulletin/news/uk-weather-freeze-cold-snap-el-nino-b3097969.html",
-      "source": "The Independent",
+      "link": "https://www.crossville-chronicle.com/news/local_news/esl-teachers-honored/article_805cd5fc-2bc5-4b06-9564-ec6fcc73fe8e.html",
+      "source": "Crossville Chronicle",
       "image": null,
-      "published": "2026-12-07 11:33:57",
+      "published": "2026-12-07 21:48:00",
       "category": [
+        "lifestyle",
+        "top"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "CHP officer in Northern California responds to a call that's 'for the birds'",
+      "description": "A CHP officer rescued a pelican from the roadway in Marin County.",
+      "link": "https://headtopics.com/news/chp-officer-in-northern-california-responds-to-a-call-90538238",
+      "source": "Headtopics",
+      "image": "https://i.headtopics.com/images/2026/12/7/latimes/chp-officer-in-northern-california-responds-to-a-c-chp-officer-in-northern-california-responds-to-a-c-6CFF36538C688795E2690BFE1FAC0DE6.webp",
+      "published": "2026-12-07 21:48:00",
+      "category": [
+        "crime",
         "top",
         "environment"
       ],
       "country": [
-        "united kingdom"
-      ]
-    },
-    {
-      "title": "Sharad Pawar was in favour of Delimitation six months ago, says Jitendra Awhad in Maharashtra Assembly",
-      "description": "Nagpur, Dec 7 (SocialNews.XYZ) NCP(SP) MLA, Jitendra Awhad on Monday revealed in the Maharashtra Legislative Assembly that party chief Sharad Pawar had decided to support delimitation six months ago. Participating in the debate on the... The post Sharad Pawar was in favour of Delimitation six months ago, says Jitendra Awhad in Maharashtra Assembly appeared first on Social News XYZ.",
-      "link": "https://www.socialnews.xyz/2026/12/07/sharad-pawar-was-in-favour-of-delimitation-six-months-ago-says-jitendra-awhad-in-maharashtra-assembly/",
-      "source": "Social News Xyz",
-      "image": "https://s3.socialnews.xyz/wp-content/uploads/2026/12/07/Maha_story.jpg",
-      "published": "2026-12-07 11:33:57",
-      "category": [
-        "top",
-        "politics"
-      ],
-      "country": [
-        "india"
-      ]
-    },
-    {
-      "title": "Is Britain still a safe space for Christians?",
-      "description": "But the main threat to Christianity in this country does not come from leaking roofs or dated boilers on churches",
-      "link": "https://spectator.com/article/is-britain-still-a-safe-space-for-christians/",
-      "source": "Spectator",
-      "image": "https://spectator.com/wp-content/uploads/2026/12/GettyImages-527490148.jpg",
-      "published": "2026-12-07 11:33:55",
-      "category": [
-        "politics",
-        "top",
-        "lifestyle"
-      ],
-      "country": [
         "united states of america"
-      ]
-    },
-    {
-      "title": "Bayeux Tapestry replica to go on display at popular Hampshire museum",
-      "description": "A Bayeux Tapestry replica has gone on display alongside a D-Day embroidery in The D-Day Story.",
-      "link": "https://www.dailyecho.co.uk/news/26794418.bayeux-tapestry-replica-go-display-d-day-story/",
-      "source": "Southern Daily Echo",
-      "image": "https://www.dailyecho.co.uk/resources/images/21809087/",
-      "published": "2026-12-07 11:33:52",
-      "category": [
-        "tourism",
-        "top",
-        "lifestyle"
-      ],
-      "country": [
-        "united kingdom"
-      ]
-    },
-    {
-      "title": "The dollar comes full Circle",
-      "description": "In this edition of TC Mzansi, we look at Circle\u2019s push to bring dollar-backed stablecoins to more African businesses and how South Africa\u2019s Notto wants to turn on-time rent payments into a credit history.",
-      "link": "https://techcabal.com/2026/12/07/the-dollar-comes-full-circle-tc-mzansi/",
-      "source": "Techcabal",
-      "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/T100-2026-Allaire-Web-New.webp",
-      "published": "2026-12-07 11:33:52",
-      "category": [
-        "top",
-        "business"
-      ],
-      "country": [
-        "nigeria"
       ]
     }
   ]

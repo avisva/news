@@ -1,33 +1,17 @@
 {
   "status": "success",
-  "totalResults": 2,
+  "totalResults": 1,
   "results": [
     {
-      "title": "LG Energy Solution cyberattack: Two hackings in two weeks, here's what we know so far about the suspected ransomware attack",
-      "description": "LG Energy Solution has resumed activities across seven manufacturing sites after a brief suspension caused by a suspected cyberattack. This incident comes closely on the heels of a data leak that compromised employee email addresses. The company remains tight-lipped regarding which facilities are still affected, while authorities continue to probe into the event and its operational repercussions. This situation highlights escalating cybersecurity threats facing the interconnected industrial landscape.",
-      "link": "https://economictimes.indiatimes.com/news/international/world-news/lg-energy-solution-cyberattack-two-hackings-in-two-weeks-heres-what-we-know-so-far-about-the-suspected-ransomware-attack/articleshow/136526837.cms",
-      "source": "The Economic Times",
-      "image": "https://img.etimg.com/thumb/msid-136527561,resizemode-4,width-1200,height-900,imgsize-38546,overlay-economictimes/articleshow.jpg",
-      "published": "2026-12-07 11:33:58",
+      "title": "Tesla Drops 10.4% After SpaceX Talks Called Off",
+      "description": "Stocks fell on Wall Street on Monday as Nvidia, Tesla, and other big technology stocks weighed down the market. The S&P 500 fell 74.53 points, or 1%, to 7,222.54, the first time it's had back-to-back losses that steep since AI stocks began steadying two weeks ago. The...",
+      "link": "https://www.newser.com/story/401241/tesla-drops-104-after-spacex-talks-called-off.html",
+      "source": "Newser",
+      "image": "http://cdn.newser.com/image/1728949-0-20261207154800.jpeg?width=45&height=45&crop=Y",
+      "published": "2026-12-07 21:48:00",
       "category": [
         "technology",
-        "top"
-      ],
-      "country": [
-        "india"
-      ]
-    },
-    {
-      "title": "X post: DOJ says no evidence Nvidia or Jensen Huang committed a crime; chip-diversion probe continues",
-      "description": "According to NoLimitGains, Nvidia missed a quarterly filing and DOJ\u2019s China chip-diversion investigation is continuing.",
-      "link": "https://digg.com/tech/7hhwi6dk",
-      "source": "Digg",
-      "image": null,
-      "published": "2026-12-07 11:33:58",
-      "category": [
-        "crime",
-        "technology",
-        "top"
+        "business"
       ],
       "country": [
         "united states of america"

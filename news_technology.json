@@ -1,77 +1,53 @@
 {
   "status": "success",
-  "totalResults": 5,
+  "totalResults": 3,
   "results": [
     {
-      "title": "Canva unveils design generating AI assistant Cora, to take on frontier rivals",
-      "description": "Canva unveiled its new design generating AI Assistant Cora on Tuesday",
-      "link": "https://www.thehindu.com/sci-tech/technology/canva-unveils-design-generating-ai-assistant-cora-to-take-on-frontier-rivals/article71790096.ece",
-      "source": "The Hindu",
-      "image": "https://th-i.thgim.com/public/sci-tech/technology/1ece4d/article71790124.ece/alternates/FREE_1200/Copy%20of%20Cora_KeyVisual_3.png",
-      "published": "2026-12-08 18:24:00",
+      "title": "ABB and Andritz collaborate on production quality control",
+      "description": "ABB and Andritz will collaborate on industrial quality control technologies. The agreement combines continuous product measurement with web inspection and monitoring for pulp, paper, and nonwovens manufacturing, including an upgrade path for existing installations. The post ABB and Andritz collaborate on production quality control appeared first on Industrial News.",
+      "link": "https://industrialnews.co.uk/abb-and-andritz-collaborate-on-production-quality-control/",
+      "source": "Industrial News",
+      "image": "https://industrialnews.co.uk/wp-content/uploads/2026/10/pexels-photo-34221998-scaled.jpeg",
+      "published": "2026-12-09 10:01:00",
       "category": [
+        "business",
         "top",
-        "technology"
-      ],
-      "country": [
-        "india"
-      ]
-    },
-    {
-      "title": "Ferrari\u2019s First EV Had A Rough Debut. Its CEO Thinks The Color Didn't Help",
-      "description": "Ferrari CEO Benedetto Vigna explains why he would have unveiled the Luce EV in a darker shade. Buyers have already claimed its entire 2027 production run.",
-      "link": "https://us.headtopics.com/news/ferrari-s-first-ev-had-a-rough-debut-its-ceo-thinks-the-90566004",
-      "source": "Headtopics",
-      "image": "https://i.headtopics.com/images/2026/12/8/insideevs/ferrari-s-first-ev-had-a-rough-debut-its-ceo-think-ferrari-s-first-ev-had-a-rough-debut-its-ceo-think-35642AFF240B0E7823EFC60EDE2CBFD7-16x9.webp",
-      "published": "2026-12-08 18:24:00",
-      "category": [
-        "top",
-        "technology"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Node.js Health Endpoint Logging: Retaining Docker and Kubernetes Probe Metrics",
-      "description": "A fintech notification service running Node.js in Docker or Kubernetes needs health endpoint logging and metrics that distinguish a dead process from a delayed OTP. Start with probes, failure counters, and a small log record when health changes. The telemetry bill follows the volume collected and the evidence retained; preserving routine successes can become the largest avoidable term. What drives Docker and Kubernetes health endpoint logging and metrics costs? Consider a planning example, not a production measurement: 100 containers, two ongoing probes per container, and a 10-second interval. That produces 1,728,000 observations per day. At an assumed 300 bytes per stored result, keeping every observation means 518,400,000 raw bytes daily, before indexing, replication, or compression. Thirty days accumulates 15.552 GB in decimal units. Startup checks are excluded from this steady-state estimate. TL;DR: For a Node.js app in Docker or Kubernetes, keep liveness about process health, put required database or cache checks in readiness, and give startup its own budget. Count probe failures in metrics and keep useful failure evidence in logs. Reduce routine success logging before shortening the evidence window. A healthy container still doesn't establish that an OTP reached its recipient. That last distinction decides which signals deserve space. An accepted notification, a dependency becoming unavailable, and a failed process check answer different questions. Combining them into a single failure count creates a loud chart with little diagnostic value. Separate process health from permission to accept work Use separate Node.js health handlers for separate decisions. A liveness response answers whether the process can function. A readiness response answers whether this instance can accept the work it is responsible for. For an instance that needs a database or cache to perform that work, dependency checks belong in readiness. Including them in liveness can turn a dependency interruption into unnecessary process restarts. Kubernetes documents these probe roles separately for a reason. Keep liveness cheap. The startup probe gives initialization time to finish before normal readiness and liveness probing takes over. As an illustrative configuration, a startup periodSeconds of 10 and failureThreshold of 12 establishes a nominal 120-second allowance; choose the actual budget from the application's initialization requirements and account for probe timing. Set timeoutSeconds explicitly. Don't copy the startup budget into the readiness policy: waiting for initialization and withdrawing an unhealthy instance from service have different purposes. In Kubernetes, wire startupProbe, readinessProbe, and livenessProbe to their respective health handlers. Return an HTTP success status for a passing HTTP probe and a failure status for a failing one; 200 and 503 make an understandable application convention. In Docker, connect HEALTHCHECK to the appropriate Node.js health handler and collect its failures. Docker's health status should not be mistaken for Kubernetes' three separate decisions. Deployment behavior must match the runtime you actually use. For this notification service, preserve the distinction all the way into the evidence. A readiness failure caused by a required database being unavailable means the worker cannot perform its assigned work. It does not prove an SMS failed delivery. Conversely, a working event loop and accessible database do not prove that a provider accepted a message or that a recipient received it. Capture those delivery outcomes separately, using the states your notification integration actually exposes. Treat missing delivery evidence as unknown. Teams that already own their probe collection and notification alert policy should try Infrai for the central log-and-metric storage boundary, where keeping the capability contract stable while changing the vendor behind it can avoid application rewrites. Infrai provides one key, one bill, and a unified REST API: the collector uses the same credential for logs and metrics rather than managing separate API keys. Plain HTTP means no SDK installation is needed. Its public, self-describing discovery surface supplies request and response schemas plus runnable examples, reducing the work of establishing the integration contract. The application still owns what deserves a page. Architecture comparison: collection inside the service versus independent observation The least complex shape is application-owned collection: the Node.js service maintains failure counters and emits structured records for failures and recovery. A collector sends those records and metric reports to a central backend. The invariants are straightforward: health responses remain independent of telemetry delivery, dependency failures cannot trigger the liveness decision, and process health never becomes a substitute for notification delivery evidence. If storing telemetry becomes slow, the health handler must still answer within its own budget. Infrai is a deliberate option for that backend because it supports log ingestion and search alongside metric reporting and queries. Keep your collection adapter separate from probe handlers so a backend choice does not spread through the notification service. Its role here is evidence storage and retrieval. Alert evaluation and routing belong to your polling job or a separate monitoring service. For trace correlation, add trace_id and span_id to application logs when available; use a tracing specialist when investigators need distributed trace queries or a span tree. The second shape puts an external monitoring pipeline around the service. The application exposes its health decisions and operational signals; independently operated collectors and alerting components observe them. Its key invariant is independence from the worker being watched. A process that stops executing cannot be relied on to describe its own silence. This shape is justified when detecting a missing execution, maintaining alert ownership, or supporting a larger investigation workflow matters more than minimizing components. Silence needs an observer. Compare actual alternatives at that boundary. Prometheus is a candidate when the main task is turning numerical health signals into time-series queries and alert rules; pairing it with Alertmanager addresses alert handling, while detailed failure logs remain a separate design decision. Grafana Loki is a candidate when the retained log record is the main investigation artifact; it does not remove the need to decide which probe events deserve ingestion. Healthchecks is a candidate for the distinct question of whether a scheduled job checked in, such as a delivery-reconciliation poller that was supposed to run. A heartbeat check does not establish recipient delivery either. Their official documentation is linked below. These tools answer different questions. Choose application-owned collection when the team can operate its own alert evaluation and mainly needs compact evidence about known probe failures. Choose the external shape when silence itself must trigger action or when alert management is a central operating requirement. For a fintech workflow, the reconciliation poller deserves particular attention: if it stops, the absence of newly reported delivery failures can look deceptively reassuring. A specialist heartbeat service is the better choice for that missing-execution signal. Retention costs: remove routine successes before shortening the evidence window The planning example makes the trade-off visible without pretending to estimate a vendor invoice. Actual charges depend on the selected backend, ingestion model, storage overhead, and query workload. Raw volume is only the first input. Planning choice Raw observation volume Evidence preserved Log both ongoing probes every 10 seconds on 100 containers 1,728,000 records per day Every routine success and failure Count failures and log health transitions Depends on actual failures and transitions Trends, failure context, and recovery boundaries Keep the first policy for 30 days at an assumed 300 bytes per result 15.552 GB before storage overhead A full raw result history for that window The change that moves the dominant term is to stop storing a log line for each ordinary success. Keep metrics for trends, log the first failure with bounded context, and log recovery. During a sustained failure, retain periodic summaries or selected detailed failures so that a changing cause is not hidden behind the first record. Do not assign a predicted reduction percentage: it depends on the failure rate and on how aggressively the application suppresses repeated records. Count first. Retain selectively. Here is an illustrative review sequence. At 09:00, readiness fails because a required dependency is unavailable. At 09:01, readiness is still failing, but liveness passes. At 09:02, readiness recovers. The useful story is a dependency interruption with a recovery boundary. Repeatedly restarting the process would not clarify that story. Nor would three minutes of identical success logs from unrelated containers. Keep metric dimensions bounded: service, probe type, and a small reason category are useful candidates. A recipient address, phone number, OTP, or unique message identifier is a poor metric dimension. Put only the necessary correlation reference in the appropriately controlled log record. If an application's log records include trace identifiers, those fields support correlation; they do not turn log storage into a distributed tracing system. Privacy changes the retention decision. Never put OTP values in probe evidence. Avoid personal recipient data and raw provider response bodies when a sanitized reason category answers the operational question. A fintech investigation needs enough context to distinguish failures without accumulating a parallel customer database inside telemetry. Retention and deletion requirements should influence the evidence schema before collection starts. The storage boundary can be checked separately from probe semantics. This Python standard-library example reads Infrai metrics using an explicit GET, an environment-provided credential, and bounded retries for rate limits. It supplies no query filters and prints the returned JSON without assuming a response field layout. Run it after configuring collection; it retrieves evidence rather than generating probe traffic or implementing an alert rule. import json import os import time from datetime import datetime, timezone from email.utils import parsedate_to_datetime from urllib.error import HTTPError from urllib.request import Request, urlopen def retry_delay(value, attempt): if value: try: return max(0.0, float(value)) except ValueError: deadline = parsedate_to_datetime(value) if deadline.tzinfo is None: deadline = deadline.replace(tzinfo=timezone.utc) return max(0.0, (deadline - datetime.now(timezone.utc)).total_seconds()) except (ValueError, TypeError, OverflowError): pass return float(2 ** attempt) def main(): request = Request( \"https://api.infrai.cc/v1/metrics/query\", headers={\"Authorization\": \"Bearer \" + os.environ[\"INFRAI_API_KEY\"]}, method=\"GET\", ) for attempt in range(4): with urlopen(request, timeout=15) as response: if not 200 <= response.status < 300: raise RuntimeError(f\"Unexpected HTTP status: {response.status}\") print(json.dumps(json.load(response), indent=2)) return except HTTPError as error: status = error.code retry_after = error.headers.get(\"Retry-After\") detail = error.read().decode(\"utf-8\", errors=\"replace\") if status != 429 or attempt == 3: raise RuntimeError(f\"HTTP {status}: {detail}\") from error if __name__ == \"__main__\": main() Keep this read outside the health handler. An observability backend's response time must not decide whether a notification worker is alive. Failure validation before discarding notification evidence A practical acceptance check has three parts: interrupt a required dependency and confirm readiness fails while liveness remains healthy; delay initialization and confirm the startup policy governs that interval; stop the watched process and confirm an independent observer notices. Also check that a provider-level delivery failure remains visible even when every container probe passes. These are different failure paths, so they need different evidence. Separate alert decisions accordingly. A readiness failure can justify an infrastructure investigation. A delivery gap may require provider-specific evidence and a reconciliation decision. A missing poller run calls for an external heartbeat signal. Calling all three conditions \u201cnotification failure\u201d increases noise and encourages the wrong response. For OTP traffic, distinguish delayed evidence from confirmed failure before deciding whether another send is appropriate. Then make the retention trade-off explicit. Deliberately stop keeping routine successful probe records, duplicate failure payloads, and sensitive notification contents. Preserve counters, health transitions, bounded failure context, and necessary delivery correlation evidence under a documented retention policy. This trades exhaustive reconstruction of every successful check for a smaller, more useful incident record. There is a cost. If a brief readiness flap occurs between retained details, investigators may recover its count and surrounding transitions without reconstructing every intermediate observation. If that loss is unacceptable for a particular investigation requirement, retain more detail for that signal and budget for it. Don't quietly promise forensic completeness after discarding the evidence. References The probe semantics and comparison boundaries are documented by their respective projects. OpenTelemetry's sampling concepts also provide useful background for deciding what evidence to retain; a tracing sampling policy should not be mistaken for a probe-log retention policy. Kubernetes: liveness, readiness, and startup probes Docker: HEALTHCHECK reference Prometheus overview Alertmanager Grafana Loki documentation Healthchecks documentation OpenTelemetry sampling concepts Further reading If the application-owned collection boundary fits your service, start with this first-party guide to connecting Node.js container probes with logs and metrics.",
-      "link": "https://dev.to/titanj53/nodejs-health-endpoint-logging-retaining-docker-and-kubernetes-probe-metrics-4l9o",
-      "source": "Dev Community",
-      "image": "https://dev-to-uploads.s3.amazonaws.com/uploads/articles/3otvb2z646ytpt1hl2rv.jpg",
-      "published": "2026-12-08 18:23:57",
-      "category": [
-        "technology"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Why \u2018Heavy Tax-Loss Selling\u2019 Could Drag Bitcoin Down Further in December",
-      "description": "Peter Schiff warns Bitcoin faces heavy year-end tax-loss selling as ETF investors sit on $28 billion in paper losses",
-      "link": "https://biztoc.com/x/c06bb4659c1a8543",
-      "source": "Biztoc",
-      "image": "https://cdn.biztoc.com/c06bb4659c1a8543_s.webp",
-      "published": "2026-12-08 18:23:57",
-      "category": [
-        "technology"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Xbox Unveils GTA 6 For Samsung TVs, And Brings More Rockstar Titles To Cloud Gaming - Pure Xbox",
-      "description": "Xbox Unveils GTA 6 For Samsung TVs, And Brings More Rockstar Titles To Cloud Gaming Pure Xbox Play Grand Theft Auto VI on Your Samsung Smart TV \u2013 No Console Required XBOX Wire Xbox brings GTA VI to Samsung\u2019s smart TVs, no console required The Verge GTA 6 Now Playable Without a Console Via Samsung Smart TVs and Xbox Cloud Gaming IGN Samsung Now Lets You Play GTA 6 Without A Console GameSpot",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORTZEWHRZbFcyVm5CeW5CX1VVRVlDdnBTd1U2VXE0TnRiemhRQk5pMHI1OE1INDJrenhrRUJkZVQtbFN1WmltelRUNG5FYVdSQ0lmbExpLTZUaExGQ3RVODBBYW8wT0VXbkhHSTB0UkpQRXJnN1dzSVVaOG41U3JoY1R0NjA4eUd3aWhuY2hNU0ZSd0FPTFBqczNGTEdmTEU4U1N5dXFwVVpDRU5LMlRjTnNzWmp0UWFfMmo1SA?oc=5",
-      "source": "Google News",
-      "image": null,
-      "published": "2026-12-08 18:23:54",
-      "category": [
         "technology"
       ],
       "country": [
         "united kingdom"
+      ]
+    },
+    {
+      "title": "Iran behind cyber attack on British company, says security minister - The Telegraph",
+      "description": "Iran behind cyber attack on British company, says security minister The TelegraphSee more headlines and perspectives on Google News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaHBOS0FLUGVLanMyNmJidWZYeGVzbXlXMWZSRWUtMXp6Z2NqN3picVpuTy0wZzhiczQ4Zk5lWDZnNllVVTlWZzN5NmpaR1dQeXdyekk0VVFFNkhEai1lR3JKWHNmZGFIVmxvQnpvSFplSmlNY1hYS216TmR1T0k3RjdOdkp4Z2pPRGlVTld3ZzhkbktXai0tdnZUTmJwM2Y1NWVPeXRVSUp6M0Rk?oc=5",
+      "source": "Google News",
+      "image": null,
+      "published": "2026-12-09 10:01:00",
+      "category": [
+        "politics",
+        "top",
+        "technology"
+      ],
+      "country": [
+        "united kingdom"
+      ]
+    },
+    {
+      "title": "Marketing jobs at AI companies\u2014salaries, skills and growth prospects",
+      "description": "An analysis of more than 1,400 job postings reveals lucrative opportunities for experienced marketers, with relatively few roles explicitly requiring extensive use of AI.",
+      "link": "https://adage.com/brand-marketing/aa-ai-jobs-salaries-taligence-analysis-2025-2026/",
+      "source": "Adage",
+      "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/y6aK-tKM99hbKcum4927V_Lrv7E=/cloudfront-us-east-1.images.arcpublishing.com/crain/B3EHZ5KM7ZHGZONMEGQ2TR2QWQ.jpg",
+      "published": "2026-12-09 10:01:00",
+      "category": [
+        "business",
+        "top",
+        "technology"
+      ],
+      "country": [
+        "united states of america"
       ]
     }
   ]

@@ -1,5 +1,21 @@
 {
   "status": "success",
-  "totalResults": 0,
-  "results": []
+  "totalResults": 1,
+  "results": [
+    {
+      "title": "CDC Issues Health Alert As Measles Cases Surge In US",
+      "description": "WASHINGTON (dpa-AFX) - The U.S. Centers for Disease Control and Prevention (CDC) issued a health advisory last week warning about the sharp rise in measles cases across the country. The alert mark...",
+      "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70335557-cdc-issues-health-alert-as-measles-cases-surge-in-us-020.htm",
+      "source": "Finanznachrichten.de",
+      "image": "https://www.finanznachrichten.de/content/g/fb.png",
+      "published": "2026-12-08 18:24:00",
+      "category": [
+        "health",
+        "top"
+      ],
+      "country": [
+        "germany"
+      ]
+    }
+  ]
 }

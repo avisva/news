@@ -1,16 +1,30 @@
 {
   "status": "success",
-  "totalResults": 1,
+  "totalResults": 2,
   "results": [
     {
-      "title": "The best games of 2026, picked by NPR's staff",
-      "description": "NPR staff round up their favorite games from a year defined by Grand Theft Auto 6's titanic release.",
-      "link": "https://www.ideastream.org/2026-12-09/the-best-games-of-2026-picked-by-nprs-staff",
-      "source": "Ideastream Public Media",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3122x1754+0+0/resize/3122x1754!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd5%2F3e%2F2b760e1b4472a80a04de32ec0a6d%2Fgames-we-love-20261209.jpg",
-      "published": "2026-12-09 10:01:00",
+      "title": "\u2018South Park\u2019 is back on a familiar streaming service. Here\u2019s how to watch all of season 29",
+      "description": "Want to binge 'South Park' season 29 without cable? Find out where to stream every episode online, including Paramount+, HBO Max, and free trial options.",
+      "link": "https://www.syracuse.com/tv/2026/12/south-park-is-back-on-a-familiar-streaming-service-heres-how-to-watch-all-of-season-29.html",
+      "source": "Syracuse Ny Local News",
+      "image": "https://www.syracuse.com/resizer/v2/CAXSDNDPHJGSRBSXP766J4FOUM.jpg?auth=ba2442aefd14cb8d7f83535f0f2b5a5b1ea2af705b43f6e6602a7772c1c7d3ac&smart=true&height=1200",
+      "published": "2026-12-09 23:01:00",
       "category": [
-        "sports",
+        "entertainment",
+        "top"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "'Tyler Perry's Sistas' Season 10 'Un-Happy Hour' live stream: How to watch tonight's episode for free",
+      "description": "Tyler Perry's 'Sistas' is new again tonight, on Dec. 9. Here's everything you need to know to watch.",
+      "link": "https://www.syracuse.com/tv/2026/12/sistas-season-10-episode-21-how-to-watch-on-bet-tonight-for-free-without-cable.html",
+      "source": "Syracuse Ny Local News",
+      "image": "https://www.syracuse.com/resizer/v2/M453DL7QDVBFFETGNGOHUZBC7U.png?auth=73e9f074e886a878a174c2245f4c415bb8059a259279dfd44ab5bf8673a7ccd7&smart=true&height=1200",
+      "published": "2026-12-09 23:01:00",
+      "category": [
         "entertainment",
         "top"
       ],

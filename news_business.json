@@ -1,125 +1,66 @@
 {
   "status": "success",
-  "totalResults": 8,
+  "totalResults": 4,
   "results": [
     {
-      "title": "South Korea chip boom drives nominal GDP growth to 47-year high as households lag",
-      "description": "South Korea's chip boom lifted nominal GDP growth to a 47-year high in the third quarter, but household disposable income and private consumption remained weak, Bank of Korea data showed.",
-      "link": "https://www.koreajoongangdaily.com/business/chip-boom-lifts-nominal-growth-to-a-47year-high-but-households-lag-behind/13014239",
-      "source": "Koreajoongangdaily Joins News",
-      "image": null,
-      "published": "2026-12-09 10:01:00",
-      "category": [
-        "business",
-        "top"
-      ],
-      "country": [
-        "south korea"
-      ]
-    },
-    {
-      "title": "What do you think about Gov. Green and Lt. Gov. Kawakami\u2019s pledges for affordability?",
-      "description": null,
-      "link": "https://www.staradvertiser.com/staradvertiser-poll/what-do-you-think-about-gov-green-and-lt-gov-kawakamis-pledges-for-affordability/",
-      "source": "Hawaii News",
-      "image": "https://www.staradvertiser.com/wp-content/uploads/2023/02/Star-Advertiser-thumbnail-image.jpg",
-      "published": "2026-12-09 10:01:00",
-      "category": [
-        "business"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "ABB and Andritz collaborate on production quality control",
-      "description": "ABB and Andritz will collaborate on industrial quality control technologies. The agreement combines continuous product measurement with web inspection and monitoring for pulp, paper, and nonwovens manufacturing, including an upgrade path for existing installations. The post ABB and Andritz collaborate on production quality control appeared first on Industrial News.",
-      "link": "https://industrialnews.co.uk/abb-and-andritz-collaborate-on-production-quality-control/",
-      "source": "Industrial News",
-      "image": "https://industrialnews.co.uk/wp-content/uploads/2026/10/pexels-photo-34221998-scaled.jpeg",
-      "published": "2026-12-09 10:01:00",
+      "title": "Recycled Automotive Materials: Breakthrough Hyundai Concept",
+      "description": "Hyundai Motor Group has unveiled Study Car 2.0 on the Kia EV3 platform, integrating chemically recycled polyamide, closed-loop polyurethane foam, and 75% post-industrial recycled aluminum to pioneer end-of-life vehicle dismantling. The post Recycled Automotive Materials: Breakthrough Hyundai Concept appeared first on Polyestertime.",
+      "link": "https://www.polyestertime.com/recycled-automotive-materials-hyundai/",
+      "source": "Polyestertime",
+      "image": "https://www.polyestertime.com/wp-content/uploads/2026/09/Automotive-recycling-Erni-09-09-2026.jpg",
+      "published": "2026-12-09 23:01:00",
       "category": [
         "business",
         "top",
-        "technology"
+        "environment"
       ],
       "country": [
-        "united kingdom"
+        "india"
       ]
     },
     {
-      "title": "Vishay Intertechnology, Inc. (VSH) \u2013 What Are Brokerages Saying About This Stock?",
-      "description": "Vishay Intertechnology, Inc. (NYSE:VSH \u2013 Get Free Report) has been given a consensus recommendation of \u201cModerate Buy\u201d by the seven brokerages that are currently covering the company, MarketBeat Ratings reports. One investment analyst has rated the stock with a sell rating, one has given a hold rating, four have assigned a buy rating and one [\u2026]",
-      "link": "https://www.watchlistnews.com/vishay-intertechnology-inc-vsh-what-are-brokerages-saying-about-this-stock/11337186.html",
-      "source": "Watch List News",
-      "image": "https://www.marketbeat.com/logos/vishay-logo-1200x675.jpg",
-      "published": "2026-12-09 10:01:00",
-      "category": [
-        "business"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Russian attacks hit energy infrastructure, power outages affect seven regions",
-      "description": "Consumers remained without electricity in seven regions as of the morning of December 9 following Russian attacks on energy infrastructure, while emergency power outages were in effect in four regions.",
-      "link": "https://www.ukrinform.net/rubric-economy/4193304-russian-attacks-hit-energy-infrastructure-power-outages-affect-seven-regions.html",
-      "source": "Ukrinform",
-      "image": "https://static.ukrinform.com/photos/2026_10/thumb_files/630_360_1792132465-231.png",
-      "published": "2026-12-09 10:01:00",
-      "category": [
-        "business",
-        "crime",
-        "top"
-      ],
-      "country": [
-        "ukraine"
-      ]
-    },
-    {
-      "title": "BlackRock Smaller Companies (LON:BRSC) Shares Break Below 50 Day Moving Average \u2013 Here\u2019s What Happened",
-      "description": "BlackRock Smaller Companies (LON:BRSC \u2013 Get Free Report)\u2019s stock price passed below its 50-day moving average during trading on Tuesday. The stock has a 50-day moving average of GBX 267.95 and traded as low as GBX 266. BlackRock Smaller Companies shares last traded at GBX 267, with a volume of 4,676,103 shares changing hands. BlackRock [\u2026]",
-      "link": "https://www.themarketsdaily.com/2026/12/09/blackrock-smaller-companies-lonbrsc-shares-break-below-50-day-moving-average-heres-what-happened.html",
-      "source": "Markets Daily",
-      "image": "https://www.marketbeat.com/logos/blackrock-smaller-companies-logo-1200x675.png?v=20240606064249",
-      "published": "2026-12-09 10:01:00",
-      "category": [
-        "business"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Marketing jobs at AI companies\u2014salaries, skills and growth prospects",
-      "description": "An analysis of more than 1,400 job postings reveals lucrative opportunities for experienced marketers, with relatively few roles explicitly requiring extensive use of AI.",
-      "link": "https://adage.com/brand-marketing/aa-ai-jobs-salaries-taligence-analysis-2025-2026/",
-      "source": "Adage",
-      "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/y6aK-tKM99hbKcum4927V_Lrv7E=/cloudfront-us-east-1.images.arcpublishing.com/crain/B3EHZ5KM7ZHGZONMEGQ2TR2QWQ.jpg",
-      "published": "2026-12-09 10:01:00",
-      "category": [
-        "business",
-        "top",
-        "technology"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "East London council warned of High Court risk over four-year All Points East deal",
-      "description": "Locals hit out after council leaders approved a four-year contract for the Victoria Park event before the festival has secured planning permission",
-      "link": "https://www.standard.co.uk/news/london/all-points-east-festival-victoria-park-judicial-review-licence-b1308289.html",
-      "source": "Evening Standard",
-      "image": "https://static.standard.co.uk/2026/12/09/9/42/Victoria_Lupton_Mads_Churchhouse.jpeg?width=1200&auto=webp&crop=3%3A2",
-      "published": "2026-12-09 10:00:59",
+      "title": "Encina Oman circular chemicals hub unlocks bold global growth",
+      "description": "Houston-based Encina Development Group has selected the Sultanate of Oman for its proposed second commercial-scale circular chemicals plant, leveraging deepwater port logistics and regional Gulf infrastructure to supply recycled aromatics to Asia, Europe, and the Middle East. The post Encina Oman circular chemicals hub unlocks bold global growth appeared first on Polyestertime.",
+      "link": "https://www.polyestertime.com/encina-oman-circular-chemicals-hub/",
+      "source": "Polyestertime",
+      "image": "https://www.polyestertime.com/wp-content/uploads/2026/12/ENCINA-10-12-2026.jpg",
+      "published": "2026-12-09 23:01:00",
       "category": [
         "business",
         "top"
       ],
       "country": [
-        "united kingdom"
+        "india"
+      ]
+    },
+    {
+      "title": "BRICS Multipolar Cooperation Powers Historic Third Golden Decade",
+      "description": "BRICS Multipolar Cooperation Powers Historic Third Golden Decade Key Takeaways: As the two-day 2026 BRICS Seminar on Governance & Cultural Exchange Forum concluded in Xiamen on December 9, 2026, more than 150 international delegates charted a practical roadmap for BRICS multipolar cooperation. Moving beyond diplomatic rhetoric, emerging economies are prioritizing industrial supply chain integration, artificial... The post BRICS Multipolar Cooperation Powers Historic Third Golden Decade appeared first on Polyestertime.",
+      "link": "https://www.polyestertime.com/brics-multipolar-cooperation-golden-decade/",
+      "source": "Polyestertime",
+      "image": "https://www.polyestertime.com/wp-content/uploads/2026/12/BRICS-2026-Xiamen-10-12-2026.jpg",
+      "published": "2026-12-09 23:01:00",
+      "category": [
+        "politics",
+        "business",
+        "top"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "Alcohol: Health at a Glance: Asia/Pacific 2026",
+      "description": "The ninth edition of Health at a Glance Asia/Pacific presents a comprehensive set of indicators on health status, determinants of health, health care resources and utilisation, health expenditure and financing, and quality of care across 27 countries and territories in the Asia\u2011Pacific region. It also features a series of dashboards that enable cross-country comparisons, along with two thematic analyses on Healthy ageing and long-term care and Extreme weather and environment-related risks to health. Drawing on a wide range of data sources, this edition builds on the format of previous Health at a Glance publications and provides readers with a deeper understanding of the factors influencing population health and health system performance across the region. Each indicator is presented in a user-friendly format, including charts that illustrate variations across countries and territories and trends over time, concise analyses highlighting the main findings, and a methodological note describing the indicator definition and any limitations affecting data comparability. An annex provides additional information on the demographic and economic context in which health systems operate.",
+      "link": "https://www.oecd.org/en/publications/health-at-a-glance-asia-pacific-2026_b276e208-en/full-report/alcohol_fd8a9437.html",
+      "source": "Organisation For Economic Co-operation And Develop",
+      "image": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/health-at-a-glance-asia-pacific-2026_808fa37c.jpg",
+      "published": "2026-12-09 23:01:00",
+      "category": [
+        "business"
+      ],
+      "country": [
+        "france"
       ]
     }
   ]

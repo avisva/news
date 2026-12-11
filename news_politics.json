@@ -1,20 +1,50 @@
 {
   "status": "success",
-  "totalResults": 1,
+  "totalResults": 3,
   "results": [
     {
-      "title": "Senate will take up House bill to fund government before shutdown deadline",
-      "description": "If the measure garners enough support in the Senate, it could be sent to President Donald Trump\u2019s desk before the Friday night deadline.",
-      "link": "https://us.headtopics.com/news/senate-will-take-up-house-bill-to-fund-government-before-90630838",
-      "source": "Headtopics",
-      "image": "https://i.headtopics.com/images/2026/12/10/adndotcom/senate-will-take-up-house-bill-to-fund-government--senate-will-take-up-house-bill-to-fund-government--4E2B4F2FD0723AA67CB4900BBEFF06B0-16x9.webp",
-      "published": "2026-12-10 17:16:00",
+      "title": "Romanian Senate President Mircea Abrudean-led delegation calls on President Murmu in New Delhi",
+      "description": "A parliamentary delegation from Romania led by President of the Senate Mircea Abrudean called on President Droupadi Murmu at Rashtrapati Bhavan with discussions focusing on strengthening parliamentary exchanges and deepening people-to-people ties between the two countries Welcoming the delegation President Murmu recalled her State Visit to Romania in July this year and her productive interactions with the Speakers of both Houses of the Romanian Parliament and members of the India-Romania Parliamentary Friendship Group in Bucharest",
+      "link": "https://www.devdiscourse.com/article/international/4020016-romanian-senate-president-mircea-abrudean-led-delegation-calls-on-president-murmu-in-new-delhi",
+      "source": "Devdiscourse",
+      "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/11_12_2026_16_20_54_0975084.jpg&amp;width=920",
+      "published": "2026-12-11 10:50:57",
       "category": [
         "politics",
         "top"
       ],
       "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "Women gain ground in the United Methodist Church, but sexism shadows the pulpit",
+      "description": "Microaggressions and exclusion remain the primary obstacles, clergywomen say.",
+      "link": "https://www.news-herald.com/2026/12/11/women-united-methodist-church/",
+      "source": "News-herald",
+      "image": "https://www.news-herald.com/wp-content/uploads/2026/12/United_Methodist_Women_Pastors_35_2-1.jpg?w=1600&resize=1600,900",
+      "published": "2026-12-11 10:50:55",
+      "category": [
+        "politics",
+        "lifestyle",
+        "top"
+      ],
+      "country": [
         "united states of america"
+      ]
+    },
+    {
+      "title": "Karnataka\u2019s BJP-era anti-conversion & anti-cow slaughter laws, and what Congress is replacing them with",
+      "description": "Congress government passes Bills to repeal the two laws over two consecutive days of Winter Session at Belagavi amid vociferous protests by BJP legislators.",
+      "link": "https://theprint.in/politics/karnatakas-bjp-era-anti-conversion-anti-cow-slaughter-laws-and-what-congress-is-replacing-them-with/3123754/",
+      "source": "Theprint Hindi",
+      "image": "https://staticprintenglish.theprint.in/wp-content/uploads/2026/12/Karnataka-Assembly.jpg",
+      "published": "2026-12-11 10:50:50",
+      "category": [
+        "politics"
+      ],
+      "country": [
+        "india"
       ]
     }
   ]

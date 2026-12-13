@@ -1,323 +1,45 @@
 {
   "status": "success",
-  "totalResults": 30,
+  "totalResults": 24,
   "results": [
     {
-      "title": "St. Louis police investigating homicide, after man found shot Friday night",
-      "description": "Police are investigating a shooting that left an \"unknown\" man dead Friday in St. Louis' Walnut Park East neighborhood.",
-      "link": "https://www.stltoday.com/news/local/crime-courts/article_68de6dbb-d9be-4eac-b645-46d7e89f2569.html",
-      "source": "Stltoday",
-      "image": "https://bloximages.newyork1.vip.townnews.com/stltoday.com/content/tncms/assets/v3/editorial/6/8d/68de6dbb-d9be-4eac-b645-46d7e89f2569/6b1d810f828e7.preview.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
-      "published": "2026-12-12 17:01:00",
-      "category": [
-        "domestic"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Woman stabbed, robbed at Mass. hotel, police say",
-      "description": "Police are investigating a stabbing and robbery at an Everett hotel that left a woman hospitalized and a suspect on the run.",
-      "link": "https://www.wcvb.com/article/everett-hotel-stabbing-robbery-investigation/74684227",
-      "source": "Wcvb",
-      "image": "https://kubrick.htvapps.com/htv-prod/images/87212e76-92cc-43f5-8864-1d05fe35f8d6.png",
-      "published": "2026-12-12 17:01:00",
-      "category": [
-        "crime",
-        "top"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Curative AI Spend Outpaces SaaS Savings as Insurer Shifts to Agent Infrastructure",
-      "description": "Austin-based health insurer Curative spends $24 million annually on AI models, exceeding its $10 million software savings by replacing staff with autonomous agents.",
-      "link": "https://us.headtopics.com/news/curative-ai-spend-outpaces-saas-savings-as-insurer-shifts-90686246",
-      "source": "Headtopics",
-      "image": "https://i.headtopics.com/images/2026/12/12/newsformal/curative-ai-spend-outpaces-saas-savings-as-insurer-curative-ai-spend-outpaces-saas-savings-as-insurer-AC5F0D6ADFE5AAE71CDC51E249F67837-16x9.webp",
-      "published": "2026-12-12 17:01:00",
-      "category": [
-        "business",
-        "top",
-        "technology"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Mobile\u2019s Mayor updates improvements to Second Line Transit",
-      "description": "The mayor says nine new drivers have been hired to keep up with demand",
-      "link": "https://us.headtopics.com/news/mobile-s-mayor-updates-improvements-to-second-line-transit-90686244",
-      "source": "Headtopics",
-      "image": null,
-      "published": "2026-12-12 17:01:00",
-      "category": [
-        "top",
-        "technology"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Silverhill Tornado Debris Removal Begins Monday",
-      "description": "The post asks people to place vegetative debris near the right-of-way, but not in the roadway.",
-      "link": "https://us.headtopics.com/news/silverhill-tornado-debris-removal-begins-monday-90686243",
-      "source": "Headtopics",
-      "image": "https://i.headtopics.com/images/2026/12/12/fox10news/silverhill-tornado-debris-removal-begins-monday-silverhill-tornado-debris-removal-begins-monday-A8AA0E7A9577176C4953EBFE998FB019-16x9.webp",
-      "published": "2026-12-12 17:01:00",
-      "category": [
-        "top",
-        "environment"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Shropshire man admits to drunk and disorderly incident in Oswestry park",
-      "description": "Shropshire man Elliot Curley, 38, pleaded guilty at Telford Magistrates\u2019 Court on December 2 to being drunk and disorderly in Oswestry\u2019s Cae Glas Park",
-      "link": "https://www.bordercountiesadvertizer.co.uk/news/26812965.shropshire-man-convicted-drunk-disorderly/",
-      "source": "Border Counties Advertizer",
-      "image": null,
-      "published": "2026-12-12 17:01:00",
-      "category": [
-        "crime",
-        "top"
-      ],
-      "country": [
-        "united kingdom"
-      ]
-    },
-    {
-      "title": "Oxford United vs Blackpool: League One stats & head-to-head - BBC",
-      "description": "Oxford United vs Blackpool: League One stats & head-to-head BBC Oxford United vs Blackpool | Match Preview Oxford United Football Club Oxford United 3-1 Blackpool Sky Sports Preview: Oxford United vs Blackpool - prediction, team news, lineups Sports Mole Oxford United look to extend unbeaten streak to 15 matches vs Blackpool Oxford Mail",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHWmVpRS00X1hqeDlEWk5DYWRNR01Ub0pOcnRRQ1FONWdVNDZBb2k0dW1NY3V1ZVdpd2VOdVpzcjVGUGZWbUhLMUtPeGxXbllCWUJrbEZwemswdlRWcW9rN2doalJCdw?oc=5",
-      "source": "Google News",
-      "image": null,
-      "published": "2026-12-12 17:01:00",
-      "category": [
-        "sports"
-      ],
-      "country": [
-        "united kingdom"
-      ]
-    },
-    {
-      "title": "Vivakor to buy Direct Midstream",
-      "description": null,
-      "link": "https://www.mrt.com/business/oil/article/vivakor-buy-direct-midstream-22574647.php",
-      "source": "Midland Reporter-telegram",
-      "image": "https://s.hdnux.com/photos/01/70/13/11/31502947/3/square_large.jpg",
-      "published": "2026-12-12 17:01:00",
-      "category": [
-        "domestic"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Eight Razorback Veterans Whose Returns Would Change the 2027 Roster",
-      "description": "Retention is key for Razorbacks this offseason, here's a handful of players worth keeping",
-      "link": "https://www.si.com/college/arkansas/football/eight-razorback-veterans-whose-returns-would-change-the-2027-roster",
-      "source": "Sports Illustrated",
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5048,h_2839,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/all_hogs/01m2xjbwsd2yp2e49a2d.jpg",
-      "published": "2026-12-12 17:01:00",
-      "category": [
-        "sports"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "White House Christmas",
-      "description": null,
-      "link": "https://www.timesfreepress.com/news/2026/dec/12/white-house-christmas/",
-      "source": "Chattanooga Times Free Press",
-      "image": "https://www.timesfreepress.com/wp-content/uploads/2026/12/261213_White_House_Christmas.jpg",
-      "published": "2026-12-12 17:01:00",
-      "category": [
-        "entertainment",
-        "politics",
-        "top"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Final Navy vs Army Prediction, Spread & Army-Navy Game Picks",
-      "description": "The Army-Navy Game kicks off at 3 p.m. ET this afternoon, at MetLife Stadium in East Rutherford, N.J. Army comes in at 6-5, while Navy sits at 5-6 but has won three straight. Earlier this week, Ryan made his early call on Army\u2019s moneyline and the Under 37.5. I\u2019m carrying both picks forward, and below \u2026 Continued The post Final Navy vs Army Prediction, Spread & Army-Navy Game Picks appeared first on Sports Betting Dime.",
-      "link": "https://www.sportsbettingdime.com/news/college-football/final-navy-army-prediction-spread-army-navy-game-picks/",
-      "source": "Sports Betting Dime",
-      "image": "https://www.sportsbettingdime.com/app/uploads/2026/12/2026-11-21T201607Z_1291616428_MT1USATODAY30414823_RTRMADP_3_NCAA-FOOTBALL-EAST-CAROLINA-AT-ARMY-scaled-e1797086275441.jpg",
-      "published": "2026-12-12 17:01:00",
-      "category": [
-        "sports",
-        "top"
-      ],
-      "country": [
-        "canada"
-      ]
-    },
-    {
-      "title": "Huawei's HarmonyOS laptops can now install apps outside AppGallery, but only Mac-style",
-      "description": "Huawei has switched on app sideloading for HarmonyOS laptops, a month after promising it at its office summit. The catch is that only apps signed with a Huawei-issued Developer ID certificate will install, which makes the system closer to macOS than Android, and even stricter.",
-      "link": "https://www.notebookcheck.net/Huawei-s-HarmonyOS-laptops-can-now-install-apps-outside-AppGallery-but-only-Mac-style.1475956.0.html",
-      "source": "Notebookcheck",
-      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/HarmonyOS-sideloading.jpg",
-      "published": "2026-12-12 17:01:00",
-      "category": [
-        "top",
-        "technology"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "UK seeks Trump backing for major debt deal for poorer countries - The Guardian",
-      "description": "UK seeks Trump backing for major debt deal for poorer countries The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMG13R2Fnam9fVmxtcHdQY3dLV1NFa3NiaEFlMzFwckNaRHVsVjUwc3doUmxvS29fTGdaM1F2Vzg3VzY3am5LVVNybGN0Ml8tdExkRmZWbkRBUVcwYWdON181Yi1MVUQyQ0JDQzIxcmZJbDVZZlBwQTdOYXZrdXpia2dEMUkwOWRzbmlKakhpdE5DRGhYNklQbm5PSzhENHdjUDQxYVo5cXF3bjBxZEE?oc=5",
-      "source": "Google News",
-      "image": null,
-      "published": "2026-12-12 17:01:00",
-      "category": [
-        "politics",
-        "business",
-        "top"
-      ],
-      "country": [
-        "united kingdom"
-      ]
-    },
-    {
-      "title": "After months of delays, CMP clears Northport\u2019s solar array",
-      "description": "Work could start next week on the town-owned project, which officials estimate will save about $15,000 a year.",
-      "link": "https://www.midcoastvillager.com/news/after-months-of-delays-cmp-clears-northport-s-solar-array/article_8c9af2a3-b176-447a-adde-d9a847d0000d.html",
-      "source": "Midcoast Villager",
-      "image": "https://bloximages.chicago2.vip.townnews.com/midcoastvillager.com/content/tncms/assets/v3/editorial/8/cb/8cbec4ff-f914-43cf-8e9b-ea9013a16d6b/6b1d9b0f2158e.image.jpg?resize=300%2C200",
-      "published": "2026-12-12 17:01:00",
-      "category": [
-        "business",
-        "top",
-        "environment"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Real estate stocks decline on Fed rate hike; 2027 could see slowing housing inflation",
-      "description": "Real estate stocks (XLRE) were largely declining as the Federal Reserve's quarter-point interest rate hike hurt the markets, even though the move was widely expected.",
-      "link": "https://seekingalpha.com/news/4681877-real-estate-stocks-decline-on-fed-rate-hike-2027-could-see-slowing-housing-inflation?feed_item_type=news",
-      "source": "Seeking Alpha",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1486702049/image_1486702049.jpg?io=getty-c-w1280",
-      "published": "2026-12-12 17:00:59",
-      "category": [
-        "business"
-      ],
-      "country": [
-        "canada"
-      ]
-    },
-    {
-      "title": "Nancy Anne Miller Pens Ode To Coral Beach",
-      "description": "Bermudian poet Nancy Anne Miller has penned a poem paying tribute to Coral Beach, with her book Every Civilization: Coral Beach Club Poems available for purchase. Ms. Miller said, \u201cTo write about Coral Beach and at Coral Beach is to write about the ocean. To write about the ocean is to write about it through [\u2026]",
-      "link": "https://bernews.com/2026/12/nancy-anne-miller-pens-poem-coral-beach/",
-      "source": "Bernews",
-      "image": "https://cloudfront.bernews.com/wp-content/uploads/2026/12/Every-Civilization-Bermuda-Dec-11-2026-xfb.jpg",
-      "published": "2026-12-12 17:00:59",
-      "category": [
-        "lifestyle",
-        "entertainment",
-        "top"
-      ],
-      "country": [
-        "bermuda"
-      ]
-    },
-    {
-      "title": "SRSS Varsity Boys Sabres earn title of best public school volleyball team in Manitoba",
-      "description": "Big-time congratulations to the SRSS Sabres varsity boys\u2019 volleyball team. This past Monday, they were crowned Manitoba\u2019s top public school volleyball team.",
-      "link": "https://www.thecarillon.com/local/2026/12/12/srss-varsity-boys-sabres-earn-title-of-best-public-school-volleyball-team-in-manitoba",
-      "source": "Thecarillon",
-      "image": "https://www.thecarillon.com/wp-content/uploads/sites/4/2026/12/Banner-2.jpg?w=1600",
-      "published": "2026-12-12 17:00:58",
-      "category": [
-        "sports",
-        "top"
-      ],
-      "country": [
-        "canada"
-      ]
-    },
-    {
-      "title": "We moved to Australia for a better life - but three years later we were back home",
-      "description": "Some Kiwis across the Tasman are facing increased financial challenges.",
-      "link": "https://www.1news.co.nz/2026/12/13/we-moved-to-australia-for-a-better-life-but-three-years-later-we-were-back-home/",
-      "source": "1news",
-      "image": "https://www.1news.co.nz/resizer/v2/54O3CHSGBZFZZKYWSHSOQASYWM.jpg?auth=8dd34576cac83c1219668a5a6bbe0b161c99e5c628e674f20b24e2c4896cc2a7&smart=true&width=1264&height=711",
-      "published": "2026-12-12 17:00:58",
+      "title": "EconomyInFocus | 25 years on, China still a vibrant engine to WTO",
+      "description": "BEIJING, Dec. 13 (Xinhua) -- Over the past 25 years since it joined the World Trade Organization (WTO) in 2001, China has evolved from an emerging economy striving to integrate into the global system to an economic powerhouse and a major engine of growth. While pursuing its own development, China has shared opportunities with other countries and worked for common development. Its annual foreign trade in goods sto",
+      "link": "http://www.pekingpress.com/news/279500940/economyinfocus-25-years-on-china-still-a-vibrant-engine-to-wto",
+      "source": "Peking Press",
+      "image": "https://chitra-api.kreatio.com/api/v1/wps/8255c6b/aaedbb97-f88a-40d8-8101-7ae36738d6f0/0/XxjpbeE000232-20261213-CBMFN0A001-600x315.jpg",
+      "published": "2026-12-13 08:53:00",
       "category": [
         "business",
         "top"
       ],
       "country": [
-        "new zealand"
+        "china"
       ]
     },
     {
-      "title": "Rubio Previews Foreign Policy Priorities for 2027",
-      "description": "This story was originally published by Real Clear Wire. The post Rubio Previews Foreign Policy Priorities for 2027 appeared first on The Gateway Pundit.",
-      "link": "https://www.thegatewaypundit.com/2026/12/rubio-previews-foreign-policy-priorities-2027/",
-      "source": "Thegatewaypundit",
-      "image": "https://www.thegatewaypundit.com/wp-content/uploads/2026/11/screenshot-2026-11-06-at-2.01.26am-1200x630.jpg",
-      "published": "2026-12-12 17:00:58",
+      "title": "Peter Pan: More Relevant Than Ever",
+      "description": "MORE THAN than a century ago, Scottish writer James Matthew Barrie imagined a boy who did not want to grow up. His name was Peter Pan, and he lived in\u2026",
+      "link": "http://www.mindanaotimes.com.ph/peter-pan-more-relevant-than-ever/",
+      "source": "Mindanao Times",
+      "image": "http://www.mindanaotimes.com.ph/wp-content/uploads/2026/12/ruben-basay-roberts.jpg",
+      "published": "2026-12-13 08:53:00",
       "category": [
-        "politics",
-        "top"
+        "breaking"
       ],
       "country": [
-        "united states of america"
+        "philippines"
       ]
     },
     {
-      "title": "Waste Kings Demolition Offers Asbestos Abatement Services in College Station, TX",
-      "description": "Waste Kings Demolition brings certified asbestos abatement to College Station, integrating hazardous material removal into its demolition process.",
-      "link": "https://www.einpresswire.com/article/962135079/waste-kings-demolition-offers-asbestos-abatement-services-in-college-station-tx",
-      "source": "Ein Presswire",
-      "image": "https://img.einnews.com/ampsize/110332/kingsofwastelogo.png",
-      "published": "2026-12-12 17:00:58",
+      "title": "From the Opinions Editor: A tough year for the economy ends on a high. Time to build on the momentum",
+      "description": "Oil prices are easing, capital flows recovering and trade prospects improving. The opportunity must be used to address the economy\u2019s underlying vulnerabilities",
+      "link": "https://indianexpress.com/article/opinion/columns/economy-oil-prices-us-tariff-donald-trump-rbi-repo-rate-11003836/",
+      "source": "The Indian Express",
+      "image": "https://images.indianexpress.com/2026/12/economy.jpg",
+      "published": "2026-12-13 08:52:59",
       "category": [
-        "business"
-      ],
-      "country": [
-        "australia",
-        "canada",
-        "japan",
-        "united kingdom",
-        "germany",
-        "china",
-        "india",
-        "united states of america",
-        "france"
-      ]
-    },
-    {
-      "title": "ISL 2026/27: NorthEast United score four past Inter Kashi, climb to third in table",
-      "description": "Pune, Dec 12 (SocialNews.XYZ) A stunning opener by Antonio Moyano sparks a scintillating second-half attacking display, helping NorthEast United FC thrash Inter Kashi 4-0 in the Indian Super League (ISL) 2026/27 at the Shree Shiv... The post ISL 2026/27: NorthEast United score four past Inter Kashi, climb to third in table appeared first on Social News XYZ.",
-      "link": "https://www.socialnews.xyz/2026/12/12/isl-2026-27-northeast-united-score-four-past-inter-kashi-climb-to-third-in-table/",
-      "source": "Social News Xyz",
-      "image": "https://s3.socialnews.xyz/wp-content/uploads/2026/12/12/202612124045020.jpeg",
-      "published": "2026-12-12 17:00:57",
-      "category": [
-        "sports",
+        "business",
         "top"
       ],
       "country": [
@@ -325,142 +47,313 @@
       ]
     },
     {
-      "title": "CJI Surya Kant Endorses NUJS Kolkata Appeal for Land and Funding",
-      "description": "CJI Surya Kant Endorses NUJS Kolkata Appeal for Land and Funding",
-      "link": "https://timesofindia.indiatimes.com/city/kolkata/cji-surya-kant-endorses-nujs-kolkata-appeal-for-land-and-funding/articleshow/136685821.cms",
-      "source": "The Times Of India",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136685820/136685820.jpg",
-      "published": "2026-12-12 17:00:57",
+      "title": "KLIA tambah kaunter, e-gate hadapi lonjakan penumpang",
+      "description": null,
+      "link": "https://luminews.my/news/4955752",
+      "source": "Lumi News",
+      "image": "https://luminews.my/en-seoimage-100.png",
+      "published": "2026-12-13 08:52:56",
       "category": [
-        "lifestyle",
-        "top",
-        "technology"
+        "domestic"
       ],
       "country": [
-        "india"
+        "malaysia"
       ]
     },
     {
-      "title": "\u2018Children are taught to hate our country\u2019",
-      "description": "The post \u2018Children are taught to hate our country\u2019 appeared first on spiked.",
-      "link": "https://www.spiked-online.com/video/children-are-taught-to-hate-our-country/",
-      "source": "Spiked Online",
-      "image": "https://www.spiked-online.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-15.37.56-1-1536x864.jpg",
-      "published": "2026-12-12 17:00:57",
-      "category": [
-        "politics"
-      ],
-      "country": [
-        "united kingdom"
-      ]
-    },
-    {
-      "title": "Doncaster Rovers 1 Bromley 1: Grant McCann\u2019s men labour to draw against fellow League One strugglers",
-      "description": "The story of Doncaster Rovers\u2019 League One meeting with Bromley",
-      "link": "https://www.yorkshirepost.co.uk/sport/football/doncaster-rovers-1-bromley-1-grant-mccann-league-one-9502100",
-      "source": "Yorkshire Post",
-      "image": "https://www.yorkshirepost.co.uk/jpim-static/image/2026/12/12/16/57/onecms_ffb71b64-708f-4e98-b274-718a7f598613.jpeg?width=1200&auto=webp&trim=0%2C0%2C301%2C9",
-      "published": "2026-12-12 17:00:56",
-      "category": [
-        "sports",
-        "top"
-      ],
-      "country": [
-        "united kingdom"
-      ]
-    },
-    {
-      "title": "USAID Insiders Push Congress for a Successor Agency \u2014 and Reject \u201cAmerica-First Demands\u201d [VIDEO]",
-      "description": "The post USAID Insiders Push Congress for a Successor Agency \u2014 and Reject \u201cAmerica-First Demands\u201d [VIDEO] appeared first on \ud83d\udd14 The Liberty Daily.",
-      "link": "https://rumble.com/v7jsq7e-usaid-insiders-push-congress-for-a-successor-agency-and-reject-america-firs.html?mref=1htl22&mrefc=2",
-      "source": "The Liberty Daily",
-      "image": "https://hugh.cdn.rumble.cloud/video/fww1/c8/s8/6/Q/k/E/n/QkEnB.qR4e.jpg",
-      "published": "2026-12-12 17:00:56",
+      "title": "Summer initiation season: Northern Cape government urges safety",
+      "description": "Northern Cape Cooperative Governance, Human Settlements and Traditional Affairs (COGHSTA) MEC Lebogang Motlhaping has urged traditional leaders, parents, initiation practitioners, and communities to ensure the safety and security of initiates as the initiation season...",
+      "link": "https://www.ebnewsdaily.co.za/2026/12/13/summer-initiation-season-northern-cape-government-urges-safety/",
+      "source": "Ebnewsdaily",
+      "image": "https://www.ebnewsdaily.co.za/wp-content/uploads/2026/12/initiates3_1.webp",
+      "published": "2026-12-13 08:52:52",
       "category": [
         "politics",
-        "business",
         "top"
       ],
       "country": [
-        "united states of america"
+        "south africa"
       ]
     },
     {
-      "title": "Robert De Niro is Saturday Night Live's gift that stopped giving",
-      "description": "The curious case of Robert De Niro: Great Saturday Night Live cameo player, bad SNL host.",
-      "link": "https://www.avclub.com/saturday-night-live-snl-robert-de-niro",
-      "source": "Av Club",
-      "image": "https://www.avclub.com/wp-content/uploads/2026/12/12/MixCollage-11-Dec-2026-04-34-PM-4856.jpg",
-      "published": "2026-12-12 17:00:55",
+      "title": "Varun Dhawan Kisses Wife Natasha Dalal, Shares Unseen Romantic Photos",
+      "description": "Varun Dhawan recently shared romantic photos with his wife Natasha Dalal on social media. The Bollywood actor has been happily married to her for five years. Here's what he posted on Instagram.",
+      "link": "https://www.timesnownews.com/entertainment-news/bollywood/varun-dhawan-kisses-wife-natasha-dalal-shares-unseen-romantic-photos-article-156665058",
+      "source": "Times Now News",
+      "image": "https://images.timesnownews.com/thumb/msid-156665272,thumbsize-767151,width-1280,height-720,resizemode-75/156665272.jpg",
+      "published": "2026-12-13 08:52:48",
       "category": [
         "entertainment"
       ],
       "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "Omos Out Of AAA Guerra de Titanes Match, Needs Surgery",
+      "description": "Omos needs surgery and will miss the opening night of AAA Guerra de Titanes on December 19, AAA general manager Dorian Rold\u00e1n revealed on Saturday\u2019s AAA on FOX.",
+      "link": "https://www.yardbarker.com/wrestling/articles/omos_out_of_aaa_guerra_de_titanes_match_needs_surgery/s1_17899_44705531",
+      "source": "Yardbarker",
+      "image": "https://us-west-2-gw-2.yardbarker.com/images/yb_white_on_black_medium.jpg",
+      "published": "2026-12-13 08:52:48",
+      "category": [
+        "sports"
+      ],
+      "country": [
         "united states of america"
       ]
     },
     {
-      "title": "Where to find Boatbug in Silksong",
-      "description": null,
-      "link": "https://www.pcgamer.com/games/action/silksong-boatbug-location/",
-      "source": "Pc Gamer",
-      "image": "https://cdn.mos.cms.futurecdn.net/KD9QgUc6VZrkLAu6oFXmcG-1920-80.png",
-      "published": "2026-12-12 17:00:55",
+      "title": "JK Rowling to skip Harry Potter premiere citing \u2018family stuff\u2019",
+      "description": "\u0646\u064f\u0634\u0631 \u0647\u0630\u0627 \u0627\u0644\u0645\u0642\u0627\u0644 \u0623\u0648\u0644\u0627\u064b \u0639\u0628\u0631 Cedarnews.net. \u0644\u0645\u062a\u0627\u0628\u0639\u0629 \u0627\u0644\u0645\u0632\u064a\u062f \u0645\u0646 \u0627\u0644\u0623\u062e\u0628\u0627\u0631 \u0648\u0627\u0644\u062a\u0642\u0627\u0631\u064a\u0631 \u0627\u0644\u062d\u0635\u0631\u064a\u0629\u060c \u0632\u0648\u0631\u0648\u0646\u0627 \u0639\u0644\u0649 \u0645\u0648\u0642\u0639\u0646\u0627. JK Rowling skip: The author behind the massively popular series will not be on the red carpet at the Leicester Square premier as she has \"family stuff on\". \u062a\u0645 \u0646\u0634\u0631 \u0647\u0630\u0627 \u0627\u0644\u062e\u0628\u0631 \u0639\u0628\u0631 \u0645\u0648\u0642\u0639 Cedarnews \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a. \u0644\u0644\u0627\u0637\u0644\u0627\u0639 \u0639\u0644\u0649 \u0645\u0632\u064a\u062f \u0645\u0646 \u0627\u0644\u0623\u062e\u0628\u0627\u0631 \u0627\u0644\u0639\u0627\u062c\u0644\u0629 \u0648\u0627\u0644\u062a\u0642\u0627\u0631\u064a\u0631 \u0627\u0644\u062d\u0635\u0631\u064a\u0629\u060c \u0632\u0648\u0631\u0648\u0627 \u0645\u0648\u0642\u0639\u0646\u0627 \u0627\u0644\u0631\u0633\u0645\u064a.",
+      "link": "https://cedarnews.net/newstasks/1276788/jk-rowling-skip-harry-potter-premiere-citing/",
+      "source": "Cedar News",
+      "image": "https://cedarnews.net/wp-content/uploads/2026/09/cedarnews-1.png",
+      "published": "2026-12-13 08:52:45",
       "category": [
+        "entertainment",
+        "top"
+      ],
+      "country": [
+        "lebanon"
+      ]
+    },
+    {
+      "title": "Trump claims Putin wants peace deal more than Zelensky despite Moscow rejecting ceasefire",
+      "description": "\"He doesn't make a deal. He's killing a lot of people, and he's got to make a deal,\" U.S. President Donald Trump said of President Volodymyr Zelensky.",
+      "link": "https://kyivindependent.com/trump-claims-putin-wants-peace-deal-more-than-zelensky-despite-moscow-rejecting-ceasefire/",
+      "source": "The Kyiv Independent",
+      "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2309586187_20261213-084911.jpg",
+      "published": "2026-12-13 08:52:45",
+      "category": [
+        "politics",
+        "top"
+      ],
+      "country": [
+        "ukraine"
+      ]
+    },
+    {
+      "title": "TVS Ronin Pangong Teal, Apache RTX Dolomite Beige Launched From Rs 1.66 Lakh",
+      "description": "TVS has added new colours to the top variants of the Ronin and Apache RTX at MotoSoul 6.0. The updated Apache RTX also gets a front beak and a USB charger. The post TVS Ronin Pangong Teal, Apache RTX Dolomite Beige Launched From Rs 1.66 Lakh appeared first on RushLane.",
+      "link": "https://www.rushlane.com/tvs-ronin-pangong-teal-apache-rtx-dolomite-beige-launch-12563370.html",
+      "source": "Rushlane",
+      "image": "https://www.rushlane.com/wp-content/uploads/2026/12/new-tvs-Apache-RTX-Dolomite-Beige-Launch-1.jpg",
+      "published": "2026-12-13 08:52:44",
+      "category": [
+        "top",
         "technology"
       ],
       "country": [
-        "australia",
-        "united kingdom",
-        "canada",
-        "united states of america"
+        "india"
       ]
     },
     {
-      "title": "Nonprofits Sue IRS Over New Citizenship Question on Tax Returns",
-      "description": "The post Nonprofits Sue IRS Over New Citizenship Question on Tax Returns appeared first on \ud83d\udd14 The Liberty Daily.",
-      "link": "https://justthenews.com/government/federal-agencies/nonprofits-sue-irs-over-new-citizenship-question-tax-returns",
-      "source": "The Liberty Daily",
-      "image": "https://justthenews.com/sites/default/files/styles/social_media_share/public/2026-06/IRS.jpg?h=a159dc54&itok=bwTzxFtA",
-      "published": "2026-12-12 17:00:55",
+      "title": "Padma Shri Sudarsan Pattnaik Honoured with Lifetime Achievement Award in Switzerland",
+      "description": "\u0b05\u0b28\u0b4d\u0b24\u0b30\u0b4d\u0b1c\u0b3e\u0b24\u0b40\u0b5f \u0b38\u0b4d\u0b24\u0b30\u0b30\u0b47 \u0b2a\u0b41\u0b23\u0b3f \u0b1a\u0b2e\u0b15\u0b3f\u0b32\u0b47 \u0b2a\u0b26\u0b4d\u0b2e\u0b36\u0b4d\u0b30\u0b40 \u0b38\u0b41\u0b26\u0b30\u0b4d\u0b36\u0b28 \u0b2a\u0b1f\u0b4d\u0b1f\u0b28\u0b3e\u0b5f\u0b15 \u0964 \u0b2c\u0b3f\u0b36\u0b3f\u0b37\u0b4d\u0b1f \u0b2c\u0b3e\u0b32\u0b41\u0b15\u0b3e \u0b36\u0b3f\u0b33\u0b4d\u0b2a\u0b40 \u0b24\u0b25\u0b3e \u0b2a\u0b26\u0b4d\u0b2e\u0b36\u0b4d\u0b30\u0b40 \u0b38\u0b41\u0b26\u0b30\u0b4d\u0b36\u0b28 \u0b2a\u0b1f\u0b4d\u0b1f\u0b28\u0b3e\u0b5f\u0b15\u0b19\u0b4d\u0b15\u0b41 \u0b38\u0b4d\u0b71\u0b3f\u0b1c\u0b30\u0b32\u0b4d\u0b5f\u0b3e\u0b23\u0b4d\u0b21\u0b30\u0b47 \u0b2e\u0b3f\u0b33\u0b3f\u0b1b\u0b3f \u0b38\u0b2e\u0b4d\u0b2e\u0b3e\u0b28 \u0964 \u0b38\u0b4d\u0b71\u0b24\u0b28\u0b4d\u0b24\u0b4d\u0b30 \u0b38\u0b2e\u0b3e\u0b30\u0b4b\u0b39\u0b30\u0b47 \u0b24\u0b3e\u0b19\u0b4d\u0b15\u0b41 \u2018\u0b38\u0b4d\u0b71\u0b3f\u0b38\u0b4d \u0b07\u0b23\u0b4d\u0b1f\u0b30\u0b28\u0b4d\u0b5f\u0b3e\u0b38\u0b28\u0b3e\u0b32 \u0b06\u0b30\u0b4d\u0b1f \u0b06\u0b23\u0b4d\u0b21 \u0b15\u0b32\u0b1a\u0b30 \u0b06\u0b13\u0b4d\u0b71\u0b3e\u0b30\u0b4d\u0b21\u0b38\u0b4d-\u0b68\u0b66\u0b68\u0b6c\u2019\u0b30 \u0b32\u0b3e\u0b07\u0b2b\u0b4d \u0b1f\u0b3e\u0b07\u0b2e\u0b4d \u0b06\u0b1a\u0b3f\u0b2d\u0b2e\u0b47\u0b23\u0b4d\u0b1f \u0b06\u0b13\u0b4d\u0b71\u0b3e\u0b30\u0b4d\u0b21 \u0b2a\u0b4d\u0b30\u0b26\u0b3e\u0b28 \u0b15\u0b30\u0b3e\u0b2f\u0b3e\u0b07\u0b1b\u0b3f\u0964 \u0b0f\u0b39\u0b3f \u0b38\u0b2e\u0b4d\u0b2e\u0b3e\u0b28 \u0b2a\u0b3e\u0b07\u0b2c\u0b3e \u0b2a\u0b30\u0b47 \u0b16\u0b41\u0b38\u0b3f \u0b13 \u0b15\u0b43\u0b24\u0b1c\u0b4d\u0b1e\u0b24\u0b3e \u0b2a\u0b4d\u0b30\u0b15\u0b3e\u0b36 \u0b15\u0b30\u0b3f\u0b1b\u0b28\u0b4d\u0b24\u0b3f \u0b38\u0b41\u0b26\u0b30\u0b4d\u0b36\u0b28\u0964 \u0b24\u0b3e\u0b19\u0b4d\u0b15\u0b30 \u0b26\u0b40\u0b30\u0b4d\u0b18 \u0b2c\u0b30\u0b4d\u0b37\u0b30 \u0b15\u0b33\u0b3e\u0b24\u0b4d\u0b2e\u0b15 \u0b2f\u0b3e\u0b24\u0b4d\u0b30\u0b3e\u0b30\u0b47 \u0b0f\u0b39\u0b3e \u0b0f\u0b15 \u0b38\u0b4d\u0b2e\u0b30\u0b23\u0b40\u0b5f \u0b2e\u0b3e\u0b07\u0b32\u0b16\u0b41\u0b23\u0b4d\u0b1f \u0b2c\u0b4b\u0b32\u0b3f \u0b38\u0b47 \u0b15\u0b39\u0b3f\u0b1b\u0b28\u0b4d\u0b24\u0b3f\u0964 #SudarsanPattnaik_Switzerland #PadmaShri #LifetimeAchievementAward #SwissArtAwards2026 #SandArt #IndianArtist #InternationalRecognition #OdishaPride #SudarsanPattnaik_Award2026 #SwissArtAndCultureAwards #OdishaArtist_Switzerland #OdishaTV #OTV Renowned sand artist and Padma Shri awardee Sudarsan Pattnaik has received international recognition in Switzerland. At a special ceremony, he was presented with the Lifetime Achievement Award at the Swiss International Art and Culture Awards 2026. Expressing happiness and gratitude after receiving the honour, Sudarsan described it as a memorable milestone in his long artistic journey. The recognition marks another significant achievement for the celebrated sand artist. For latest news updates follow us on WhatsApp: https://whatsapp.com/channel/0029VaYNIW78qIzrtKKZiD3M OdishaTV is Odisha's no 1 News Channel. OTV being the first private satellite TV channel in Odisha carries the onus of charting a course that behoves its pioneering efforts. Accordingly its charter objectives are FREE, FAIR and UNBIASED. OTV delivers reliable information across all platforms: TV, Internet and Mobile. Stay tuned for all the breaking news ! Visit Our Website https://odishatv.in/ News In Odia: http://otvkhabar.in/ Android App: https://bit.ly/OTVAndroidApp iOS App: https://bit.ly/OTViOSApp Watch Live: https://odishatv.in/live-tv YouTube: https://goo.gl/Ehz6OP Watch our latest news in English: https://bit.ly/3wTgKxc Facebook: https://www.facebook.com/otvkhabar OTV English Facebook : https://www.facebook.com/otvnews Telegram @otvtelegram @otvkhabar Twitter: https://twitter.com/otvnews Instagram: https://www.instagram.com/otvnews/ #OdishaTV #OTV",
+      "link": "https://otvkhabar.in/videosodisha/society/padma-shri-sudarsan-pattnaik-honoured-with-lifetime-achievement-award-in-switzerland-12904693",
+      "source": "Otv News",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/odishatv-khabar/media/youtube_thumbnails/vi/caGuEPYDlx4/maxresdefault.jpg",
+      "published": "2026-12-13 08:52:42",
       "category": [
-        "politics",
         "lifestyle",
         "top"
       ],
       "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "Prime Video Unveils Official Trailer for Norse Historical Drama 'Bloodaxe'",
+      "description": "Summary Prime Video has released the official trailer for 'Bloodaxe', a new historical drama series starring Xavier Molyneux and Jessica MadsenCreated by 'Vikings' creator Michael Hirst and Horatio Hirst, the story follows Norse raider Erik Bloodaxe and his wife Gunnhild as they fight to claim Norway's throneAlready renewed for a fully filmed second season, all eight episodes of Season 1 premiere on January 20, 2027 Prime Video has officially released the trailer for Bloodaxe, a new Norse historical drama starring Xavier Molyneux and Jessica Madsen. Created by Vikings mastermind Michael Hirst alongside his son Horatio Hirst, the series follows real-life Norse raider Erik Bloodaxe (Molyneux) and his wife, Gunnhild, Mother of Kings (Madsen), as they fight desperately to claim Norway\u2019s throne under the tagline, \u201cOnly one will rule.\u201dAccording to Prime Video\u2019s official synopsis, the drama unfolds as Norway is \u201ctorn apart by fierce rivals, shifting loyalties, and bloody betrayals.\u201d It continues, \u201cWith war looming and chaos consuming the kingdom, drawing in the ruthless Kings of other Scandinavian countries, and even a powerful English ruler, the stage is set for a thundering, cataclysmic, compelling and utterly magical new Norse Saga.\u201dAlongside Molyneux and Madsen, the Season 1 ensemble features Karlis Arnolds Avots, Levi Miller, Rod Hallett, Alina Tomnikov, Sisse Marie, Rune Temte, and Jesper Christensen. Produced by MGM Television, the series is executive produced by the Hirsts alongside Morgan O\u2019Sullivan under his O\u2019Sullivan Productions label, Steve Stark under Toluca Pictures, Arturo Interian, John Weber, Sheila Hockin, and Fred Toye. Ahead of its debut, the show has already been renewed for\u2014and fully filmed\u2014a second season. All eight episodes of Bloodaxe Season 1 will premiere on Wednesday, January 20, 2027, via Prime Video. Read more at Hypebeast",
+      "link": "https://hypebeast.com/2026/12/prime-video-bloodaxe-official-trailer-release-info",
+      "source": "Hypebeast",
+      "image": null,
+      "published": "2026-12-13 08:52:42",
+      "category": [
+        "entertainment"
+      ],
+      "country": [
+        "singapore"
+      ]
+    },
+    {
+      "title": "South Alabama vs Fresno State Prediction: San Juan Bowl",
+      "description": "South Alabama and Fresno State get a fun game to close their seasons in the inaugural TransPerfect San Juan Bowl. Here's the CFN game preview and prediction.",
+      "link": "https://sports.yahoo.com/college-football/articles/south-alabama-vs-fresno-state-085240537.html",
+      "source": "Yahoo! News",
+      "image": "https://s.yimg.com/lo/mysterio/api/2d5e98380fca7827dd8d138ec31a82ab093b5c4080c94ab0846740acd25a922e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcollege_football_news_725%2F621f63e8140dbf6ff130bfa8a914881a.jpg",
+      "published": "2026-12-13 08:52:40",
+      "category": [
+        "sports",
+        "breaking"
+      ],
+      "country": [
         "united states of america"
       ]
     },
     {
-      "title": "Putting coffee grounds in the toilet: what it\u2019s for, and why plumbers warn against it",
-      "description": "You finish the morning pot, notice a faint ring in the toilet, and glance at the damp grounds already on their way to the trash. Tipping them into the bowl feels like getting one last job out of them. The bowl may look better for a minute, but what matters happens after you flush. The [\u2026] The post Putting coffee grounds in the toilet: what it\u2019s for, and why plumbers warn against it appeared first on TheCoolist.",
-      "link": "https://www.thecoolist.com/putting-coffee-grounds-in-the-toilet-what-its-for-and-why-plumbers-warn-against-it-h2r4/",
-      "source": "The Coolist",
-      "image": "https://cdn.thecoolist.com/wp-content/uploads/2026/12/Elif-Bayraktar.jpg",
-      "published": "2026-12-12 17:00:54",
+      "title": "BJP National Executive Announced: Ashwani Sharma, Sunil Jakhar, Raghav Chadha Among Six Leaders from Punjab \u2013 CHECK LIST",
+      "description": "New Delhi, December 13, 2026 (Yes Punjab News) Bharatiya Janata Party (BJP) National President Nitin Nabin on Sunday announced the names of 95 National Executive Committee members and 35 Special Invitees, with six prominent leaders from Punjab finding a place in the two lists. Three leaders from Punjab have been named National Executive Committee members, [\u2026] The post BJP National Executive Announced: Ashwani Sharma, Sunil Jakhar, Raghav Chadha Among Six Leaders from Punjab \u2013 CHECK LIST appeared first on Yes Punjab News.",
+      "link": "https://yespunjab.com/bjp-national-executive-announced-ashwani-sharma-sunil-jakhar-raghav-chadha-among-six-leaders-from-punjab-check-list/",
+      "source": "Yes Punjab News",
+      "image": "https://yespunjab.com/wp-content/uploads/2026/03/Bharatiya-Janata-Party-BJP-Logo.jpg",
+      "published": "2026-12-13 08:52:37",
+      "category": [
+        "politics",
+        "top"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "Russia says it struck three cargo ships near Ukraine's Odesa",
+      "description": "Russia and Ukraine have carried out repeated attacks on each other's shipping in the Black Sea this year, disrupting grain and oil exports",
+      "link": "https://www.brecorder.com/news/40453404/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa",
+      "source": "Business Recorder",
+      "image": "https://i.brecorder.com/large/2026/10/031332073ccb267.gif",
+      "published": "2026-12-13 08:52:35",
+      "category": [
+        "world"
+      ],
+      "country": [
+        "pakistan"
+      ]
+    },
+    {
+      "title": "Chief Justice Impeachment Freezes Korea's Year-End Legislature",
+      "description": "Korea's National Assembly has stalled after the chief justice impeachment motion, leaving 189 bills pending and five sunset laws in doubt.",
+      "link": "https://en.sedaily.com/politics/2026/12/13/chief-justice-impeachment-freezes-koreas-year-end",
+      "source": "\uc11c\uc6b8\uacbd\uc81c",
+      "image": "https://en.sedaily.com/sedaily-og-image.png",
+      "published": "2026-12-13 08:52:34",
+      "category": [
+        "politics",
+        "top"
+      ],
+      "country": [
+        "south korea"
+      ]
+    },
+    {
+      "title": "US Stock Market prediction for Monday: S&P 500, Dow Jones, Nasdaq, Russell 2000 eye positive start, Oracle, Micron, other AI stocks hold key",
+      "description": "US Stock Market outlook: Wall Street will look for firmer footing ahead of year end will turn next week to earnings from high-profile technology companies Oracle and Micron Technology.",
+      "link": "https://economictimes.indiatimes.com/world/business/us-stock-market-prediction-for-monday-sp-500-dow-jones-nasdaq-russell-2000-eye-positive-start-oracle-micron-other-ai-stocks-hold-key/articleshow/136703206.cms",
+      "source": "The Economic Times",
+      "image": "https://img.etimg.com/thumb/msid-136703297,resizemode-4,width-1200,height-900,imgsize-64236,overlay-economictimes/articleshow.jpg",
+      "published": "2026-12-13 08:52:30",
+      "category": [
+        "business",
+        "top"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "Hyderabad-based Skyroot Aerospace gets target of one rocket launch a week from PM Modi",
+      "description": "Prime Minister Narendra Modi set Hyderabad-based Skyroot Aerospace a target of one rocket launch a week, Commerce and Industry Minister Piyush Goyal said in Ottawa, as India seeks to expand commercial satellite launch business.",
+      "link": "https://telanganatoday.com/hyderabad-based-skyroot-aerospace-gets-target-of-one-rocket-launch-a-week-from-pm-modi",
+      "source": "Telangana Today",
+      "image": "https://media.telanganatoday.com/wp-content/uploads/2026/12/hyderabad-based-skyroot-aerospace-gets-target-of-one-rocket-launch-a-week-from-p-c0840f88.jpg",
+      "published": "2026-12-13 08:52:28",
+      "category": [
+        "top",
+        "technology"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "74-Year-Old Urmila Dash Steals the Show at Puri Coastal Marathon",
+      "description": "\u0b2e\u0b28\u0b30\u0b47 \u0b05\u0b26\u0b2e\u0b4d\u0b5f \u0b07\u0b1a\u0b4d\u0b1b\u0b3e\u0b36\u0b15\u0b4d\u0b24\u0b3f \u0b06\u0b09 \u0b09\u0b24\u0b4d\u0b38\u0b3e\u0b39 \u0b25\u0b3f\u0b32\u0b47 \u0b2c\u0b5f\u0b38 \u0b15\u0b47\u0b2c\u0b47 \u0b2c\u0b3f \u0b2c\u0b3e\u0b27\u0b15 \u0b38\u0b3e\u0b1c\u0b47 \u0b28\u0b3e\u0b39\u0b3f\u0b01\u0964 \u0b0f\u0b39\u0b3e\u0b30 \u0b1c\u0b4d\u0b2c\u0b33\u0b28\u0b4d\u0b24 \u0b09\u0b26\u0b3e\u0b39\u0b30\u0b23 \u0b26\u0b47\u0b16\u0b3f\u0b2c\u0b3e\u0b15\u0b41 \u0b2e\u0b3f\u0b33\u0b3f\u0b1b\u0b3f \u0b06\u0b1c\u0b3f\u0b30 \u0b2a\u0b41\u0b30\u0b40 \u0b15\u0b4b\u0b37\u0b4d\u0b1f\u0b3e\u0b32 \u0b2e\u0b3e\u0b30\u0b3e\u0b25\u0b28\u0b30\u0b47\u0964 \u0b2f\u0b47\u0b09\u0b01\u0b20\u0b3f \u0b67\u0b6a \u0b39\u0b1c\u0b3e\u0b30\u0b30\u0b41 \u0b05\u0b27\u0b3f\u0b15 \u0b26\u0b4c\u0b21\u0b3c\u0b3e\u0b33\u0b3f \u0b6a\u0b1f\u0b3f \u0b2c\u0b3f\u0b2d\u0b3e\u0b17\u0b30\u0b47 \u0b2d\u0b3e\u0b17 \u0b28\u0b47\u0b07 \u0b2c\u0b47\u0b33\u0b3e\u0b2d\u0b42\u0b2e\u0b3f\u0b30\u0b47 \u0b09\u0b24\u0b4d\u0b38\u0b2c\u0b30 \u0b2e\u0b3e\u0b39\u0b4b\u0b32 \u0b38\u0b43\u0b37\u0b4d\u0b1f\u0b3f \u0b15\u0b30\u0b3f\u0b25\u0b3f\u0b32\u0b47, \u0b38\u0b47\u0b20\u0b3e\u0b30\u0b47 \u0b38\u0b2e\u0b38\u0b4d\u0b24\u0b19\u0b4d\u0b15 \u0b06\u0b15\u0b30\u0b4d\u0b37\u0b23\u0b30 \u0b15\u0b47\u0b28\u0b4d\u0b26\u0b4d\u0b30\u0b2c\u0b3f\u0b28\u0b4d\u0b26\u0b41 \u0b2a\u0b3e\u0b32\u0b1f\u0b3f\u0b25\u0b3f\u0b32\u0b47 \u0b30\u0b3e\u0b09\u0b30\u0b15\u0b47\u0b32\u0b3e\u0b30\u0b41 \u0b06\u0b38\u0b3f\u0b25\u0b3f\u0b2c\u0b3e \u0b6d\u0b6a \u0b2c\u0b30\u0b4d\u0b37\u0b40\u0b5f\u0b3e \u0b09\u0b30\u0b4d\u0b2e\u0b3f\u0b33\u0b3e \u0b26\u0b3e\u0b36\u0964 \u0b38\u0b47 \u0b2a\u0b4d\u0b30\u0b2e\u0b3e\u0b23 \u0b15\u0b30\u0b3f \u0b26\u0b47\u0b16\u0b3e\u0b07\u0b1b\u0b28\u0b4d\u0b24\u0b3f \u0b26\u0b4c\u0b21\u0b3c\u0b3f\u0b2c\u0b3e \u0b2a\u0b3e\u0b07\u0b01 \u0b2c\u0b5f\u0b38 \u0b28\u0b41\u0b39\u0b47\u0b01, \u0b26\u0b30\u0b15\u0b3e\u0b30 \u0b2e\u0b28\u0b4b\u0b2c\u0b33\u0964 #Puri_CoastalMarathon #UrmilaDash #Rourkela #OdishaSports #AgeIsNoBarrier #WomenInSports #MarathonRunning #InspiringStory #PuriMarathon_Odisha #UrmilaDash_PuriMarathon #CoastalMarathon_Puri #OdishaTV #OTV Age is no barrier when determination and enthusiasm are strong! The Puri Coastal Marathon witnessed the participation of more than 14,000 runners across four categories, creating a festive atmosphere along the beach. Among the participants, 74-year-old Urmila Dash from Rourkela became the centre of attraction. Her participation proved that running is not about age but about strong willpower and determination. Urmila's inspiring presence added a special highlight to the marathon. For latest news updates follow us on WhatsApp: https://whatsapp.com/channel/0029VaYNIW78qIzrtKKZiD3M OdishaTV is Odisha's no 1 News Channel. OTV being the first private satellite TV channel in Odisha carries the onus of charting a course that behoves its pioneering efforts. Accordingly its charter objectives are FREE, FAIR and UNBIASED. OTV delivers reliable information across all platforms: TV, Internet and Mobile. Stay tuned for all the breaking news ! Visit Our Website https://odishatv.in/ News In Odia: http://otvkhabar.in/ Android App: https://bit.ly/OTVAndroidApp iOS App: https://bit.ly/OTViOSApp Watch Live: https://odishatv.in/live-tv YouTube: https://goo.gl/Ehz6OP Watch our latest news in English: https://bit.ly/3wTgKxc Facebook: https://www.facebook.com/otvkhabar OTV English Facebook : https://www.facebook.com/otvnews Telegram @otvtelegram @otvkhabar Twitter: https://twitter.com/otvnews Instagram: https://www.instagram.com/otvnews/ #OdishaTV #OTV",
+      "link": "https://otvkhabar.in/videosodisha/society/74-year-old-urmila-dash-steals-the-show-at-puri-coastal-marathon-12904447",
+      "source": "Otv News",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/odishatv-khabar/media/youtube_thumbnails/vi/rodaHC640tc/maxresdefault.jpg",
+      "published": "2026-12-13 08:52:25",
       "category": [
         "lifestyle",
+        "sports",
+        "top"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "Yogi praises UP-made BrahMos as key in Pakistan defeat",
+      "description": "UP CM Yogi Adityanath praised the Lucknow-made BrahMos missile, saying it helped compel Pakistan to accept defeat on the third day of Operation Sindoor.",
+      "link": "https://thenewsmill.com/2026/12/yogi-praises-up-made-brahmos-as-key-in-pakistan-defeat/",
+      "source": "The News Mill",
+      "image": "https://thenewsmill.com/wp-content/uploads/2026/12/yogi-praises-up-made-brahmos-as-key-in-pakistan-defeat.jpg",
+      "published": "2026-12-13 08:52:25",
+      "category": [
+        "politics",
+        "top"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "Extreme Heatwave Takes Over Australia; Authorities Issue Urgent Warning",
+      "description": "SYDNEY: Several Australian states are experiencing an intense heatwave, with residents facing challenging conditions as extreme temperatures continue to grip large parts of the country. The Bureau of Meteorology has maintained heatwave warnings across several regions, cautioning that temperatures could reach 45 degrees Celsius in some areas. The scorching conditions prompted large crowds to head [\u2026] The post Extreme Heatwave Takes Over Australia; Authorities Issue Urgent Warning appeared first on MM News.",
+      "link": "https://mmnews.tv/extreme-heatwave-takes-over-australia-authorities-issue-urgent-warning/",
+      "source": "Mm News",
+      "image": "https://mmnews.tv/wp-content/uploads/2026/12/hot-weather-in-Australia-1.webp",
+      "published": "2026-12-13 08:52:14",
+      "category": [
         "top",
         "environment"
       ],
       "country": [
-        "united states of america"
+        "pakistan"
       ]
     },
     {
-      "title": "CNN Panelist Can't Recall Anyone Claiming People Who Got the Vaccine Wouldn't Get COVID (ROLL TAPE)",
-      "description": "If you've been on social media for any length of time recently, there's been a fresh round of claims that...",
-      "link": "https://twitchy.com/dougp/2026/12/12/cnn-panelist-cant-recall-anyone-claiming-people-who-got-the-vaccine-wouldnt-get-covid-roll-tape-n2435320",
-      "source": "Twitchy",
-      "image": "https://media.townhall.com/cdn/hodl/tw/images/up/2023/203/4385a8df-085a-4fc9-ae92-73d528dd65a3.JPG",
-      "published": "2026-12-12 17:00:54",
+      "title": "US judge indefinitely blocks closure of park in Trump\u2019s golf course project",
+      "description": null,
+      "link": "https://luminews.my/news/4955755",
+      "source": "Lumi News",
+      "image": "https://luminews.my/en-seoimage-100.png",
+      "published": "2026-12-13 08:52:11",
       "category": [
-        "health",
-        "technology"
+        "domestic"
       ],
       "country": [
-        "united states of america"
+        "malaysia"
+      ]
+    },
+    {
+      "title": "Bitcoin Wednesday",
+      "description": "Add Meetups category \u2190 Older revision Revision as of 08:52, 13 December 2026 Line 58: | [http://www.meetup.com/bitcoin Stockholm] || Lunch with general Bitcoin-related discussion. |- [[Category:Meetups]]",
+      "link": "https://en.bitcoin.it/w/index.php?diff=72467&oldid=70706&title=Bitcoin_Wednesday",
+      "source": "Bitcoin",
+      "image": null,
+      "published": "2026-12-13 08:52:10",
+      "category": [
+        "business",
+        "top"
+      ],
+      "country": [
+        "italy"
+      ]
+    },
+    {
+      "title": "Europe Has Stopped Fearing War and Forgotten Value of Peace - Slovak MEP",
+      "description": "The EU has lost its sense of direction and no longer serves the interests of its own citizens, Slovak MEP Juditha Lassakova told Sputnik at the third international BRICS\u2013Europe symposium in Moscow.",
+      "link": "https://sputnikglobe.com/20261213/europe-has-stopped-fearing-war-and-forgotten-value-of-peace---slovak-mep-1125234872.html",
+      "source": "Sputnik News",
+      "image": "https://cdn.imgsputnikglobe.com/images/sharing/article/eng/1125234872.jpg?11252346761797151929",
+      "published": "2026-12-13 08:52:09",
+      "category": [
+        "politics",
+        "top"
+      ],
+      "country": [
+        "russia"
       ]
     }
   ]

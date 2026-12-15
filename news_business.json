@@ -1,19 +1,50 @@
 {
   "status": "success",
-  "totalResults": 1,
+  "totalResults": 3,
   "results": [
     {
-      "title": "\u2018Couldn\u2019t breathe\u2019: Mum lost 43k in minutes - News.com.au",
-      "description": "\u2018Couldn\u2019t breathe\u2019: Mum lost 43k in minutes News.com.au",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNdVBzVnlSaTN2NkhYaGhnaV9jUEYyVU15Z2VKWjZlb09CMTAweVNjWGxfcElaTEVZd0VLXzFTMHhVc0VEQWh0cTNUeEhxcm15OEY3MXhUMmpKLWpRWms3WkJ3Vk42ajRnUEtLN0psaUNFYVFQaXNNd0pnYm4yNUNxWEVWZlBOTDFKVDFCUTAtVUVPX05Md0tiT1Q1RUdVQmxVQWdSa2RZcWxUaDZhN3VjUXRiZ1ZQa2JrMWM2Z2lqalRPYlExLXJMOXJtY0JKTkpGQ1hSb3Q1YnQ3NDN2OVk0dmF5QVhFWnlfLXQwN3FzVGhfWlNiXzNrcmtLMUVsWGNPcHlXbVJxTVZDV200?oc=5",
-      "source": "Google News",
-      "image": null,
-      "published": "2026-12-13 21:19:53",
+      "title": "Cheese sold at Costco recalled in Canada over possible Listeria contamination: Can I get a refund?",
+      "description": "Le Fromage au Village Inc. has recalled certain Black Garlic Cheese sold at Costco in Canada.",
+      "link": "https://www.thespec.com/news/canada-food-recall-costco-cheese/article_34917f08-6516-5f38-8c41-58a3820fce86.html",
+      "source": "The Hamilton Spectator",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thespec.com/content/tncms/assets/v3/editorial/7/11/71120c91-d289-5a65-a26e-7f6056140a25/6b20419369edd.image.jpg?resize=300%2C161",
+      "published": "2026-12-14 19:18:00",
+      "category": [
+        "top",
+        "environment",
+        "business"
+      ],
+      "country": [
+        "canada"
+      ]
+    },
+    {
+      "title": "American: Phoenix \u2013 Auckland, New Zealand. $806 (Basic Economy) / $1,006 (Regular Economy). Roundtrip, including all Taxes",
+      "description": "A good sale to Auckland American\u2019s $1,006 fare is a regular economy fare with ONE checked bag, advance seat assignment and normal Read More",
+      "link": "https://www.theflightdeal.com/2026/12/14/american-phoenix-auckland-new-zealand-806-basic-economy-1006-regular-economy-roundtrip-including-all-taxes/",
+      "source": "Theflightdeal",
+      "image": "https://www.theflightdeal.com/wp-content/uploads/2017/06/auckland_new_zealand_june-640x390.jpg",
+      "published": "2026-12-14 19:18:00",
+      "category": [
+        "top",
+        "business"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Warren Buffett leaves millions for close family, awards staff at HQs",
+      "description": "Legendary investor Warren Buffett, who passed away earlier this month, left $100 million for his wife according to his will, while his three kids will each get $20 million and seve...",
+      "link": "https://www.dailysabah.com/business/economy/warren-buffett-leaves-millions-for-close-family-awards-staff-at-hqs",
+      "source": "Daily Sabah",
+      "image": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/14/474891.JPG",
+      "published": "2026-12-14 19:18:00",
       "category": [
         "business"
       ],
       "country": [
-        "australia"
+        "turkey"
       ]
     }
   ]

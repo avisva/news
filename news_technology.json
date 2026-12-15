@@ -1,21 +1,50 @@
 {
   "status": "success",
-  "totalResults": 1,
+  "totalResults": 3,
   "results": [
     {
-      "title": "Advancing Precision In Modern Healthcare With CyberKnife S7 - BW Healthcare World",
-      "description": "The advent of precision medicine has transformed the healthcare landscape, with technological advancements playing a pivotal role. Among the groundbreaking innovations, the CyberKnife S7 system stands out as a symbol of progress in non-invasive, highly precise treatment modalities. Designed to deliver stereotactic radiosurgery (SRS) and stereotactic body radiotherapy (SBRT), the CyberKnife S7 represents a significant leap forward in treating complex and challenging conditions, particularly in oncology. The Need for Precision in Modern HealthcarePrecision medicine aims to tailor interventions to individual patients based on their unique genetic, biological, and clinical profiles. In cancer care, precision radiotherapy has emerged as a cornerstone for optimising outcomes while minimising collateral damage to healthy tissues. Traditional radiation delivery systems, while effective, often encounter challenges in achieving the millimetre-level accuracy required for treating mobile or irregularly shaped tumours. The CyberKnife S7 addresses these challenges through its sophisticated design and innovative features. What Sets the CyberKnife S7 Apart? The CyberKnife S7 combines state-of-the-art robotics, artificial intelligence (AI), and advanced imaging to deliver highly focused radiation to targets anywhere in the body. Unlike conventional linear accelerators, this system does not rely on a fixed gantry but utilises a robotic arm that can move with unprecedented flexibility. This allows the CyberKnife to deliver radiation beams from hundreds of angles, enhancing dose conformity and reducing exposure to surrounding healthy tissues.1. Real-Time Tumor Tracking:One of the standout features of the CyberKnife S7 is its ability to track tumours in real time. Using fiducials, surface markers, or AI-based imaging, the system accounts for patient and tumour motion, such as breathing or other physiological activities. This ensures that the radiation beams remain focused on the target, even during complex procedures.2. Shortened Treatment Times:The S7\u2019s advanced delivery system allows for faster treatments without compromising accuracy. Its high-dose rate capabilities make it suitable for hypofractionated regimens, which involve fewer treatment sessions. This not only improves patient convenience but also enhances healthcare system efficiency.3. Versatility Across Indications:The CyberKnife S7 is not confined to a single anatomical region. Its versatility extends to treating brain tumours, lung cancers, prostate cancers, spinal lesions, and even non-malignant conditions like trigeminal neuralgia. This flexibility underscores its role as a multi-purpose tool in modern healthcare. Impact on Patient CareFor patients, the CyberKnife S7 represents a less invasive, more convenient treatment option with fewer side effects. Its precision minimises damage to surrounding organs, translating into reduced risks of long-term toxicities. For clinicians, it offers the confidence to deliver effective treatments for tumours previously deemed inoperable or challenging to manage. The Road AheadThe integration of systems like CyberKnife S7 into routine clinical practice is a step forward in aligning technology with the principles of precision medicine. Ongoing advancements in AI, imaging, and robotics are expected to further enhance the capabilities of such systems, paving the way for even more personalised and effective treatments. In conclusion, the CyberKnife S7 epitomises the intersection of technology and medicine, offering a glimpse into the future of patient-centric, precision-driven healthcare. By harnessing its full potential, clinicians can redefine the standard of care, ensuring better outcomes and improved quality of life for patients worldwide.",
-      "link": "https://www.bwhealthcareworld.com/article/advancing-precision-in-modern-healthcare-with-cyberknife-s7-547101",
-      "source": "Businessworld Healthcare World",
-      "image": "https://static.businessworld.in/th%20-%202025-02-05T143948.660_20250205144000_ogImage_33.jpg",
-      "published": "2026-12-13 21:19:54",
+      "title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
+      "description": "Gemini Agent is a \u201cpersonal, proactive and powerful way to get things done in one continuous conversation.\u201d",
+      "link": "https://us.headtopics.com/news/google-is-taking-a-page-from-the-muse-playbook-with-its-new-90738879",
+      "source": "Headtopics",
+      "image": null,
+      "published": "2026-12-14 19:18:00",
       "category": [
-        "science",
         "top",
         "technology"
       ],
       "country": [
-        "united kingdom"
+        "united states of america"
+      ]
+    },
+    {
+      "title": "How much did a 512GB SSD cost in 2016 vs. 2026?",
+      "description": "Even adjusted for inflation, a name-brand SATA 500GB solid-state drive is notably more expensive now than it was in 2016. Are we winning yet?",
+      "link": "https://us.headtopics.com/news/how-much-did-a-512gb-ssd-cost-in-2016-vs-2026-90738878",
+      "source": "Headtopics",
+      "image": "https://i.headtopics.com/images/2026/12/14/engadget/how-much-did-a-512gb-ssd-cost-in-2016-vs-2026-how-much-did-a-512gb-ssd-cost-in-2016-vs-2026-3A979CAE31BAB2D59C19B41031E54CA9-16x9.webp",
+      "published": "2026-12-14 19:18:00",
+      "category": [
+        "top",
+        "technology"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "ChatGPT can now use your computer while you tell it what to do",
+      "description": "Skydive allows the chatbot to respond nearly instantaneously to commands.",
+      "link": "https://us.headtopics.com/news/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-90738877",
+      "source": "Headtopics",
+      "image": "https://i.headtopics.com/images/2026/12/14/engadget/chatgpt-can-now-use-your-computer-while-you-tell-i-chatgpt-can-now-use-your-computer-while-you-tell-i-7457457F2C3B9E0CC29E04B936A22D52-16x9.webp",
+      "published": "2026-12-14 19:18:00",
+      "category": [
+        "top",
+        "technology"
+      ],
+      "country": [
+        "united states of america"
       ]
     }
   ]

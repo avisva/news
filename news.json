@@ -1,106 +1,195 @@
 {
   "status": "success",
-  "totalResults": 18,
+  "totalResults": 23,
   "results": [
     {
-      "title": "Cheese sold at Costco recalled in Canada over possible Listeria contamination: Can I get a refund?",
-      "description": "Le Fromage au Village Inc. has recalled certain Black Garlic Cheese sold at Costco in Canada.",
-      "link": "https://www.thespec.com/news/canada-food-recall-costco-cheese/article_34917f08-6516-5f38-8c41-58a3820fce86.html",
-      "source": "The Hamilton Spectator",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thespec.com/content/tncms/assets/v3/editorial/7/11/71120c91-d289-5a65-a26e-7f6056140a25/6b20419369edd.image.jpg?resize=300%2C161",
-      "published": "2026-12-14 19:18:00",
+      "title": "FrostFest brings festival season and holiday magic together at Franklin Field",
+      "description": "FRANKLIN, Wis. (CBS 58) -- Franklin Field is once again providing a winter wonderland experience for the entire family. The ballpark is filled with holiday light displays, ice skating, ice slides and more.",
+      "link": "https://cbs58.com/news/frostfest-brings-festival-season-and-holiday-magic-together-at-franklin-field",
+      "source": "Cbs 58 News",
+      "image": "https://newscdn2.weigelbroadcasting.com/gKIvM-1797350582-329189-blog-frost_1797350582_tile.jpeg",
+      "published": "2026-12-15 15:27:00",
+      "category": [
+        "tourism",
+        "top",
+        "entertainment"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Wisconsin football transfer portal tracker: Who's in and who's out for the Badgers",
+      "description": "A tracker of the latest transfer portal additions and losses for the Badgers football team.",
+      "link": "https://lacrossetribune.com/sports/college/football/recruiting/article_b8950580-62b0-5489-ac29-fd80418d9e23.html",
+      "source": "La Crosse Tribune",
+      "image": null,
+      "published": "2026-12-15 15:27:00",
+      "category": [
+        "sports",
+        "top"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Canadian Investment Regulatory Organization Trading Halt - AZS",
+      "description": "VANCOUVER, British Columbia, Dec. 15, 2026 (GLOBE NEWSWIRE) -- The following issues have been halted by CIRO :",
+      "link": "https://www.globenewswire.com/news-release/2026/12/15/3421881/0/en/canadian-investment-regulatory-organization-trading-halt-azs.html",
+      "source": "Globe Newswire",
+      "image": null,
+      "published": "2026-12-15 15:27:00",
+      "category": [
+        "business"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "When O Holy Night was banned: The stories behind our beloved carols",
+      "description": "Bonkers geography and inappropriate music, mischievous mice and a brutal brother, scandalous allegations and bah humbug galore. Yet Christmas just wouldn\u2019t be the same without carols",
+      "link": "https://www.irishexaminer.com/lifestyle/artsandculture/arid-41950060.html",
+      "source": "Irish Examiner",
+      "image": "https://www.irishexaminer.com/cms_media/module_img/10643/5321698_7_articlelarge_6._20Good_20King_20Wenceslas_20may_20have_20been_20_27good_27_2c_20but_20he_20wasn_e2_80_99t_20a_20_27king_27_20_classichistory.net_.jpeg",
+      "published": "2026-12-15 15:27:00",
       "category": [
         "top",
-        "environment",
-        "business"
+        "politics",
+        "entertainment"
+      ],
+      "country": [
+        "ireland"
+      ]
+    },
+    {
+      "title": "VyomIC And Microchip Technology Join Forces To Advance Precision Timing And Space Technologies",
+      "description": "VyomIC has signed a Memorandum of Understanding (MoU) with Microchip Technology, marking the start of a strategic collaboration focused on precision timing and advanced space technologies. The partnership brings together VyomIC's ambitions in space-based Positioning, Navigation and Timing (PNT) systems with Microchip Technology's expertise in timing devices, semiconductors and mission-critical",
+      "link": "https://www.indiandefensenews.in/2026/12/vyomic-and-microchip-technology-join.html",
+      "source": "Indiandefensenews",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoZ9pAkT4R-WrSNK2tMmSJEutjtS8dRNJ0-ArORlbyUdKO5TGuT8lFDKhSlzMoTWSW2djMnM0UoLcDl1K56zA8vkC_blHCqzbeLkdndGB7q5V91JheNWp7zqlbNOo4sM7r51WlVZag8alylYDKHjTT1hQ0C49Pcwxtj5zUg0a6e-OcK73JW-C50cWDiXE/s72-c/Vyomic_Atomic_Clock_1.jpg",
+      "published": "2026-12-15 15:27:00",
+      "category": [
+        "top",
+        "technology"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "Skylark Drones Gains Milestone Technology Partner Status With Verified XProtect Integration",
+      "description": "Skylark Drones has achieved Milestone Technology Partner status after successfully completing verification of its Spectra platform integration with Milestone Systems\u2019 XProtect Video Management System (VMS), a widely used enterprise security platform. The development makes Skylark\u2019s solution available to organisations already operating on the XProtect ecosystem. The integration allows enterprises",
+      "link": "https://www.indiandefensenews.in/2026/12/skylark-drones-gains-milestone.html",
+      "source": "Indiandefensenews",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiaMbmgDUVZ51OjAy8oLOfRIYAe2aeGnPvcq_uFMNblfJRJoIjP0AYMD4MjYWFjnIYZiH6Xstt6KmKQ3djv32o_ye5-uV15-m8AQKQztRAGGO95SEMwqZ9xL3EjJtS61ptqPVj0mTYBntAZyehVVgbj0JSauQEDVOlJ0WDQ9JA56jzbPYtTgz2aPxZRGD0/s72-c/Skylark_Drones.jpg",
+      "published": "2026-12-15 15:27:00",
+      "category": [
+        "top",
+        "technology"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "China\u2019s Long March To Jet-Engine Independence: How Reverse Engineering, Russian Technology And Western Designs Helped Power Beijing\u2019s Turbofan Dreams",
+      "description": "For decades, the biggest weakness in China\u2019s military aviation industry was not its aircraft designs but the engines that powered them. While Chinese aerospace firms successfully developed increasingly capable fighters, they remained heavily dependent on foreign propulsion systems, particularly Russian engines, and benefited from access to Western technology that helped accelerate indigenous",
+      "link": "https://www.indiandefensenews.in/2026/12/chinas-long-march-to-jet-engine.html",
+      "source": "Indiandefensenews",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOrDHpQmTzl4ycY4qX7jL6fE1dRsYKGSBHQMA_M3obTUZTsj754oWpWFFIOKEEXUfIKL_-iO4UjlIqnybAokrpgVeqtDHV1fmcO3BubwpFb8tBNhBOkGElMq9DbURqQ0ABS-gjZweRHuMGsymJcoSq1FyI6LPI0gJwSW6B_L0q-vL1eHUmypKoQriY5pw/s72-c/WS-15_Turbofan_Engine_China.jpg",
+      "published": "2026-12-15 15:27:00",
+      "category": [
+        "top",
+        "technology"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "Indian Navy To Establish Dedicated Directorate For Unmanned Systems As Robotic Warfare Push Accelerates",
+      "description": "The Indian Navy is on the verge of creating a dedicated Directorate for Unmanned Systems at Naval Headquarters in New Delhi, a move aimed at centralising the management, integration and operational employment of its rapidly expanding fleet of uncrewed platforms, The Hindu Business Line reported. According to sources, the proposal has already received approval from the highest levels of the naval",
+      "link": "https://www.indiandefensenews.in/2026/12/indian-navy-to-establish-dedicated.html",
+      "source": "Indiandefensenews",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0fV6oSXAos1zty2n57G4oFwh-th9LBNICM5RwJHAlunQLD0OCKiA8RboLq7oqko-G0zueaGdNCapalgsrL51BpJ2DxxBjlbaPrMVUVIomME4zNRsTUpReBfzQXybRWsh0cMYOxPk_oTr_QOX9DlKMjeSINVGdKGHqT85y-5zPXwj0_bI0TeymUk1gbUo/s72-c/Navy_Adaptive_Warfare.jpg",
+      "published": "2026-12-15 15:27:00",
+      "category": [
+        "top",
+        "technology"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "Olivia Rodrigo joins Adele, Whitney Houston with new 'yspsfagsil' milestone",
+      "description": "Olivia Rodrigo joins Adele, Whitney Houston with new 'yspsfagsil' milestone Olivia Rodrigo has earned many milestones with her third studio album, you seem pretty sad for a girl so in love, released this year, but the latest record is quite unique. The 23-year-old...",
+      "link": "https://www.geo.tv/latest/695196-olivia-rodrigo-joins-adele-whitney-houston-with-new-yspsfagsil-milestone",
+      "source": "Geo Tv",
+      "image": "https://www.geo.tv/assets/uploads/updates/2026-12-15/695196_065137_updates.jpg",
+      "published": "2026-12-15 15:27:00",
+      "category": [
+        "top",
+        "entertainment"
+      ],
+      "country": [
+        "pakistan"
+      ]
+    },
+    {
+      "title": "OpenAI's leaders are pushing for a new federal agency to regulate AI tech",
+      "description": "OpenAI's top executives will be in Washington on Tuesday to outline their ideas for a new U.S. government agency to help regulate artificial intelligence technology, a day after they had similar conversations in Florida with officials gathered for the Group\u2026",
+      "link": "https://www.thestar.com/news/world/united-states/openai-s-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/article_8e831561-5ece-51e2-886c-ada2da3d7b1f.html",
+      "source": "The Star",
+      "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/e6/5e6c9439-7e50-5ed7-9542-33c4342e1421/6b215cf8f1e6b.image.jpg?resize=300%2C200",
+      "published": "2026-12-15 15:27:00",
+      "category": [
+        "world"
       ],
       "country": [
         "canada"
       ]
     },
     {
-      "title": "Floodwater is surrounding RVs at campground in western North Carolina, county says",
-      "description": "The relentless rain impacting western North Carolina has created a rapidly deteriorating situation at a campground in northern Burke County, according to county officials. A voluntary evacuation has been issued for Antioch Road Campground, due to rising water along Lower\u2026",
-      "link": "https://hickoryrecord.com/news/state-regional/north-carolina/article_a3bdcdc4-9f64-5c40-b9d0-196eb83c6c13.html",
-      "source": "Hickory Daily Record",
-      "image": "https://bloximages.newyork1.vip.townnews.com/hickoryrecord.com/content/tncms/assets/v3/editorial/f/01/f015dec1-dea4-5207-8619-c92efa1c7989/6b20449b8a915.image.jpg?resize=1200%2C675",
-      "published": "2026-12-14 19:18:00",
-      "category": [
-        "environment",
-        "top"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "American: Phoenix \u2013 Auckland, New Zealand. $806 (Basic Economy) / $1,006 (Regular Economy). Roundtrip, including all Taxes",
-      "description": "A good sale to Auckland American\u2019s $1,006 fare is a regular economy fare with ONE checked bag, advance seat assignment and normal Read More",
-      "link": "https://www.theflightdeal.com/2026/12/14/american-phoenix-auckland-new-zealand-806-basic-economy-1006-regular-economy-roundtrip-including-all-taxes/",
-      "source": "Theflightdeal",
-      "image": "https://www.theflightdeal.com/wp-content/uploads/2017/06/auckland_new_zealand_june-640x390.jpg",
-      "published": "2026-12-14 19:18:00",
+      "title": "36 social rented homes proposed for farmland in Pembrokeshire town",
+      "description": "I have serious reservations about whether this particular greenfield site is the right location for a development of this size",
+      "link": "https://www.milfordmercury.co.uk/news/26818972.36-social-rented-homes-proposed-farmland-pembroke/",
+      "source": "Milfordmercury Co Uk",
+      "image": "https://www.milfordmercury.co.uk/resources/images/21846667/",
+      "published": "2026-12-15 15:27:00",
       "category": [
         "top",
+        "environment",
         "business"
       ],
       "country": [
-        "united states of america"
+        "united kingdom"
       ]
     },
     {
-      "title": "Warren Buffett leaves millions for close family, awards staff at HQs",
-      "description": "Legendary investor Warren Buffett, who passed away earlier this month, left $100 million for his wife according to his will, while his three kids will each get $20 million and seve...",
-      "link": "https://www.dailysabah.com/business/economy/warren-buffett-leaves-millions-for-close-family-awards-staff-at-hqs",
-      "source": "Daily Sabah",
-      "image": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/14/474891.JPG",
-      "published": "2026-12-14 19:18:00",
+      "title": "OpenAI\u2019s leaders are pushing for a new federal agency to regulate AI tech",
+      "description": "OpenAI's top executives will be in Washington on Tuesday to outline their ideas for a new U.S. government agency to help regulate artificial intelligence technology, a day after they had similar conversations in Florida with officials gathered for the Group of 20 summit.",
+      "link": "https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech",
+      "source": "Winnipeg Free Press",
+      "image": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b215c3e14b7972a3a84bb95jpeg.jpg?w=1600",
+      "published": "2026-12-15 15:27:00",
       "category": [
-        "business"
+        "top",
+        "technology"
       ],
       "country": [
-        "turkey"
+        "canada"
       ]
     },
     {
-      "title": "Timeless love: Astana Ballet reimagines a renowned epic",
-      "description": "A legendary Kazakh love story has returned to the stage in a new artistic form. The ballet \u00abQyz Jibek\u00bb, inspired by one of Kazakhstan\u2019s most celebrated epics, premiered at the",
-      "link": "https://dknews.kz/en/articles-in-english/413623-timeless-love-astana-ballet-reimagines-a-renowned",
-      "source": "Delovoy Kazakhstan News",
-      "image": "https://dknews.kz/storage/news/2026-12/869122bbb3b4a62f5a3f9354db412605-1280px.webp",
-      "published": "2026-12-14 19:18:00",
-      "category": [
-        "lifestyle",
-        "entertainment",
-        "top"
-      ],
-      "country": [
-        "kazakhstan"
-      ]
-    },
-    {
-      "title": "'We' Have a Fraudulent Science Problem, or Do 'We?'",
-      "description": "It's one thing for the scientific community to defraud the entire world with questionable research that can't be duplicated \u2014...",
-      "link": "https://pjmedia.com/vodkapundit/2026/12/14/we-have-a-fraudulent-science-problem-or-do-we-n4960374",
-      "source": "Pjmedia.com",
-      "image": "https://media.townhall.com/cdn/hodl/pj/images/up/2026/348/0c2bfd76-a334-40e0-824e-13dbc5b17b3f-650x0.png",
-      "published": "2026-12-14 19:18:00",
-      "category": [
-        "politics",
-        "science",
-        "top"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Local roundup: Pirates beat E.E. Smith for 3rd straight win",
-      "description": "LUMBERTON \u2014 The Lumberton boys basketball team earned a close home win over E.E. Smith Friday, winning 53-51. This was the Pirates third straight win.",
-      "link": "https://www.robesonian.com/sports/430729/local-roundup-pirates-beat-e-e-smith-for-3rd-straight-win",
-      "source": "Robesonian",
-      "image": "https://www.robesonian.com/wp-content/uploads/2026/12/132861620_web1_roundup-24.webp",
-      "published": "2026-12-14 19:18:00",
+      "title": "The Denver Broncos Have One Big Reason to Trust Bo Nix",
+      "description": "Bo Nix carried Denver\u2019s offense in a 24\u201322 win over the New York Jets. The Broncos managed just 60 rushing yards on 21 carries, leaving Nix to shoulder most of the offense.",
+      "link": "https://www.yardbarker.com/nfl/articles/the_denver_broncos_have_one_big_reason_to_trust_bo_nix/s1_17176_44716305",
+      "source": "Yardbarker",
+      "image": "http://www.yardbarker.com/media/6/1/61e7612d08069c4899bbe4500abd805232bd298a/thumb_16x9/dec-13-2026-east-rutherford-new-jersey-usa-denver.jpg?v=1",
+      "published": "2026-12-15 15:27:00",
       "category": [
         "sports"
       ],
@@ -109,163 +198,149 @@
       ]
     },
     {
-      "title": "2027 elections : With people behind me, I will be next Oyo state governor\u2013 Adekanmbi",
-      "description": "The governorship candidate of the Allied People\u2019s Movement (APM) in Oyo state, Hon Bimbo Adekanmbi, on Sunday disclosed that with the people of the state [...]",
-      "link": "https://blueprint.ng/2027-elections-with-people-behind-me-i-will-be-next-oyo-state-governor-adekanmbi/",
-      "source": "Blueprint Newspapers",
-      "image": "https://blueprint.ng/wp-content/uploads/2026/12/Screenshot_20261214-2014542.jpg",
-      "published": "2026-12-14 19:18:00",
+      "title": "Animal Breeding Services Business Plan and Project Report 2026: Market Analysis, Setup Costs, Investment, Revenue, and ROI",
+      "description": "Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Animal Breeding Services Business Plan and Project Report 2026: Market Analysis, Setup Costs, Revenue Generation, Investment Opportunities, and Profitability Assessment\" has been added to ResearchAndMarkets.com's offering.",
+      "link": "https://www.globenewswire.com/fr/news-release/2026/12/15/3421882/28124/en/animal-breeding-services-business-plan-and-project-report-2026-market-analysis-setup-costs-investment-revenue-and-roi.html",
+      "source": "Globenewswire_fr",
+      "image": null,
+      "published": "2026-12-15 15:27:00",
       "category": [
+        "science"
+      ],
+      "country": [
+        "france"
+      ]
+    },
+    {
+      "title": "President: Now Azerbaijan and the United States are strategic partners, and we are proud of this",
+      "description": "\"We always wanted to be as close as possible to the United States, but unfortunately, prior to your (Donald Trump \u2013 ed.) leadership, it was not possible,\u201d said President Ilham Aliyev at the signing ceremony of the Declaration on the Trump Route Accords held within the framework of the G20.",
+      "link": "https://www.azernews.az/nation/269301.html",
+      "source": "Azernews",
+      "image": "https://www.azernews.az/media/2026/11/15/ilham_aliyev_151126.jpg",
+      "published": "2026-12-15 15:27:00",
+      "category": [
+        "top",
+        "lifestyle",
         "politics"
       ],
       "country": [
-        "nigeria"
+        "azerbaijan"
       ]
     },
     {
-      "title": "Salinas man identified in deadly hit-and-run; driver arrested",
-      "description": "Salinas police are investigating a fatal hit-and-run crash at North Main Street and East Alvin Drive.",
-      "link": "https://www.ksbw.com/article/salinas-deadly-hit-and-run-driver-arrested/74699849",
-      "source": "Ksbw News",
-      "image": "https://hips.hearstapps.com/htv-prod/images/salinas-police-cruiser-1614190382.jpg",
-      "published": "2026-12-14 19:18:00",
+      "title": "Fatality rate in Congo\u2019s Ebola outbreak reaches 50%",
+      "description": "DAKAR, Dec 15 (Reuters) - Half of all confirmed Ebola patients in Democratic Republic of Congo's ongoing outbreak have died, government figures showed...",
+      "link": "https://kfgo.com/2026/12/15/fatality-rate-in-congos-ebola-outbreak-reaches-50/",
+      "source": "Kfgo Radio",
+      "image": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/15/2026-12-15T152700Z_1_LYNXNPEMBE1LJ_RTROPTP_3_HEALTH-EBOLA-CONGO-USA.JPG",
+      "published": "2026-12-15 15:27:00",
+      "category": [
+        "domestic"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Syria Grants SpaceX License To Provide Starlink Internet Nationwide",
+      "description": "Syria\u2019s Telecommunications and Postal Regulatory Authority has granted SpaceX a license to provide its Starlink satellite internet service across the country\u2019s land, territorial waters, and airspace, according to state news agency SANA.Agreement details The license was signed in Damascus on Tuesday, in the presence of Communications and Information Technology Minister Abdulsalam Haykal. SpaceX must comply with Syrian laws, including identity-verification requirements intended to protect public safety and subscribers\u2019 data privacy. It must also make its network available to relief and emergency-response agencies when required and meet service-quality standards monitored by the regulator. The licensing conditions also require SpaceX to publish prices and terms of service in Arabic, establish procedures for handling customer complaints, and distribute regulator-approved equipment through authorized sellers. The company must contribute to training and scientific research in telecommunications and information technology. Existing Starlink users in Syria will be required to register through a Know Your Customer (KYC) process to regularize their subscriptions. The regulator has not announced a commercial launch date, saying it will do so once the remaining procedures are completed. Crucial quote \u201cThis license establishes clear obligations regarding service quality and subscriber protection, and the authority will monitor their implementation from day one,\u201d stated Khaled al-Homsi, director general of the Telecommunications and Postal Regulatory Authority. Syria\u2019s telecommunications sectorThe approval comes as Syria seeks to rebuild its telecommunications sector, which Haykal said had been affected by years of international isolation, stalled investment, and corporate withdrawals. The ministry is developing an internet backbone to connect major networks and internet service providers, aiming to improve data transmission and service quality across cities and towns. Syria is also preparing for changes in its mobile telecommunications market. Following a legal settlement that cleared the way for MTN Group\u2019s exit, Zain Group was selected for the country\u2019s second mobile operating license, with commercial operations expected to begin in the first quarter of 2027. Recent Starlink licensing movesIn August, the UAE\u2019s Telecommunications and Digital Government Regulatory Authority granted Starlink a 10-year General Space Services License, authorizing it to establish and operate a public satellite communications network and provide broadband services. In May, Uganda signed an operational license agreement with Starlink, with the country's regulatory framework requiring a national gateway and a local operational office. Lebanon has adopted a more restrictive approach. Its Telecommunications Regulatory Authority said Starlink had entered a commercial testing period, with access was restricted to businesses, maritime and aviation users, and certain public bodies and civil society organizations.",
+      "link": "https://www.forbesmiddleeast.com/industry/telecommunications/syria-grants-spacex-license-to-provide-starlink-internet-nationwide",
+      "source": "Forbes Middle East",
+      "image": null,
+      "published": "2026-12-15 15:26:58",
+      "category": [
+        "business"
+      ],
+      "country": [
+        "united arab emirates"
+      ]
+    },
+    {
+      "title": "Celebrated chef Marcus Samuelsson coming to Sleepy Hollow DeCicco & Sons",
+      "description": null,
+      "link": "https://www.lohud.com/story/news/local/westchester/sleepy-hollow/2026/12/15/celebrated-chef-marcus-samuelsson-coming-to-sleepy-hollow-decicco-sons/93242819007/",
+      "source": "The Journal News",
+      "image": null,
+      "published": "2026-12-15 15:26:57",
+      "category": [
+        "food",
+        "top",
+        "entertainment"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Head to House of Rock for free Tamale Dinner on Christmas Eve",
+      "description": "Here's how to get a free plate of tamales, and possibly win a year of free concert tickets, at House of Rock.",
+      "link": "https://www.caller.com/story/entertainment/events/2026/12/15/corpus-christi-house-of-rock-free-tamale-dinner-christmas-eve/93243403007/",
+      "source": "Corpus Christi Caller-times",
+      "image": "https://www.gannett-cdn.com/presto/2021/12/25/PCCT/ba4dad1e-6590-4d65-a661-5a7b7d4cac8d-122321-HOR-tamale-dinner-ap-3.jpg",
+      "published": "2026-12-15 15:26:57",
+      "category": [
+        "top",
+        "entertainment"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Governors of Missouri and Virginia announce actions over cyberattacks on unemployment systems",
+      "description": "Experts believe the attacks this month that hit unemployment insurance systems employed artificial intelligence tools.",
+      "link": "https://www.pressenterprise.com/2026/12/15/cybersecurity-states/",
+      "source": "Press Enterprise",
+      "image": "https://www.pressenterprise.com/wp-content/uploads/2026/12/US_Election_2_28_Virginia__18_5_5e0498-1.jpg?w=1600&resize=1600,900",
+      "published": "2026-12-15 15:26:55",
+      "category": [
+        "technology"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Win a luxury all-inclusive holiday for two with Bahia Principe Escape Tenerife and easyJet holidays",
+      "description": "One lucky reader could be jetting off to Tenerife for a three night all-inclusive stay at Bahia Principe Escape Tenerife and easyJet holidays",
+      "link": "https://www.bristolpost.co.uk/whats-on/win-luxury-inclusive-holiday-two-11281174",
+      "source": "Bristolpost Co Uk",
+      "image": "https://i2-prod.bristolpost.co.uk/whats-on/article11281156.ece/ALTERNATES/s615/0_BPL-Tenerife-Pool-3.jpg",
+      "published": "2026-12-15 15:26:53",
+      "category": [
+        "tourism",
+        "top"
+      ],
+      "country": [
+        "united kingdom"
+      ]
+    },
+    {
+      "title": "European Parliament votes to weaken 2035 CO2 emissions target for cars, vans",
+      "description": null,
+      "link": "https://www.autonews.com/manufacturing/automakers/ane-parliament-emissions-1215/",
+      "source": "Automotive News",
+      "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/fNxEY2u-igEuU1ZL7n9tzI28Y90=/cloudfront-us-east-1.images.arcpublishing.com/crain/EVXFJKHLTJEUFD2XJYOKRWCBKY.jpg",
+      "published": "2026-12-15 15:26:52",
+      "category": [
+        "technology",
+        "business"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Parsippany Police Crackdown On DWI Enforcement During Holiday Season",
+      "description": "Parsippany is among the New Jersey communities participating in the annual \"Drive Sober or Get Pulled Over\" holiday enforcement campaign.",
+      "link": "https://patch.com/new-jersey/parsippany/parsippany-police-crackdown-dwi-enforcement-during-holiday-season",
+      "source": "Patch",
+      "image": "https://patch.com/img/cdn20/users/27133158/20261215/102650/styles/patch_image/public/police-drunk-driving-dui-generic-shutterstock-132707411___15102404581.jpg",
+      "published": "2026-12-15 15:26:52",
       "category": [
         "crime",
-        "top"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Real Madrid rule out January exit for two players wanted by Manchester United \u2013 report",
-      "description": "According to Defensa Central, Real Madrid have closed the doors on any potential January exit for Antonio Rudiger and Endrick amid interest from Manchester United. The Premier League giants are staring...",
-      "link": "https://sports.yahoo.com/soccer/articles/real-madrid-rule-january-exit-191800989.html",
-      "source": "Yahoo! News",
-      "image": "https://s.yimg.com/lo/mysterio/api/87ee5299b705fc646aa2ee3fde6f77f2dcfc5a1ef8cde6af01044c33b1217de6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmadrid_universal_articles_561%2Fe331a57cc001ce07bfa367ed73df8886.jpg",
-      "published": "2026-12-14 19:18:00",
-      "category": [
-        "breaking",
-        "sports"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Leverkusen veto winter sale of Quansah as Chelsea and Manchester United circle",
-      "description": "According to Sky Germany, Jarell Quansah\u2019s representatives met with Bayer Leverkusen m officials to discuss the defender's future. The talks reportedly unfolded on the sidelines of Leverkusen's 4-0...",
-      "link": "https://sports.yahoo.com/soccer/articles/leverkusen-veto-winter-sale-quansah-191800233.html",
-      "source": "Yahoo! News",
-      "image": "https://s.yimg.com/lo/mysterio/api/51b5c528aa63d20a6a08d932e78bfe2eabbc8c870b73015b28dc7b85eecac070/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbulinews_articles_290%2F30b770ec6bdd8dbc61fca6bb8aba91e2.jpg",
-      "published": "2026-12-14 19:18:00",
-      "category": [
-        "breaking",
-        "sports"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "The History of Taylor County Chapter 573 History of the Elks",
-      "description": "The brief history of this truly American order that has no subordinate lodges outside of the United States was organized at Grafton, June 29, 1895, when 34 members met at",
-      "link": "https://www.wvnews.com/mountainstatesman/the-history-of-taylor-county-chapter-573-history-of-the-elks/article_0b03a89c-edbc-4ec7-8c27-108ce185ce5f.html",
-      "source": "Wv News",
-      "image": "https://bloximages.chicago2.vip.townnews.com/wvnews.com/content/tncms/assets/v3/editorial/2/4b/24b24f6a-74f7-11ed-ac59-7b759719dc7f/638e838fb08f2.image.jpg?crop=434%2C433%2C60%2C0&resize=200%2C200&order=crop%2Cresize",
-      "published": "2026-12-14 19:18:00",
-      "category": [
-        "politics",
-        "lifestyle",
-        "top"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Patrick Mahomes Blames Himself After Mistake-Filled Game vs. Bengals",
-      "description": "The Chiefs saw multiple issues creep up in their Week 14 loss to the Bengals, but QB Patrick Mahomes thinks his mistakes were at or near the top of the list.",
-      "link": "https://www.si.com/nfl/chiefs/onsi/patrick-mahomes-blames-himself-after-mistake-filled-game-vs-bengals",
-      "source": "Sports Illustrated",
-      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4962,h_2791,x_0,y_88/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/arrowhead_report/01m9twq1d80y348ermx5.jpg",
-      "published": "2026-12-14 19:18:00",
-      "category": [
-        "sports"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Centennial capably tops North, wins Lloyd Williams Tournament",
-      "description": "The post-football rust has worn off and the shine was definitely shining on the Centennial High boys basketball team this past weekend with its effort and results in North High\u2019s Lloyd Williams Holiday Hoops Tournament.",
-      "link": "https://www.bakersfield.com/sports/centennial-capably-tops-north-wins-lloyd-williams-tournament/article_1565560c-cffe-435a-a7d7-9fc61c63bbc4.html",
-      "source": "The Bakersfield Californian",
-      "image": "https://bloximages.newyork1.vip.townnews.com/bakersfield.com/content/tncms/assets/v3/editorial/6/88/688769a2-93fc-4ea7-8be8-181373bf43f7/6b2047e29a331.image.jpg?resize=300%2C355",
-      "published": "2026-12-14 19:18:00",
-      "category": [
-        "sports"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Polytechnic Sequel Film Adds Original Cast as Production Underway for November Release",
-      "description": "The beloved Polytechnic film sequel is officially in production with the entire original cast returning, director Mulroney has revealed a November 2026 release date.",
-      "link": "https://us.headtopics.com/news/polytechnic-sequel-film-adds-original-cast-as-production-90738880",
-      "source": "Headtopics",
-      "image": "https://i.headtopics.com/images/2026/12/14/usweekly/polytechnic-sequel-film-adds-original-cast-as-prod-polytechnic-sequel-film-adds-original-cast-as-prod-8C7FA030471DC54C27CDA3C3E3528756-16x9.webp",
-      "published": "2026-12-14 19:18:00",
-      "category": [
-        "entertainment",
-        "top"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
-      "description": "Gemini Agent is a \u201cpersonal, proactive and powerful way to get things done in one continuous conversation.\u201d",
-      "link": "https://us.headtopics.com/news/google-is-taking-a-page-from-the-muse-playbook-with-its-new-90738879",
-      "source": "Headtopics",
-      "image": null,
-      "published": "2026-12-14 19:18:00",
-      "category": [
         "top",
-        "technology"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "How much did a 512GB SSD cost in 2016 vs. 2026?",
-      "description": "Even adjusted for inflation, a name-brand SATA 500GB solid-state drive is notably more expensive now than it was in 2016. Are we winning yet?",
-      "link": "https://us.headtopics.com/news/how-much-did-a-512gb-ssd-cost-in-2016-vs-2026-90738878",
-      "source": "Headtopics",
-      "image": "https://i.headtopics.com/images/2026/12/14/engadget/how-much-did-a-512gb-ssd-cost-in-2016-vs-2026-how-much-did-a-512gb-ssd-cost-in-2016-vs-2026-3A979CAE31BAB2D59C19B41031E54CA9-16x9.webp",
-      "published": "2026-12-14 19:18:00",
-      "category": [
-        "top",
-        "technology"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "ChatGPT can now use your computer while you tell it what to do",
-      "description": "Skydive allows the chatbot to respond nearly instantaneously to commands.",
-      "link": "https://us.headtopics.com/news/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-90738877",
-      "source": "Headtopics",
-      "image": "https://i.headtopics.com/images/2026/12/14/engadget/chatgpt-can-now-use-your-computer-while-you-tell-i-chatgpt-can-now-use-your-computer-while-you-tell-i-7457457F2C3B9E0CC29E04B936A22D52-16x9.webp",
-      "published": "2026-12-14 19:18:00",
-      "category": [
-        "top",
-        "technology"
+        "politics"
       ],
       "country": [
         "united states of america"

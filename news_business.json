@@ -1,32 +1,15 @@
 {
   "status": "success",
-  "totalResults": 3,
+  "totalResults": 4,
   "results": [
     {
-      "title": "Cheese sold at Costco recalled in Canada over possible Listeria contamination: Can I get a refund?",
-      "description": "Le Fromage au Village Inc. has recalled certain Black Garlic Cheese sold at Costco in Canada.",
-      "link": "https://www.thespec.com/news/canada-food-recall-costco-cheese/article_34917f08-6516-5f38-8c41-58a3820fce86.html",
-      "source": "The Hamilton Spectator",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thespec.com/content/tncms/assets/v3/editorial/7/11/71120c91-d289-5a65-a26e-7f6056140a25/6b20419369edd.image.jpg?resize=300%2C161",
-      "published": "2026-12-14 19:18:00",
+      "title": "Canadian Investment Regulatory Organization Trading Halt - AZS",
+      "description": "VANCOUVER, British Columbia, Dec. 15, 2026 (GLOBE NEWSWIRE) -- The following issues have been halted by CIRO :",
+      "link": "https://www.globenewswire.com/news-release/2026/12/15/3421881/0/en/canadian-investment-regulatory-organization-trading-halt-azs.html",
+      "source": "Globe Newswire",
+      "image": null,
+      "published": "2026-12-15 15:27:00",
       "category": [
-        "top",
-        "environment",
-        "business"
-      ],
-      "country": [
-        "canada"
-      ]
-    },
-    {
-      "title": "American: Phoenix \u2013 Auckland, New Zealand. $806 (Basic Economy) / $1,006 (Regular Economy). Roundtrip, including all Taxes",
-      "description": "A good sale to Auckland American\u2019s $1,006 fare is a regular economy fare with ONE checked bag, advance seat assignment and normal Read More",
-      "link": "https://www.theflightdeal.com/2026/12/14/american-phoenix-auckland-new-zealand-806-basic-economy-1006-regular-economy-roundtrip-including-all-taxes/",
-      "source": "Theflightdeal",
-      "image": "https://www.theflightdeal.com/wp-content/uploads/2017/06/auckland_new_zealand_june-640x390.jpg",
-      "published": "2026-12-14 19:18:00",
-      "category": [
-        "top",
         "business"
       ],
       "country": [
@@ -34,17 +17,48 @@
       ]
     },
     {
-      "title": "Warren Buffett leaves millions for close family, awards staff at HQs",
-      "description": "Legendary investor Warren Buffett, who passed away earlier this month, left $100 million for his wife according to his will, while his three kids will each get $20 million and seve...",
-      "link": "https://www.dailysabah.com/business/economy/warren-buffett-leaves-millions-for-close-family-awards-staff-at-hqs",
-      "source": "Daily Sabah",
-      "image": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/14/474891.JPG",
-      "published": "2026-12-14 19:18:00",
+      "title": "36 social rented homes proposed for farmland in Pembrokeshire town",
+      "description": "I have serious reservations about whether this particular greenfield site is the right location for a development of this size",
+      "link": "https://www.milfordmercury.co.uk/news/26818972.36-social-rented-homes-proposed-farmland-pembroke/",
+      "source": "Milfordmercury Co Uk",
+      "image": "https://www.milfordmercury.co.uk/resources/images/21846667/",
+      "published": "2026-12-15 15:27:00",
+      "category": [
+        "top",
+        "environment",
+        "business"
+      ],
+      "country": [
+        "united kingdom"
+      ]
+    },
+    {
+      "title": "Syria Grants SpaceX License To Provide Starlink Internet Nationwide",
+      "description": "Syria\u2019s Telecommunications and Postal Regulatory Authority has granted SpaceX a license to provide its Starlink satellite internet service across the country\u2019s land, territorial waters, and airspace, according to state news agency SANA.Agreement details The license was signed in Damascus on Tuesday, in the presence of Communications and Information Technology Minister Abdulsalam Haykal. SpaceX must comply with Syrian laws, including identity-verification requirements intended to protect public safety and subscribers\u2019 data privacy. It must also make its network available to relief and emergency-response agencies when required and meet service-quality standards monitored by the regulator. The licensing conditions also require SpaceX to publish prices and terms of service in Arabic, establish procedures for handling customer complaints, and distribute regulator-approved equipment through authorized sellers. The company must contribute to training and scientific research in telecommunications and information technology. Existing Starlink users in Syria will be required to register through a Know Your Customer (KYC) process to regularize their subscriptions. The regulator has not announced a commercial launch date, saying it will do so once the remaining procedures are completed. Crucial quote \u201cThis license establishes clear obligations regarding service quality and subscriber protection, and the authority will monitor their implementation from day one,\u201d stated Khaled al-Homsi, director general of the Telecommunications and Postal Regulatory Authority. Syria\u2019s telecommunications sectorThe approval comes as Syria seeks to rebuild its telecommunications sector, which Haykal said had been affected by years of international isolation, stalled investment, and corporate withdrawals. The ministry is developing an internet backbone to connect major networks and internet service providers, aiming to improve data transmission and service quality across cities and towns. Syria is also preparing for changes in its mobile telecommunications market. Following a legal settlement that cleared the way for MTN Group\u2019s exit, Zain Group was selected for the country\u2019s second mobile operating license, with commercial operations expected to begin in the first quarter of 2027. Recent Starlink licensing movesIn August, the UAE\u2019s Telecommunications and Digital Government Regulatory Authority granted Starlink a 10-year General Space Services License, authorizing it to establish and operate a public satellite communications network and provide broadband services. In May, Uganda signed an operational license agreement with Starlink, with the country's regulatory framework requiring a national gateway and a local operational office. Lebanon has adopted a more restrictive approach. Its Telecommunications Regulatory Authority said Starlink had entered a commercial testing period, with access was restricted to businesses, maritime and aviation users, and certain public bodies and civil society organizations.",
+      "link": "https://www.forbesmiddleeast.com/industry/telecommunications/syria-grants-spacex-license-to-provide-starlink-internet-nationwide",
+      "source": "Forbes Middle East",
+      "image": null,
+      "published": "2026-12-15 15:26:58",
       "category": [
         "business"
       ],
       "country": [
-        "turkey"
+        "united arab emirates"
+      ]
+    },
+    {
+      "title": "European Parliament votes to weaken 2035 CO2 emissions target for cars, vans",
+      "description": null,
+      "link": "https://www.autonews.com/manufacturing/automakers/ane-parliament-emissions-1215/",
+      "source": "Automotive News",
+      "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/fNxEY2u-igEuU1ZL7n9tzI28Y90=/cloudfront-us-east-1.images.arcpublishing.com/crain/EVXFJKHLTJEUFD2XJYOKRWCBKY.jpg",
+      "published": "2026-12-15 15:26:52",
+      "category": [
+        "technology",
+        "business"
+      ],
+      "country": [
+        "united states of america"
       ]
     }
   ]

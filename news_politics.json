@@ -1,36 +1,84 @@
 {
   "status": "success",
-  "totalResults": 2,
+  "totalResults": 5,
   "results": [
     {
-      "title": "Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump",
-      "description": "The Supreme Court will hear an appeal of an $83 million defamation verdict won by writer E. Jean Carroll after she accused President Trump of sexually assaulting her decades ago.",
-      "link": "https://www.wvtm13.com/article/supreme-court-trump-carroll-defamation-appeal/74720607",
-      "source": "Wvtm13",
-      "image": "https://kubrick.htvapps.com/htv-prod/images/2ba7bb7b-2c07-41af-8dcc-8d784b1213ee.jpg",
-      "published": "2026-12-16 14:59:00",
+      "title": "National Park Service allows visitors to carry guns in visitor centers, other public building areas (Patrick Whittle/Associated Press)",
+      "description": "Patrick Whittle / Associated Press: National Park Service allows visitors to carry guns in visitor centers, other public building areas \u2014 America's national parks will now allow visitors to carry firearms in public areas of buildings such as visitor centers, the National Park Service said Wednesday.",
+      "link": "https://www.memeorandum.com/261216/p123",
+      "source": "Memeorandum",
+      "image": null,
+      "published": "2026-12-16 21:35:00",
       "category": [
         "top",
-        "politics",
-        "business"
+        "environment",
+        "politics"
       ],
       "country": [
         "united states of america"
       ]
     },
     {
-      "title": "Macron rebukes Trump over his Ukraine remarks as Zelensky seeks missile defense help in Paris",
-      "description": "French President Emmanuel Macron voiced support for Ukrainian President Volodymyr Zelensky, who made a stop in Paris for talks on European backing for a new missile-defense system.",
-      "link": "https://www.latimes.com/world-nation/story/2026-12-16/macron-rebukes-trump-over-his-ukraine-remarks-as-zelensky-seeks-missile-defense-help-in-paris",
-      "source": "Los Angeles Times",
-      "image": "https://ca-times.brightspotcdn.com/dims4/default/12ebba3/2147483647/strip/false/crop/4803x3202+0+0/resize/1486x991!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F9a%2Fd8%2F4f40b02c4dca83207f20409c6242%2Fa082a527d0054b5a8ecd2db9f1ba48f5.jpg",
-      "published": "2026-12-16 14:58:59",
+      "title": "Firearms in National Parks (NPS.gov)",
+      "description": "NPS.gov: Firearms in National Parks \u2014 Visitors who lawfully carry a firearm may enter public areas of federal facilities operated by the National Park Service. These include visitor center lobbies and other areas generally open to the public. \u2014 This change does not extend to employee offices or other restricted areas.",
+      "link": "https://www.memeorandum.com/261216/p124",
+      "source": "Memeorandum",
+      "image": null,
+      "published": "2026-12-16 21:35:00",
       "category": [
+        "crime",
         "top",
         "politics"
       ],
       "country": [
         "united states of america"
+      ]
+    },
+    {
+      "title": "Ethics Committee finds Henry Cuellar likely violated House conduct for accepting $600,000 from foreign entities (Molly Parks/Washington Examiner)",
+      "description": "Molly Parks / Washington Examiner: Ethics Committee finds Henry Cuellar likely violated House conduct for accepting $600,000 from foreign entities \u2014 The House Ethics Committee investigation found that Rep. Henry Cuellar (D-TX) likely violated chamber rules by accepting $600,000 in gifts from foreign entities, according to a report released Wednesday afternoon.",
+      "link": "https://www.memeorandum.com/261216/p122",
+      "source": "Memeorandum",
+      "image": null,
+      "published": "2026-12-16 21:35:00",
+      "category": [
+        "crime",
+        "top",
+        "politics"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Indigenous leader Raoni laid to rest in Brazilian Amazon village",
+      "description": "Indigenous leader Raoni Metuktire was buried Wednesday with traditional rituals in his Amazon village. He died two days earlier at an estimated age of 94. Raoni's coffin rested overnight in a warriors\u2019 house in Piara\u00e7u before the burial. Under Kayap\u00f3\u2026",
+      "link": "https://www.telegraphherald.com/news/national_world/article_475d2a1a-4d06-4a9e-9c6e-8f8cbe0840dc.html",
+      "source": "Telegraph Herald",
+      "image": "https://bloximages.newyork1.vip.townnews.com/telegraphherald.com/content/tncms/assets/v3/editorial/f/4f/f4ff77b7-8e87-51e2-a095-a4b1dcdf0fd8/6b22fc86da5f1.image.jpg?resize=300%2C200",
+      "published": "2026-12-16 21:35:00",
+      "category": [
+        "top",
+        "politics",
+        "lifestyle"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Capital weighs free property registration for women under PM-UDAY",
+      "description": "Capital weighs free property registration for women under PM-UDAY",
+      "link": "https://dailypioneer.com/delhi/capital-weighs-free-property-registration-for-women-under-pm-uday",
+      "source": "The Daily Pioneer",
+      "image": "https://media.assettype.com/dailypioneer/2026-12-16/7lbjwgq3/Capital-weighs-free-property-registration-for-women-under-PM-UDAY.jpg",
+      "published": "2026-12-16 21:34:58",
+      "category": [
+        "top",
+        "politics"
+      ],
+      "country": [
+        "india"
       ]
     }
   ]

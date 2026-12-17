@@ -1,5 +1,20 @@
 {
   "status": "success",
-  "totalResults": 0,
-  "results": []
+  "totalResults": 1,
+  "results": [
+    {
+      "title": "Speech-to-text API - Global Strategic Business Report 2026: Capitalize on 20.4% CAGR as AWS, Google, Microsoft and Deepgram Drive the Market from $2.1B to $7.8B by 2032",
+      "description": "Dublin, Dec. 16, 2026 (GLOBE NEWSWIRE) -- \"Speech-to-text API - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering.",
+      "link": "https://www.globenewswire.com/fr/news-release/2026/12/16/3422771/28124/en/speech-to-text-api-global-strategic-business-report-2026-capitalize-on-20-4-cagr-as-aws-google-microsoft-and-deepgram-drive-the-market-from-2-1b-to-7-8b-by-2032.html",
+      "source": "Globenewswire_fr",
+      "image": null,
+      "published": "2026-12-16 14:59:00",
+      "category": [
+        "science"
+      ],
+      "country": [
+        "france"
+      ]
+    }
+  ]
 }

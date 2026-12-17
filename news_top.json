@@ -1,97 +1,125 @@
 {
   "status": "success",
-  "totalResults": 6,
+  "totalResults": 8,
   "results": [
     {
-      "title": "Give Your Team Five AI Apps for a One-Time $49.97",
-      "description": "Five AI apps for comparing chatbots, building prompts, making voiceovers, and dictating text for one price. The post Give Your Team Five AI Apps for a One-Time $49.97 appeared first on TechRepublic.",
-      "link": "https://www.techrepublic.com/article/lifetime-ai-software-stack-bundle/",
-      "source": "Techrepublic",
-      "image": "https://assets.techrepublic.com/uploads/2026/12/ai-apps.jpg?f=jpeg",
-      "published": "2026-12-16 10:52:00",
+      "title": "Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump",
+      "description": "The Supreme Court will hear an appeal of an $83 million defamation verdict won by writer E. Jean Carroll after she accused President Trump of sexually assaulting her decades ago.",
+      "link": "https://www.wvtm13.com/article/supreme-court-trump-carroll-defamation-appeal/74720607",
+      "source": "Wvtm13",
+      "image": "https://kubrick.htvapps.com/htv-prod/images/2ba7bb7b-2c07-41af-8dcc-8d784b1213ee.jpg",
+      "published": "2026-12-16 14:59:00",
       "category": [
         "top",
-        "technology"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "HCIAL boys basketball players to watch in 2026-27 season",
-      "description": "Be on the lookout for these Hudson County Interscholastic Athletic League standouts this season",
-      "link": "https://www.nj.com/highschoolsports/2026/12/hcial-boys-basketball-players-to-watch-in-2026-27-season.html",
-      "source": "Nj",
-      "image": "https://www.nj.com/resizer/v2/ASY3JQ6TVRGI7P363AOU7LP7FY.jpg?auth=836e6ada67ad4350137ac84100987edbea9014d72c83dafdefc42c7f56da71d5&smart=true&height=1200",
-      "published": "2026-12-16 10:52:00",
-      "category": [
-        "sports",
-        "top"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "A constitutional crisis in the Philippines: the hidden business ties that may end a high career",
-      "description": "Lead prosecutor Jinky Luistro on Wednesday, December 16, delivered the opening phase of the prosecution's closing arguments in the impeachment trial of Vice President Sara Duterte, dismissing the defense's evidence as superficial and lacking substance. Using an analogy of ampaw-a traditional Filipino puffed-rice snack that appears solid but is hollow inside-Luistro argued that the defense's explanations were devoid of proof. She structured her summary of the case around \"The Story of the 10 Ampaw,\" detailing specific contradictions in the Vice President's testimonies and financial declarations. Contested Wealth and Financial Discrepancies The prosecution highlighted several points of contention regarding Duterte's Statement of Assets, Liabilities, and Net Worth (SALN) and other financial records:",
-      "link": "https://pravdareport.com/news/world/177224-prosecution-closes-duterte-impeachment-case-ampaw-framework/",
-      "source": "Pravda",
-      "image": "https://pravdareport.com/image/preview/article/2/2/4/177224_amp.jpeg",
-      "published": "2026-12-16 10:52:00",
-      "category": [
-        "crime",
-        "top",
-        "politics"
-      ],
-      "country": [
-        "russia"
-      ]
-    },
-    {
-      "title": "Sundowns march on after Palmeiras triumph with European champions PSG in their sights",
-      "description": "African champions Mamelodi Sundowns beat Palmeiras 5-4 in a nail-biting encounter to book their place in the Fifa Intercontinental Cup final. They face a stern test against back-to-back European Champions PSG.",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-16-sundowns-march-on-after-palmeiras-triumph-with-european-champions-psg-in-their-sights/",
-      "source": "Daily Maverick",
-      "image": "https://cdn.dailymaverick.co.za/i/O0ifgQ1yGgWchNI7BpgChcziG5k=/800x0/smart/filters:strip_exif()/file/attachments/orphans/Soccer-SundownsPSG6_800319.jpg",
-      "published": "2026-12-16 10:52:00",
-      "category": [
-        "sports",
-        "top"
-      ],
-      "country": [
-        "south africa"
-      ]
-    },
-    {
-      "title": "\u2018Insane Experience\u2019: KLM Flight Attendant Refuses to Help One-Armed Woman Lift Her Bag into the Overhead Bin",
-      "description": "An American author says she had the \u201cmost insane experience\u201d boarding a KLM Royal Dutch Airlines flight when a crew member refused to help a one-armed woman lift her cabin bag into the overhead bin, telling the disabled passenger that it was against the carrier\u2019s policy for flight attendants to assist. Jill Filipovic wrote in [\u2026] The post \u2018Insane Experience\u2019: KLM Flight Attendant Refuses to Help One-Armed Woman Lift Her Bag into the Overhead Bin appeared first on PYOK.",
-      "link": "https://www.paddleyourownkanoo.com/2026/12/16/insane-experience-klm-flight-attendant-refuses-to-help-one-armed-woman-lift-her-bag-into-the-overhead-bin/",
-      "source": "Paddleyourown",
-      "image": "https://www.paddleyourownkanoo.com/wp-content/uploads/2022/02/miguel-angel-sanz-GZcEqYnKCIA-unsplash-scaled.jpg",
-      "published": "2026-12-16 10:51:58",
-      "category": [
-        "crime",
-        "top",
-        "politics"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "What went wrong at telecoms group TalkTalk?",
-      "description": "The firm was once valued at nearly \u00a34.8 billion on the stock market but has struggled since being taken private in a debt-fuelled deal in 2021.",
-      "link": "https://www.ilkleygazette.co.uk/news/national/26822756.went-wrong-telecoms-group-talktalk/",
-      "source": "Ilkley Gazette",
-      "image": "https://www.ilkleygazette.co.uk/resources/images/21538413/",
-      "published": "2026-12-16 10:51:57",
-      "category": [
-        "top",
+        "politics",
         "business"
       ],
       "country": [
-        "united kingdom"
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Friendly competition on the greens at Portland",
+      "description": "Portland Bowling Club enjoyed a fantastic weekend of lawn bowls recently, with the 2026 Theo Strick Bowls Weekend\u2026",
+      "link": "https://villagevoice.net.au/2026/12/17/friendly-competition-on-the-greens-at-portland/",
+      "source": "The Village Voice",
+      "image": null,
+      "published": "2026-12-16 14:59:00",
+      "category": [
+        "sports",
+        "top"
+      ],
+      "country": [
+        "australia"
+      ]
+    },
+    {
+      "title": "Parker Washington of the Jacksonville Jaguars sends a very clear message to his coach ahead of his return",
+      "description": "Good news for the Jacksonville Jaguars. Wide receiver Parker Washington will return to action on Sunday against the Houston Texans, and he definitely doesn\u2019t want anyone to go easy on him. Washington has missed the last three games due to a sprain in the acromioclavicular joint of his right shoulder. \u201cDon\u2019t ease me back in\u201d [\u2026] The post Parker Washington of the Jacksonville Jaguars sends a very clear message to his coach ahead of his return appeared first on Dose.ca.",
+      "link": "https://dose.ca/2026/12/16/parker-washington-of-the-jacksonville-jaguars-sends-a-very-clear-message-to-his-coach-ahead-of-his-return/",
+      "source": "Dose Ca News",
+      "image": "https://cdn-tor.buminteractif.com/2026/12/7770f169-7eaf-4667-9cad-8ae90aa83b26.jpg",
+      "published": "2026-12-16 14:59:00",
+      "category": [
+        "sports",
+        "top"
+      ],
+      "country": [
+        "canada"
+      ]
+    },
+    {
+      "title": "Two battered silver miners are joining forces in a $2.6 billion deal. Here\u2019s what it means for the beaten-down metal.",
+      "description": "One of the world\u2019s largest silver miners set plans to combine with another top-ten producer in a deal worth around $2.6 billion, after a year in which the stock prices of both have tumbled.",
+      "link": "https://www.marketwatch.com/story/two-battered-silver-miners-are-joining-forces-in-a-2-6-billion-deal-heres-what-it-means-for-the-beaten-down-metal-ab6c102d?mod=mw_rss_topstories",
+      "source": "Marketwatch",
+      "image": "https://images.mktw.net/im-78340744",
+      "published": "2026-12-16 14:59:00",
+      "category": [
+        "top"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Macron rebukes Trump over his Ukraine remarks as Zelensky seeks missile defense help in Paris",
+      "description": "French President Emmanuel Macron voiced support for Ukrainian President Volodymyr Zelensky, who made a stop in Paris for talks on European backing for a new missile-defense system.",
+      "link": "https://www.latimes.com/world-nation/story/2026-12-16/macron-rebukes-trump-over-his-ukraine-remarks-as-zelensky-seeks-missile-defense-help-in-paris",
+      "source": "Los Angeles Times",
+      "image": "https://ca-times.brightspotcdn.com/dims4/default/12ebba3/2147483647/strip/false/crop/4803x3202+0+0/resize/1486x991!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F9a%2Fd8%2F4f40b02c4dca83207f20409c6242%2Fa082a527d0054b5a8ecd2db9f1ba48f5.jpg",
+      "published": "2026-12-16 14:58:59",
+      "category": [
+        "top",
+        "politics"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Major delays expected as overturned tractor-trailer shuts down part of I-70 in Washington County",
+      "description": null,
+      "link": "https://www.wpxi.com/news/local/major-delays-expected-overturned-tractor-trailer-shuts-down-part-i-70-washington-county/EPS5V4LPDRCM3JSLAHZETJKJH4/",
+      "source": "Wpxi News",
+      "image": "https://www.wpxi.com/resizer/v2/FNVOKEEZJ5BVXJJVDN7FWRPV5Q.jpeg?auth=7abc85d39366f5c9d7f36ef9b24430cd163e4f8ee28240a34f89225239f8a84c&smart=true&width=1536&height=864",
+      "published": "2026-12-16 14:58:57",
+      "category": [
+        "crime",
+        "top"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Tampa Bay Buccaneers running back Bucky Irving excused from team, hints at retirement",
+      "description": "Tampa Bay Buccaneers running back Bucky Irving has been excused from the team for personal reasons.",
+      "link": "https://www.newsday.com/sports/football/bucky-irving-retirement-chapter-a09613",
+      "source": "Newsday",
+      "image": null,
+      "published": "2026-12-16 14:58:57",
+      "category": [
+        "sports",
+        "top"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "John Coltrane Turns 100 \u2014 Son Ravi Leads Tributes, Fights to Save His Philly Home",
+      "description": "On John Coltrane's centennial, son Ravi Coltrane performs at NYC's Smoke Jazz Club and works to restore his father's Philadelphia landmark home.",
+      "link": "https://hoodline.com/2026/12/john-coltrane-turns-100-son-ravi-leads-tributes-fights-to-save-his-philly-home/",
+      "source": "Hoodline",
+      "image": "https://img.hoodline.com/2026/12/john-coltrane-turns-100-son-ravi-leads-tributes-fights-to-save-his-philly-home.webp",
+      "published": "2026-12-16 14:58:54",
+      "category": [
+        "top",
+        "entertainment"
+      ],
+      "country": [
+        "united states of america"
       ]
     }
   ]

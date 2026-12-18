@@ -1,37 +1,68 @@
 {
   "status": "success",
-  "totalResults": 2,
+  "totalResults": 4,
   "results": [
     {
-      "title": "Almost everyone got the BoE wrong",
-      "description": null,
-      "link": "https://www.ft.com/content/4a2a1123-6958-4606-8aaf-a4dd8a191033",
-      "source": "Financial Times",
-      "image": null,
-      "published": "2026-12-17 18:13:00",
+      "title": "Anwar pushes back against \u2018not Malay enough\u2019 criticism, says Bumiputera agenda remains intact",
+      "description": "PUTRAJAYA, Dec 18 \u2014 Prime Minister Datuk Seri Anwar Ibrahim has acknowledged there is room to improve how the reform age...",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/18/anwar-pushes-back-against-not-malay-enough-criticism-says-bumiputera-agenda-remains-intact/247617",
+      "source": "Malay Mail",
+      "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/18/380330.webp",
+      "published": "2026-12-18 01:38:00",
       "category": [
         "politics",
-        "sports",
         "top"
       ],
       "country": [
-        "united kingdom"
+        "malaysia",
+        "singapore"
       ]
     },
     {
-      "title": "Murphy\u2019s Logic: Who should pay to repair 24 Sussex Drive?",
-      "description": null,
-      "link": "https://www.ctvnews.ca/atlantic/murphys-logic/article/murphys-logic-who-should-pay-to-repair-24-sussex-drive/",
-      "source": "Ctv News",
-      "image": "https://www.ctvnews.ca/resizer/v2/VRVQ3AJBSJEFXP4ZG7KUOC5CFM.JPG?auth=4b21702756cfc4bcba85f2a410718595c43d8bc400b3a50ae5a003a8beeffdf9&smart=true&width=5760&height=3240",
-      "published": "2026-12-17 18:12:56",
+      "title": "Father and restaurant cook arrested by ICE outside Costa Mesa workplace",
+      "description": "A 55-year-old father who has lived in the United States since age 13 was arrested by ICE agents as he arrived for work at the Broken Yolk Cafe in Costa Mesa. Elias Barerra, who worked at the restaurant for about a decade, was the sole provider for his wife and younger daughter who has Down syndrome. His family now faces financial uncertainty and concerns about his health while he is detained at the Adelanto Detention Center.",
+      "link": "https://us.headtopics.com/news/father-and-restaurant-cook-arrested-by-ice-outside-costa-90841581",
+      "source": "Headtopics",
+      "image": "https://i.headtopics.com/images/2026/12/18/abc7/father-and-restaurant-cook-arrested-by-ice-outside-father-and-restaurant-cook-arrested-by-ice-outside-F486A528F0F7FA7377A4B2A21782897F-16x9.webp",
+      "published": "2026-12-18 01:38:00",
+      "category": [
+        "crime",
+        "top",
+        "politics"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Karnataka Cabinet clears discussion on delimitation, Kannada identity bills",
+      "description": "Whatever INDIA bloc decides, that will be the stand of Congress govt on delimit, says CM DKS.",
+      "link": "https://www.newindianexpress.com/states/karnataka/2026/Dec/18/karnataka-cabinet-clears-discussion-on-delimitation-kannada-identity-bills",
+      "source": "The New Indian Express",
+      "image": "https://cf-images.assettype.com/newindianexpress/2026-12-18/1c8dcgje/cabinetcmatvs051712chn35.jpg",
+      "published": "2026-12-18 01:37:22",
+      "category": [
+        "politics",
+        "top"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "Community advocate calls on Fayetteville leaders to invest in violence prevention after shootings",
+      "description": "Community advocates are calling for greater investment in violence prevention after several shootings in Fayetteville.",
+      "link": "https://abc11.com/post/community-advocate-calls-violence-prevention-back-fayetteville-shootings/20173021/",
+      "source": "American Broadcasting Company Eleven",
+      "image": "https://cdn.abcotvs.com/dip/images/20173565_FayShootings.jpg",
+      "published": "2026-12-18 01:37:16",
       "category": [
         "politics",
         "top",
-        "business"
+        "crime"
       ],
       "country": [
-        "canada"
+        "united states of america"
       ]
     }
   ]

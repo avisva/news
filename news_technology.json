@@ -1,60 +1,14 @@
 {
   "status": "success",
-  "totalResults": 4,
+  "totalResults": 3,
   "results": [
     {
-      "title": "Nvidia halts China shipments",
-      "description": null,
-      "link": "https://thetandd.com/article_76e4da82-b37e-5c1a-b990-8870ce778c36.html",
-      "source": "The Times And Democrat",
-      "image": null,
-      "published": "2026-12-17 08:56:00",
-      "category": [
-        "business",
-        "technology",
-        "top"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Consumer Forum targets implementation of Service Termination Sub-Code early next year",
-      "description": "The Communications and Multimedia Consumer Forum of Malaysia (CFM) targets implementation of the Service Termination Sub-Code early next year.",
-      "link": "https://www.thestar.com.my/tech/tech-news/2026/12/17/consumer-forum-targets-implementation-of-service-termination-sub-code-early-next-year",
-      "source": "The Star",
-      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/17/4266398.jpg",
-      "published": "2026-12-17 08:56:00",
-      "category": [
-        "technology"
-      ],
-      "country": [
-        "malaysia"
-      ]
-    },
-    {
-      "title": "Calhoun County data center rules advance",
-      "description": "Calhoun County Council is considering zoning regulations for data centers.",
-      "link": "https://thetandd.com/article_ef69d701-2655-565a-bd86-440dc203b5d2.html",
-      "source": "The Times And Democrat",
-      "image": "https://bloximages.chicago2.vip.townnews.com/thetandd.com/content/tncms/assets/v3/editorial/8/d4/8d44aa1a-855d-5d78-aedc-2063f028ce8a/6b23a394639db.image.jpg?resize=300%2C264",
-      "published": "2026-12-17 08:55:57",
-      "category": [
-        "top",
-        "technology",
-        "business"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "\u2018Billions of pixels\u2019: zoom in and explore Nasa\u2019s astounding new images of the cosmos",
-      "description": "Take a deep dive into four panoramas taken by the Nancy Grace Roman space telescope\u2019s 300-megapixel camera Nasa has released a series of images of the universe from its new high-powered telescope that are unfathomably large. Many of these initial images from the Nancy Grace Roman space telescope are in fact multiple shots, stitched together by supercomputers into extremely high-resolution panoramas. Here we examine some of the most interesting and most beautiful. You can tap the full-screen icon fullscreen icon on each image to have more room to explore. Continue reading...",
-      "link": "https://www.theguardian.com/science/ng-interactive/2026/dec/17/billions-of-pixels-zoom-in-and-explore-nasas-astounding-new-images-of-the-cosmos",
-      "source": "Theguardiantheguardian",
-      "image": "https://i.guim.co.uk/img/media/9239935932d358bef92c009942a3112c977d0c7e/1_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=9098bb2fad4bda12317e2c9fbd7d743f",
-      "published": "2026-12-17 08:55:55",
+      "title": "AmphiStar opens Ghent biosurfactant pilot plant",
+      "description": "AmphiStar has opened a pilot biosurfactant production plant in Ghent. The Belgian company will test whether continuous production can bring down the cost of its waste-derived ingredients. The post AmphiStar opens Ghent biosurfactant pilot plant appeared first on Industrial News.",
+      "link": "https://industrialnews.co.uk/amphistar-opens-ghent-biosurfactant-pilot-plant/",
+      "source": "Industrial News",
+      "image": "https://media.industrialnews.co.uk/images/f00d10c447b8550188b8f3c79b45f6cbc1d62c6f6f05cf750300fd2be99eba41.webp",
+      "published": "2026-12-17 12:14:00",
       "category": [
         "top",
         "science",
@@ -62,6 +16,38 @@
       ],
       "country": [
         "united kingdom"
+      ]
+    },
+    {
+      "title": "First high-speed AVE train on reopened Madrid-Sevilla line suffers 20-minute breakdown near Adamuz",
+      "description": "The incident continues to stoke distrust in Spain's high-speed rail following this year's two fatal crashed in Urda and Adamuz.",
+      "link": "https://www.theolivepress.es/spain-news/2026/12/17/first-ave-train-on-reopened-madrid-sevilla-rail-line-breaks-down/",
+      "source": "The Olive Press",
+      "image": "https://www.theolivepress.es/wp-content/uploads/2026/11/nuevo-caos-renfe-ave-madrid-sevilla-0170882_1200.jpg",
+      "published": "2026-12-17 12:13:49",
+      "category": [
+        "crime",
+        "top",
+        "technology"
+      ],
+      "country": [
+        "spain"
+      ]
+    },
+    {
+      "title": "MET & HTS 2026 \u2013 International Exhibition and Conference on Materials Engineering Technology and Heat Treatment Show Opened in Navi Mumbai on 16 December 2026",
+      "description": "Mumbai (Maharashtra) [India], December 17: The three-day international exhibition and conference, MET & HTS 2026 \u2013 International Exhibition on Metallurgy, Material Engineering & Advanced Manufacturing, commenced at the CIDCO Exhibition & Convention Centre, Navi Mumbai, bringing together over 300 exhibitors, technical experts from more than 15 countries, industry leaders, researchers, manufacturers and international business representatives. [...]",
+      "link": "https://pnndigital.com/lifestyle/met-and-hts-2026-international-exhibition-and-conference-on-materials-engineering-technology-and-heat-treatment-show-opened-in-navi-mumbai-on-16-december-2026/",
+      "source": "Pnn",
+      "image": "https://pnndigital.com/wp-content/uploads/2026/12/PNN-1-34.jpg",
+      "published": "2026-12-17 12:13:49",
+      "category": [
+        "top",
+        "science",
+        "technology"
+      ],
+      "country": [
+        "pakistan"
       ]
     }
   ]

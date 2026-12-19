@@ -1,20 +1,35 @@
 {
   "status": "success",
-  "totalResults": 1,
+  "totalResults": 2,
   "results": [
     {
-      "title": "Althea Group (ASX:AGH) in Focus as Small Health Companies Post News - Kalkine Media",
-      "description": "Health care rose and small health firms posted news. Here is what it means for medicinal cannabis name Althea Group.",
-      "link": "https://kalkinemedia.com/au/stocks/cannabis/althea-group-asxagh-in-focus-as-small-health-companies-post-news",
-      "source": "Kalkine Media",
-      "image": "https://kalkinemedia.com/storage/uploads/large/shutterstock_1367839460_12_18_2026_10_38_07_257460.jpg",
-      "published": "2026-12-18 10:37:00",
+      "title": "Are pet wellness plans worth the extra money?",
+      "description": "Pet wellness plans help cover routine vet costs, but whether they're worth paying for depends on a few factors.",
+      "link": "https://us.headtopics.com/news/are-pet-wellness-plans-worth-the-extra-money-90858086",
+      "source": "Headtopics",
+      "image": "https://i.headtopics.com/images/2026/12/18/cbsnews/are-pet-wellness-plans-worth-the-extra-money-are-pet-wellness-plans-worth-the-extra-money-C1B2263AD03688A11499C17A5DF00183-16x9.webp",
+      "published": "2026-12-18 13:53:00",
       "category": [
         "top",
         "health"
       ],
       "country": [
-        "australia"
+        "united states of america"
+      ]
+    },
+    {
+      "title": "FDA Accepts Plozasiran sNDA for Severe Hypertriglyceridemia With Priority Review",
+      "description": "FDA accepted Arrowhead's sNDA for plozasiran in severe hypertriglyceridemia under Priority Review, setting a PDUFA date of May 2, 2027.",
+      "link": "https://www.hcplive.com/view/fda-accepts-plozasiran-snda-severe-hypertriglyceridemia-priority-review",
+      "source": "Hcplive",
+      "image": "https://cdn.sanity.io/images/0vv8moc6/hcplive/c19f9b84461ae7978f62fb84d1c8791e249bcfc7-400x400.jpg?w=1200&fit=max&auto=format&q=75",
+      "published": "2026-12-18 13:52:53",
+      "category": [
+        "top",
+        "health"
+      ],
+      "country": [
+        "united states of america"
       ]
     }
   ]

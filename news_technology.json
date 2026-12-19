@@ -1,37 +1,50 @@
 {
   "status": "success",
-  "totalResults": 2,
+  "totalResults": 3,
   "results": [
     {
-      "title": "Baltimore transit board hears MTA budget challenges",
-      "description": "A new oversight board for Baltimore-area public transit met Thursday for the first time, with the discussion centered on the Maryland Transit Administration\u2019s operational and budget challenges. During the three-hour-long meeting, board members discussed the $1.38M operating",
-      "link": "https://www.wbal.com/baltimore-transit-board-hears-mta-budget-challenges",
-      "source": "Wbal Broadcasting",
-      "image": "https://dehayf5mhw1h7.cloudfront.net/wp-content/uploads/sites/2100/2026/12/19015000/d516ddfb-13a8-49eb-9a2a-55621f00cb3e585755-1000x563.jpg",
-      "published": "2026-12-19 01:50:00",
+      "title": "Anthropic Adds New Safeguards as AI Research Capabilities Grow",
+      "description": "Anthropic is expanding Claude's safeguards to block certain AI pretraining research requests, aiming to slow potentially risky advances in AI development.",
+      "link": "https://www.analyticsinsight.net/news/anthropic-adds-new-safeguards-as-ai-research-capabilities-grow",
+      "source": "Analytics And Insight",
+      "image": "https://media.assettype.com/analyticsinsight/2026-12-19/w347qzp0/Anthropic-Adds-New-Safeguards-as-AI-Research-Capabilities-Grow.png",
+      "published": "2026-12-19 06:05:00",
       "category": [
-        "top",
-        "business",
-        "technology"
+        "technology",
+        "business"
       ],
       "country": [
         "united states of america"
       ]
     },
     {
-      "title": "What Christmas shoppers need to know amid cyberattacks and supply pressure",
-      "description": "Shoppers are urged to buy only what they need as cyberattacks hit businesses. Here is what to know heading into the final weekend before Christmas.",
-      "link": "https://www.nine.com.au/australia-news/what-christmas-shoppers-need-to-know-cyberattacks-supply-pressure-20261219-p61npc.html",
-      "source": "9news",
-      "image": "https://static.ffx.io/images/$zoom_0.1359%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_9/t_crop_custom/q_86%2Cf_auto/83da87045cca500d36ce1b768cc05e703446683f",
-      "published": "2026-12-19 01:49:41",
+      "title": "'Meta Will Pay A Price': Rahul Gandhi's Warning To Social Media Giant Over Alleged Govt Censorship",
+      "description": "Rahul Gandhi accused Meta of allowing social media censorship under government pressure, urged platforms to remain neutral and alleged that the BJP was using institutions to suppress voices critical of its government.",
+      "link": "https://www.timesnownews.com/india/meta-will-pay-a-price-rahul-gandhis-warning-to-social-media-giant-over-alleged-govt-censorship-article-156696732",
+      "source": "Times Now News",
+      "image": "https://images.timesnownews.com/thumb/msid-156697158,thumbsize-42519,width-1280,height-720,resizemode-75/156697158.jpg",
+      "published": "2026-12-19 06:04:55",
       "category": [
         "top",
-        "business",
+        "politics",
         "technology"
       ],
       "country": [
-        "australia"
+        "india"
+      ]
+    },
+    {
+      "title": "Samsung Galaxy S25 Ultra Gets a Massive Price Cut on Flipkart: 3 Reasons to Buy in 2026",
+      "description": "Samsung Galaxy S25 Ultra is now attracting buyers with a major price cut, powerful cameras, long software support and flagship-level performance.",
+      "link": "https://www.thehansindia.com/tech/samsung-galaxy-s25-ultra-gets-a-massive-price-cut-on-flipkart-3-reasons-to-buy-in-2026-1153348",
+      "source": "The Hans India",
+      "image": "https://assets.thehansindia.com/h-upload/2026/12/19/1737184-samsung.webp",
+      "published": "2026-12-19 06:04:36",
+      "category": [
+        "technology"
+      ],
+      "country": [
+        "india"
       ]
     }
   ]

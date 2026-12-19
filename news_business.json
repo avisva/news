@@ -1,44 +1,58 @@
 {
   "status": "success",
-  "totalResults": 5,
+  "totalResults": 8,
   "results": [
     {
-      "title": "Anthropic Adds New Safeguards as AI Research Capabilities Grow",
-      "description": "Anthropic is expanding Claude's safeguards to block certain AI pretraining research requests, aiming to slow potentially risky advances in AI development.",
-      "link": "https://www.analyticsinsight.net/news/anthropic-adds-new-safeguards-as-ai-research-capabilities-grow",
-      "source": "Analytics And Insight",
-      "image": "https://media.assettype.com/analyticsinsight/2026-12-19/w347qzp0/Anthropic-Adds-New-Safeguards-as-AI-Research-Capabilities-Grow.png",
-      "published": "2026-12-19 06:05:00",
-      "category": [
-        "technology",
-        "business"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Local jobless rates climb from a year ago",
-      "description": "Unemployment rates edged up in Morgan, Limestone and Lawrence counties in November, with all three counties reporting more jobless residents than a year earlier, according to figures released Friday by the Alabama Department of Workforce.",
-      "link": "https://www.decaturdaily.com/news/local/local-jobless-rates-climb-from-a-year-ago/article_1040588a-370e-4908-8166-3a95d8482484.html",
-      "source": "Decatur Daily",
-      "image": "https://bloximages.newyork1.vip.townnews.com/decaturdaily.com/content/tncms/assets/v3/editorial/9/69/9696e2ea-b50c-5bfb-988f-f5860da62383/636ee677a8356.image.jpg?resize=300%2C440",
-      "published": "2026-12-19 06:05:00",
+      "title": "Rhetoric has hit a roadblock: Turkey is left out of the loop on trade, energy, and defence",
+      "description": "Turkey, which has been turned into the EU\u2019s source of cheap labour and the US\u2019s proxy in the Middle East, has been excluded from initiatives such as \u201cMade in Europe\u201d, the Eastern Mediterranean, and the EU\u2013India agreement, whilst no country has stepped forward to purchase the S-400s. Despite the government\u2019s rhetoric of a \u201cpolicy of balance\u201d and \u201cregional power\u201d, four events in the last few days have laid out the failure of its foreign policy.",
+      "link": "https://www.birgun.net/haber/rhetoric-has-hit-a-roadblock-turkey-is-left-out-of-the-loop-on-trade-energy-and-defence-752957",
+      "source": "Birg\u00fcn Gazetesi",
+      "image": "https://static.birgun.net/resim/haber/2026/12/19/rhetoric-has-hit-a-roadblock-turkey-is-left-out-of-the-loop-on-trade-energy-and-defence.webp",
+      "published": "2026-12-19 09:52:00",
       "category": [
         "business",
         "top"
       ],
       "country": [
-        "united states of america"
+        "turkey"
       ]
     },
     {
-      "title": "Shilling loses further ground against US dollar despite Kenya\u2019s strong forex reserves",
-      "description": "The Kenyan shilling weakened further against the US dollar in the week ending December 17, 2026, even as the country\u2019s foreign exchange reserves remained above the Central Bank of Kenya\u2019s (CBK) statutory requirement. According to the latest CBK weekly bulletin released on Friday, December 18, the local currency exchanged at Ksh130.41 against the dollar on [\u2026]",
-      "link": "https://peopledaily.digital/business/shilling-loses-further-ground-against-us-dollar-despite-kenyas-strong-forex-reserves",
-      "source": "People Daily",
-      "image": "https://peopledaily.digital/wp-content/uploads/2026/11/CBK.jpg",
-      "published": "2026-12-19 06:05:00",
+      "title": "APSEZ wins NCLT approval for \u20b985 crore Tuticorin Coal Terminal acquisition",
+      "description": "APSEZ must secure port authority approval and invest further to complete the partially built terminal, with no commissioning timeline disclosed",
+      "link": "https://www.thehindubusinessline.com/economy/logistics/apsez-wins-nclt-approval-for-85-crore-tuticorin-coal-terminal-acquisition/article71834635.ece",
+      "source": "The Hindu - Business Line",
+      "image": "https://bl-i.thgim.com/public/incoming/wt5f66/article71834690.ece/alternates/LANDSCAPE_1200/TCRAJ_10-7-2014_18-16-3_10_07_2014_TUT_08STORYPICTURE.JPG",
+      "published": "2026-12-19 09:51:57",
+      "category": [
+        "business"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "Anjali LabTech IPO Subscribed 2.93 Times on Day 1, Led by Strong NII Demand",
+      "description": "Indeed, Anjali LabTech IPO reached 2.93x on Day 1. Specifically, NII demand hit 6.76x and RII hit 2.96x. Meanwhile, QIB stood at 0.01x on exchange data. Additionally, anchor investors raised Rs 330 crore. Consequently, bidding closes Tuesday, December 22, 2026. Key Takeaways: Anjali LabTech IPO (Day 1) Day 1 Subscription: 2.93x overall (4,41,05,823 bids vs... The post Anjali LabTech IPO Subscribed 2.93 Times on Day 1, Led by Strong NII Demand appeared first on Konexio Network.",
+      "link": "https://konexionetwork.com/finance-economy/anjali-labtech-ipo-day-1-subscription-price-band-brokerage-views/",
+      "source": "Konexio Network",
+      "image": "https://konexionetwork.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-10.22.51-PM.jpeg",
+      "published": "2026-12-19 09:51:55",
+      "category": [
+        "business",
+        "top"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "Cairo fintech Bokra raises $7.4 million to launch Islamic savings app in Nigeria",
+      "description": "Bokra secured a $7.4 million pre\u2011Series A round to expand its Sharia\u2011compliant savings platform from Egypt into Nigeria by early 2027.",
+      "link": "https://kenya-today.com/report-cairo-fintech-bokra-raises-74-million-to-launch-islamic-savings-app-in-nigeria-45099/",
+      "source": "Kenya Today",
+      "image": null,
+      "published": "2026-12-19 09:51:54",
       "category": [
         "business",
         "top"
@@ -48,13 +62,14 @@
       ]
     },
     {
-      "title": "Milk price hike strengthened dairy farmers: Karnataka Minister Chaluvaryaswamy",
-      "description": "The Congress government has so far increased the milk price by a total of Rs 12 and thereby strengthened dairy farmers Karnataka Water Resources Minister N Chaluvaryaswamy said Speaking after inaugurating a dairy at Halalu village near Bellur the minister said that in three and a half years the milk price has been increased by Rs 12 and with the Rs 5 incentive dairy farmers are now being given Rs 17 per litre of milk",
-      "link": "https://www.devdiscourse.com/article/headlines/4023351-milk-price-hike-strengthened-dairy-farmers-karnataka-minister-chaluvaryaswamy",
-      "source": "Devdiscourse",
-      "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/19_12_2026_11_34_55_5720581.jpg&amp;width=920",
-      "published": "2026-12-19 06:04:59",
+      "title": "Growing Together Without Growing Apart: How Couples Can Protect Their Individual Identities",
+      "description": "A fulfilling relationship allows two people to build a shared life while continuing to pursue their own interests and ambitions. Personal space, supportive communication and mutual encouragement can help partners maintain their individuality. Explore how couples can balance togetherness with independence and create a partnership that supports both people.",
+      "link": "https://www.newspointapp.com/english/lifestyle/growing-together-without-growing-apart-how-couples-can-protect-their-individual-identities/articleshow/136873531.cms",
+      "source": "Www.newspointapp.com",
+      "image": "https://static.toiimg.com/english/lifestyle/growing-together-without-growing-apart-how-couples-can-protect-their-individual-identities/photo/136873531.jpg?imgsize=91610",
+      "published": "2026-12-19 09:51:44",
       "category": [
+        "politics",
         "business",
         "top"
       ],
@@ -63,18 +78,50 @@
       ]
     },
     {
-      "title": "US court widens refund relief on Indian goods",
-      "description": "Washington, December 19 (IANS) A US trade court ordered American customs authorities to expand their refund process to cover eligible importers. The ruling opens the way for importers to recover duties on older shipments without having to file individual lawsuits. Judge Richard K. Eaton of the US Court of International Trade specifically included Trump's August 6, 2025, executive order targeting Indian products among the measures covered by his ruling. The order came in a class action lawsuit brought by Freestyle World Inc against the US government. It covers additional duties collected under the International Emergency Economic Powers Act (IEEPA).The financial implications extend well beyond India. Eaton said potential refunds across the entire class action could exceed $30 billion. He did not provide a separate estimate for duties collected on Indian goods. The court's order covers importers of record, the parties legally responsible for the customs entries. Indian suppliers whose American customers paid the duties would have no automatic entitlement to the refunds. An Indian company that itself acted as the importer of record could qualify if it meets the other conditions laid down by the court. Eaton directed US Customs and Border Protection (CBP) to expand the third phase of its electronic refund system, known as CAPE, to accommodate eligible members of the class action. The latest order covers shipments for which customs authorities completed their assessment of duties more than 80 days earlier, a process known as liquidation. The court gave Customs 60 days to programme and test the necessary changes and another 30 days to notify it that the expanded system was ready, subject to an extension for good cause. It set no date for individual payments. The Trump administration agreed to the wording of the order but continued to oppose the court's decision to allow the lawsuit to proceed as a class action. It reserved its right to appeal. Eaton indicated he would be reluctant to suspend the order if the government sought a stay.\u201cA stay would hinder the speedy progress now being made to the final resolution of the matter,\u201d he wrote. Trump imposed the additional 25 per cent duty on Indian products through Executive Order 14329, which took effect on August 27, 2025, subject to exemptions. The levy applied alongside other applicable tariffs. Trump subsequently removed the additional duty with effect from February 7, 2026. The US Supreme Court ruled on February 20 that the International Emergency Economic Powers Act did not authorise the president to impose tariffs. The trade court subsequently began addressing how importers could recover duties collected under the law and certified the Freestyle World class action on October 8.",
-      "link": "https://www.morungexpress.com/us-court-widens-refund-relief-on-indian-goods",
-      "source": "Morungexpress",
-      "image": "https://www.morungexpress.com/uploads/2026/12/15803708_1797660276_thumb_e1e50683f4ec5513981501e03c7ebaf5.webp",
-      "published": "2026-12-19 06:04:36",
+      "title": "U.S. Dollar Index (DXY) \u2014 Weekly Structural Analysis | Week 51",
+      "description": "Structural Position Structure: Range Structure Structural Phase: Recovery Behaviour: Approaching Resistance Week-on-Week Progression DXY closed at 106.441, gaining approximately 0.90% from the previous week's close of 105.493. Recovery extended for another week, with price closing near its weekly high of 106.650. Price has closed higher for several consecutive weeks above the 99.5\u2013102.5 Structural Pivot Zone. Resistance at 107\u2013110 is now the nearest structural boundary. Sustained acceptance above Resistance has yet to be established. Market Context Current position remains above the Structural Pivot Zone, operating in the structural area between Structural Pivot and Resistance with recovery participation strengthening. The recovery continues above the Structural Pivot Zone and is nearing the Resistance Zone, where acceptance has yet to be established. Sustained acceptance above Resistance would strengthen the recovery. Key Structural References Support Zone: 96.0\u201397.5 Behavioural Pivot: 98.0\u201399.0 Structural Pivot: 99.5\u2013102.5 Resistance: 107.0\u2013110.0 Structural Conditions Continuation: Sustained Acceptance Above Resistance Zone. Review: Acceptance Back Below Structural Pivot Zone. Key Takeaways Price has closed higher for several consecutive weeks. The recovery remains above the Structural Pivot Zone. Resistance is now the nearest structural boundary. Sustained acceptance above Resistance would strengthen the recovery. Educational Note: Strengthening recovery participation brings price closer to overhead structure, but the next structural zone remains the reference for assessing whether that recovery can progress. Disclaimer: This is an educational structural market observation, not investment advice, a trading signal or a prediction. Markets involve risk. Readers should conduct their own analysis before making financial decisions. #DXY #USDollarIndex #CurrencyMarkets #MarketStructure #TechnicalAnalysis #StructuralAnalysis",
+      "link": "https://in.tradingview.com/chart/DXY/drRdSMeF-U-S-Dollar-Index-DXY-Weekly-Structural-Analysis-Week-51/",
+      "source": "Tradingview",
+      "image": "https://s3.tradingview.com/d/drRdSMeF_big.png",
+      "published": "2026-12-19 09:51:39",
       "category": [
+        "science",
         "business",
         "top"
       ],
       "country": [
         "india"
+      ]
+    },
+    {
+      "title": "France's parliament finally passes 2027 budget without a vote",
+      "description": "The French parliament definitively adopted the 2027 state budget late on Friday after a marathon session in parliament. The government used a special provision in the constitution to force it through without a vote, triggering no-confidence motions from its opponents on the left, but they failed to win enough support.",
+      "link": "https://www.rfi.fr/en/france/20261219-france-s-parliament-finally-passes-2027-budget-without-a-vote",
+      "source": "Rfi",
+      "image": "https://s.rfi.fr/media/display/1caf7c6a-fb22-11f1-b451-c96e65c7c051/w:1024/p:16x9/AFP-20261218-HL-XBOUZAS-3425147-v1-HighRes-FrancePoliticsNationalAssemblyNoConf.jpg",
+      "published": "2026-12-19 09:51:37",
+      "category": [
+        "business",
+        "top"
+      ],
+      "country": [
+        "france"
+      ]
+    },
+    {
+      "title": "Lutnick: Agency drafting rule for chip-tracking",
+      "description": "WASHINGTON \u2014 Commerce Secretary Howard Lutnick said Thursday his department is drafting a rule for chipmakers to place location trackers inside their chips, adding that companies would be required to \"shut down\" their products if they arrive in China.",
+      "link": "https://journalnow.com/article_ee8c317b-2239-5264-a775-5ab76e2f6e68.html",
+      "source": "Winston-salem Journal",
+      "image": "https://bloximages.newyork1.vip.townnews.com/journalnow.com/content/tncms/assets/v3/editorial/6/65/6650a1cd-0a8c-5bc6-8858-e1d12940979a/6b26538cd15e4.image.jpg?resize=300%2C229",
+      "published": "2026-12-19 09:51:27",
+      "category": [
+        "top",
+        "business",
+        "technology"
+      ],
+      "country": [
+        "united states of america"
       ]
     }
   ]

@@ -1,35 +1,5 @@
 {
   "status": "success",
-  "totalResults": 2,
-  "results": [
-    {
-      "title": "Can facial massage really sculpt your face?",
-      "description": "With gua sha and face yoga, the quest for a sculpted face gets a non-invasive makeover",
-      "link": "https://www.livemint.com/mint-lounge/style/facial-sculpting-massage-yoga-lymphatic-drainage-11797500303893.html",
-      "source": "Mint",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/18/1600x900/logo/iStock-1187648916_1797577671346_Vpoo_1797577693249_njKW_5aadf04b-8d15-45d7-933d-68e2a3d49b25_IQSc.jpg",
-      "published": "2026-12-19 06:04:50",
-      "category": [
-        "health",
-        "top"
-      ],
-      "country": [
-        "india"
-      ]
-    },
-    {
-      "title": "Imlifidase Kidney Transplant Drug Misses FDA Approval Over Problems at a Third-Party Manufacturing Plant, Not Its Clinical Data",
-      "description": "The FDA declined to approve imlifidase in the current review cycle because of manufacturing deficiencies at a third-party facility, while identifying no clinical safety or effectiveness concerns.",
-      "link": "https://www.medicaldaily.com/fda-delays-imlifidase-kidney-transplant-approval-482593",
-      "source": "Medical Daily",
-      "image": "https://d.medicaldaily.com/en/full/490018/kidney-transplant-surgery.jpg?w=1600&h=900&q=88&f=afad8f7cea014a3f1d74573e787dba87",
-      "published": "2026-12-19 06:04:44",
-      "category": [
-        "health"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    }
-  ]
+  "totalResults": 0,
+  "results": []
 }

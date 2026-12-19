@@ -1,33 +1,47 @@
 {
   "status": "success",
-  "totalResults": 4,
+  "totalResults": 5,
   "results": [
     {
-      "title": "Mourners gather at funeral to remember Chinese chef fatally beaten in subway station",
-      "description": "Mourners have gathered in New York City for memorial services for Chinese chef Liang Jiecai.",
-      "link": "https://us.headtopics.com/news/mourners-gather-at-funeral-to-remember-chinese-chef-fatally-90858066",
-      "source": "Headtopics",
-      "image": "https://i.headtopics.com/images/2026/12/18/ksatnews/mourners-gather-at-funeral-to-remember-chinese-che-mourners-gather-at-funeral-to-remember-chinese-che-28C6B6F8D0143D11A848F40C102AA8C7-16x9.webp",
-      "published": "2026-12-18 13:53:00",
+      "title": "Mourners gather to honor slain Chef Jacky Liang at Brooklyn funeral; speakers to address public",
+      "description": "The family reiterated that after public speakers and memorial tributes, they would like a private farewell viewing and casket closing.",
+      "link": "https://www.wfla.com/news/national/mourners-gather-to-honor-slain-chef-jacky-liang-at-brooklyn-funeral-speakers-to-address-public/",
+      "source": "Wfla",
+      "image": "https://www.wfla.com/wp-content/uploads/sites/71/2026/12/JiecaiLiang-AP26352488071899.jpg?w=900",
+      "published": "2026-12-18 19:26:00",
       "category": [
-        "crime",
-        "top",
+        "politics",
+        "lifestyle",
+        "top"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "The Irish Times view on Trump and the Epstein files: Congress hits back",
+      "description": "US president was defeated in a battle he should never have taken on",
+      "link": "https://www.irishtimes.com/opinion/editorials/2026/12/18/the-irish-times-view-on-trump-and-the-epstein-files-congress-hits-back/",
+      "source": "The Irish Times",
+      "image": "https://www.irishtimes.com/resizer/v2/RBXFETYYD57UQMUUDFKNEXJ45A.jpg?auth=2237e5dcdc84d2d75433a42b9f1d885333c363c951c6fadb8b8bea23aacaf18d&smart=true&width=630&height=350",
+      "published": "2026-12-18 19:26:00",
+      "category": [
         "politics"
       ],
       "country": [
-        "united states of america"
+        "ireland"
       ]
     },
     {
-      "title": "Congress passes Moreno-led Chinese car ban, sends bill to Trump",
-      "description": null,
-      "link": "https://www.crainscleveland.com/news/ccl-moreno-chinese-car-ban-20261218/",
-      "source": "Crain's Cleveland Business",
-      "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/QWTfnp7WhOB9h5fEgE5e0PKdJ-w=/cloudfront-us-east-1.images.arcpublishing.com/crain/JNGSP63TPRGO5GVWZBKQ53LTIA.jpg",
-      "published": "2026-12-18 13:53:00",
+      "title": "13 Bizarre Christmas Laws You Never Knew Actually Existed",
+      "description": "These Christmas laws regulating what you can and can't do on the holiday may sound strange, but they're 100% real",
+      "link": "https://us.headtopics.com/news/13-bizarre-christmas-laws-you-never-knew-actually-existed-90866443",
+      "source": "Headtopics",
+      "image": "https://i.headtopics.com/images/2026/12/18/aollifestyle/13-bizarre-christmas-laws-you-never-knew-actually--13-bizarre-christmas-laws-you-never-knew-actually--148651F25F30CFC9C6377D3E7BE5F254-16x9.webp",
+      "published": "2026-12-18 19:26:00",
       "category": [
         "politics",
-        "technology",
+        "lifestyle",
         "top"
       ],
       "country": [
@@ -35,33 +49,34 @@
       ]
     },
     {
-      "title": "India brings back 314 fugitives from 43 countries since 2019: MHA data",
-      "description": "The data also lists 23 cases under other categories, 10 involving human trafficking and abduction, and five related to smuggling, fake currency, cybercrime and smuggling of contraband.",
-      "link": "https://www.deccanherald.com/india/india-brings-back-314-fugitives-from-43-countries-since-2019-mha-data-4259464",
-      "source": "Deccan Herald",
-      "image": "https://media.assettype.com/deccanherald/2025-11-08/wlsrytqk/deccanherald2025-05-29ssku4hgcdeccanherald2024-07a0b0a35e-8b5d-4021-be1a-e60f3d870ac0553816.avif?w=1200&h=675&auto=format%2Ccompress&fit=max&enlarge=true",
-      "published": "2026-12-18 13:53:00",
+      "title": "Brian Thompson's family, friends describe 'overwhelming grief' at sentencing of Luigi Mangione",
+      "description": "Brian Thompson's family members and friends delivered victim impact statements during Luigi Mangione's federal trial for the killing of the UnitedHealthcare CEO.",
+      "link": "https://us.headtopics.com/news/brian-thompson-s-family-friends-describe-overwhelming-90866438",
+      "source": "Headtopics",
+      "image": "https://i.headtopics.com/images/2026/12/18/abc7/brian-thompson-s-family-friends-describe-overwhelm-brian-thompson-s-family-friends-describe-overwhelm-A111401D7E531FA789D6EA412AE442C0-16x9.webp",
+      "published": "2026-12-18 19:26:00",
       "category": [
+        "crime",
         "politics",
         "top"
       ],
       "country": [
-        "india"
+        "united states of america"
       ]
     },
     {
-      "title": "Is Karnataka Congress challenging BJP or playing its politics? | South Central 106",
-      "description": "South Central examines the Karnataka Congress government\u2019s new bills, questioning its position on cow protection, civil liberties and the politics of competing with the BJP. It also looks at the Nipah virus outbreak in Telangana, why tracing the first case is crucial and what Kerala\u2019s experience with repeated outbreaks can teach other states.",
-      "link": "https://www.thenewsminute.com/podcasts/south-central/is-karnataka-congress-challenging-bjp-or-playing-its-politics-south-central-106",
-      "source": "The News Minute",
-      "image": "https://cf-images.assettype.com/thenewsminute/2026-12-18/eelvv598/SC-YT-4.jpg?w=1200&h=675&auto=format%2Ccompress&fit=max&enlarge=true",
-      "published": "2026-12-18 13:52:52",
+      "title": "DeWine needs to veto Substitute Senate Bill 113 once it reaches his desk",
+      "description": "If our representatives refuse to respect our rights, maybe we need a law to ban lame-duck sessions, writes Laura Rushton of Strongsville in a letter to the editor.",
+      "link": "https://www.cleveland.com/letters/2026/12/maybe-we-need-to-ban-ohio-lame-duck-sessions-after-this-years-shameful-performance.html",
+      "source": "Cleveland",
+      "image": "https://www.cleveland.com/resizer/v2/274H6B7ULBCIBCUTBFXKUYAT3I.JPG?auth=ab9653643067566059b8bca4651af2388b9eed89164cd407ba6598eb5a1218d8&smart=true&height=1200",
+      "published": "2026-12-18 19:25:57",
       "category": [
         "politics",
         "top"
       ],
       "country": [
-        "india"
+        "united states of america"
       ]
     }
   ]

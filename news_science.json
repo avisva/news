@@ -1,35 +1,5 @@
 {
   "status": "success",
-  "totalResults": 2,
-  "results": [
-    {
-      "title": "1Password Developer Tricked By Fake Recruiter, Exposes Customer Data To Hackers",
-      "description": "Cybercriminals are increasingly targeting firms through deceptive tactics, exemplified by a recent incident involving password manager 1Password.",
-      "link": "https://www.timesnownews.com/technology-science/1password-developer-tricked-by-fake-recruiter-exposes-customer-data-to-hackers-article-156695192",
-      "source": "Times Now News",
-      "image": "https://images.timesnownews.com/thumb/msid-156695189,thumbsize-54608,width-1280,height-720,resizemode-75/156695189.jpg",
-      "published": "2026-12-18 13:53:00",
-      "category": [
-        "science"
-      ],
-      "country": [
-        "india"
-      ]
-    },
-    {
-      "title": "Biowings Therapeutics Raises Over RMB 100 Million in Seed Financing to Develop Better Medicines Through AI Protein Engineering",
-      "description": null,
-      "link": "https://www.biospace.com/press-releases/biowings-therapeutics-raises-over-rmb-100-million-in-seed-financing-to-develop-better-medicines-through-ai-protein-engineering",
-      "source": "Biospace",
-      "image": "https://static.biospace.com/dims4/default/d32393a/2147483647/strip/true/crop/1120x630+40+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fk1-prod-biospace.s3.us-east-2.amazonaws.com%2Fbrightspot%2Fcc%2F88%2Fa9fddaf440db946b77e1d45d2e26%2Fbiospace-5.png",
-      "published": "2026-12-18 13:52:56",
-      "category": [
-        "top",
-        "science"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    }
-  ]
+  "totalResults": 0,
+  "results": []
 }

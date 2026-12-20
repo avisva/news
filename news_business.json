@@ -1,21 +1,54 @@
 {
   "status": "success",
-  "totalResults": 1,
+  "totalResults": 2,
   "results": [
     {
-      "title": "The last Saturday before Christmas means it\u2019s time for millions of people to go shopping",
-      "description": "NEW YORK (AP) \u2014 It\u2019s the last Saturday before Christmas. That means it\u2019s time for millions of Americans to go shopping. The retail industry calls...",
-      "link": "https://whdh.com/news/the-last-saturday-before-christmas-means-its-time-for-millions-of-people-to-go-shopping/",
-      "source": "Whdh Television",
-      "image": "https://whdh.com/wp-content/uploads/sites/3/2026/12/super-saturday.jpg?quality=60&strip=color",
-      "published": "2026-12-19 23:37:56",
+      "title": "China's diesel exports nearly treble y/y in November but slip for a second month",
+      "description": "China's diesel exports nearly trebled year on year to 1.13mn tonnes in November but fell for a second month as Beijing kept diesel at home.",
+      "link": "https://www.intellinews.com/chinas-diesel-exports-nearly-treble-y-y-in-november-but-slip-for-a-second-month/",
+      "source": "Bne Intellinews",
+      "image": "https://www.intellinews.com/wp-content/uploads/2026/12/Jennifer-Latuperisa-Andresen-Unsplash-Cropped.webp",
+      "published": "2026-12-20 04:48:47",
       "category": [
         "business",
-        "lifestyle",
         "top"
       ],
       "country": [
-        "united states of america"
+        "czech republic",
+        "poland",
+        "ukraine",
+        "hungary",
+        "turkmenistan",
+        "kyrgyzstan",
+        "kazakhstan",
+        "bulgaria",
+        "tajikistan",
+        "belarus",
+        "estonia",
+        "united kingdom",
+        "russia",
+        "moldova",
+        "uzbekistan",
+        "latvia",
+        "lithuania",
+        "azerbaijan",
+        "armenia",
+        "georgia",
+        "romania"
+      ]
+    },
+    {
+      "title": "India Trade Diplomacy Outcomes: Deals Meet Delivery",
+      "description": "India trade diplomacy outcomes advanced through EU signature and substantial conclusion of US negotiations. However, legal effect, funding and practical security delivery remain separate tests across the five selected developments.",
+      "link": "https://abclive.in/article/india-trade-diplomacy",
+      "source": "Abc Live",
+      "image": "https://abclive.in/wp-content/uploads/2026/12/india-trade-diplomacy-outcomes-edition-18.webp",
+      "published": "2026-12-20 04:48:23",
+      "category": [
+        "business"
+      ],
+      "country": [
+        "india"
       ]
     }
   ]

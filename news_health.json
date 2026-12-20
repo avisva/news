@@ -1,5 +1,22 @@
 {
   "status": "success",
-  "totalResults": 0,
-  "results": []
+  "totalResults": 1,
+  "results": [
+    {
+      "title": "Baltimore sued four drug companies in 2020 over an ingredient used in heartburn medicine, the city has secured $14 million in settlements and plans to spend $7.5 million on housing, children and student programmes",
+      "description": "Baltimore sued four drug companies in 2020 over an ingredient used in heartburn medicine, the city has secured $14 million in settlements and plans to spend $7.5 million on housing, children and student programmes",
+      "link": "https://timesofindia.indiatimes.com/world/us/baltimore-sued-four-drug-companies-in-2020-over-an-ingredient-used-in-heartburn-medicine-the-city-has-secured-14-million-in-settlements-and-plans-to-spend-7-5-million-on-housing-children-and-student-programmes/articleshow/136869061.cms",
+      "source": "The Times Of India",
+      "image": null,
+      "published": "2026-12-19 17:52:51",
+      "category": [
+        "business",
+        "health",
+        "top"
+      ],
+      "country": [
+        "india"
+      ]
+    }
+  ]
 }

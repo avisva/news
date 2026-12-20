@@ -1,5 +1,49 @@
 {
   "status": "success",
-  "totalResults": 0,
-  "results": []
+  "totalResults": 3,
+  "results": [
+    {
+      "title": "I built a zero-upload product demo studio that renders MP4s right inside your browser",
+      "description": "Every time I finish a UI feature, a PR, or a side project, I hit the same annoying gap: Static screenshots feel flat- people scroll right past them. Live screen recordings take 10 takes because of cursor jitter, notifications, or awkward pacing. Most demo tools want an account, upload your product screenshots to their servers, and lock clean exports behind a watermark or subscription. So I built Demo Board on Panegrid - a calm, zero-login workspace that turns plain screenshots into smooth product demos directly in your browser. (Drag and drop your Feature Tour .mp4 video right here in the dev.to editor) 3 ways to show what you built Click Walkthrough (panegrid.xyz/walkthrough) Drop multiple screens, place hotspots where a user would click, and let viewers step through your flow or export it as a self-contained HTML file or MP4. Feature Tour (panegrid.xyz/feature-tour) Drop a single UI screen, pin the key callouts, and export a guided pan-and-zoom tour with an animated end screen (your logo, product name, and CTA) plus optional calm background audio. Before & After (panegrid.xyz/before-after) Drop two screenshots - great for UI redesigns, CSS refactors, or bug-fix PRs and export an interactive wipe slider or comparison video. How it stays 100% client-side I wanted the tool to feel like a quiet desk utility: open the tab, finish your export, close the tab. Stack: Next.js, React, TypeScript, and Tailwind CSS. No backend rendering queue: Frames, camera pans, callout cards, and the end screen are composited locally in the browser and muxed directly into .mp4 on your machine using mp4-muxer. Zero uploads: Your screenshots never leave your tab (0 KB uploaded), and exports (Video, HTML, or Image) have no watermarks. Try it on your own screenshots It's free to use with no sign-up: panegrid.xyz/demos If you try it on a project or PR screenshot, I'd genuinely love to hear what felt smooth and what felt clunky, especially around export quality, pacing, or anything missing for dev workflows.",
+      "link": "https://dev.to/itssumitagarwal/i-built-a-zero-upload-product-demo-studio-that-renders-mp4s-right-inside-your-browser-51",
+      "source": "Dev Community",
+      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmgtr3bldd825i2ngk51h.png",
+      "published": "2026-12-20 08:25:53",
+      "category": [
+        "technology"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Electronic result template has same legal status as form EC8A \u2014 Amupitan",
+      "description": "INEC Chairman, Joash Amupitan, has assured stakeholders that the manually completed Polling Unit, PU, result sheet \u2014 Form EC8A, and its electronic version \u2014 form EEC8A, have same legal status and purpose. The piece of information is in a statement issued by the commission\u2019s Director, Voter Education, Victoria Eta-Messi, on Saturday in Abuja. She stated [\u2026] The post Electronic result template has same legal status as form EC8A \u2014 Amupitan appeared first on Daily Nigerian.",
+      "link": "https://dailynigerian.com/electronic-result-template/",
+      "source": "Daily Nigerian News",
+      "image": "https://i1.wp.com/dailynigerian.com/wp-content/uploads/2026/11/FB_IMG_1794504660233.jpg?quality=80&ssl=1",
+      "published": "2026-12-20 08:25:48",
+      "category": [
+        "top",
+        "technology"
+      ],
+      "country": [
+        "nigeria"
+      ]
+    },
+    {
+      "title": "Trump Wants AI to Take Control of US Skies, Taking Over Duties of Human Air Traffic Controllers",
+      "description": "The Trump administration is exploring AI-controlled air traffic, with human controllers potentially stepping in only when necessary, sparking safety concerns.",
+      "link": "https://www.ibtimes.sg/trump-wants-ai-take-control-us-skies-taking-over-duties-human-air-traffic-controllers-97792",
+      "source": "International Business Times",
+      "image": "https://cdn.data.ibtimes.sg/en/full/101187/trump-administration-exploring-ai-controlled-air-traffic-human-controllers-potentially-stepping.jpg?w=1200&h=630?q=60",
+      "published": "2026-12-20 08:25:38",
+      "category": [
+        "technology"
+      ],
+      "country": [
+        "singapore"
+      ]
+    }
+  ]
 }

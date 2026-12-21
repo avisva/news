@@ -1,37 +1,63 @@
 {
   "status": "success",
-  "totalResults": 2,
+  "totalResults": 4,
   "results": [
     {
-      "title": "Gimhae Jangyu Bus Terminal Opens Dec. 28 After 2-Year-9-Month Delay",
-      "description": "Gimhae's Jangyu Bus Terminal opens Dec. 28, two years and nine months after completion, starting with the Busan Haeundae route.",
-      "link": "https://en.sedaily.com/society/2026/12/21/gimhae-jangyu-bus-terminal-opens-dec-28-after-2-year-9",
-      "source": "\uc11c\uc6b8\uacbd\uc81c",
-      "image": "https://wimg.sedaily.com/news/cms/2026/12/21/news-p.v1.20261221.7c2c364011c44fbd95dfbcccdcdaeb54_P1.jpg",
-      "published": "2026-12-21 04:36:48",
+      "title": "MatrixSpace Selected as Finalist in U.S. Army's xTech C-UAS Fly Away Kit Competition",
+      "description": "Collaboration with CACI delivers rapidly deployable, end-to-end counter-drone capability for expeditionary forces BURLINGTON, Mass., Dec. 21, 2026 /PRNewswire/ -- MatrixSpace, a leader in portable AI-enabled radar for counter-drone solutions, is a finalist in the U.S. Army's G-TEAD...",
+      "link": "https://www.prnewswire.com/news-releases/matrixspace-selected-as-finalist-in-us-armys-xtech-c-uas-fly-away-kit-competition-302972352.html",
+      "source": "Pr Newswire",
+      "image": "https://mmx.prnewswire.com/media/MS1761014/MatrixSpace-Logo-Center-Stacked-Color-CMYK-Logo.jpg?id=OA3139750&p=original",
+      "published": "2026-12-21 11:26:00",
       "category": [
-        "business",
         "top",
         "technology"
       ],
       "country": [
-        "south korea"
+        "united states of america"
       ]
     },
     {
-      "title": "Over 62% Return In One Year: This Auto Component Stock Hits Fresh 52-Week High. Here's Why",
-      "description": "Belrise Industries has advanced 12% over the past week, 10% in two weeks, 12% in a month, 9% in three months and 10% in six months. It is up 43% so far in 2026 and 62% over the past year.",
-      "link": "https://www.ndtvprofit.com/markets/over-62-percent-return-in-one-year-this-auto-component-stock-belrise-industries-share-price-today-zooms-11-percent-hit-fresh-52-week-high-heres-why-se-12492456",
-      "source": "Ndtv",
-      "image": "https://c.ndtvimg.com/2026-08/vjm7r1ag_belrise-industries_625x300_13_August_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "published": "2026-12-21 04:36:44",
+      "title": "Shared Rural Network celebrates \u2018landmark year\u2019 for rural connectivity",
+      "description": "2026 ends with \u00a35bn UK mobile upgrade programme delivering 183 government-funded mast upgrades and moving closer to completing upgrades to 190 emergency masts early in 2027",
+      "link": "https://www.computerweekly.com/news/366656007/Shared-Rural-Network-celebrates-landmark-year-for-rural-connectivity",
+      "source": "Computerweekly News",
+      "image": "https://cdn.ttgtmedia.com/visuals/ComputerWeekly/HeroImages/rural-broadband-farming-Dmitry-Kovalchuk-adobe.jpg",
+      "published": "2026-12-21 11:26:00",
       "category": [
-        "business",
+        "technology"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "MatrixSpace Selected as Finalist in U.S. Army\u2019s xTech C-UAS Fly Away Kit Competition",
+      "description": "Collaboration with CACI delivers rapidly deployable, end-to-end counter-drone capability for expeditionary forces BURLINGTON, Mass., Dec. 21, 2026 /PRNewswire/ \u2014 MatrixSpace, a leader in portable AI-enabled radar for counter-drone solutions, is a finalist in the U.S. Army\u2019s G-TEAD SETAF-AF ACE 27-01: C-UAS Fly Away Kit competition powered by xTech. MatrixSpace receives a $25,000 award and advances to [\u2026]",
+      "link": "https://nynewsly.com/matrixspace-selected-as-finalist-in-u-s-armys-xtech-c-uas-fly-away-kit-competition/78581/",
+      "source": "Ny Newsly",
+      "image": "https://nynewsly.com/wp-content/themes/publisher/images/default-thumb/large.png",
+      "published": "2026-12-21 11:26:00",
+      "category": [
         "top",
         "technology"
       ],
       "country": [
-        "india"
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Don't Dump conversations.json Into Obsidian \u2014 How to Export Clean AI Chats (100% Local)",
+      "description": "If you are cancelling ChatGPT Plus (or bouncing between ChatGPT, Claude, and Gemini) and you request an official data export, you end up with a massive .zip file full of raw conversations.json and .dat attachments. Dumping hundreds of raw, unedited chat threads straight into your Obsidian vault ruins search, pollutes backlinks, and turns your Second Brain into a landfill. Here is the clean, zero-coding workflow to extract only the conversations worth keeping \u2014 and move active context cleanly between AI models without touching a cloud server. Why Raw JSON Exports Break Obsidian Workflows Zero signal-to-noise filtering: One-off recipe questions and dead-end debugging turns get mixed right next to deep research notes. Broken Markdown structure: Raw JSON escapes newlines, drops clean heading hierarchy, and hides code blocks inside nested tree nodes. Slow turnaround: Waiting hours for an official ZIP export link doesn't help when you need to continue one important thread in Claude or Gemini right now. The Selective Markdown Workflow (3 Minutes Per Active Project) Instead of importing everything, keep a lightweight AI Inbox/ folder in Obsidian and save only active decisions and reusable answers as clean .md notes: Export only the thread that matters (not your entire 2-year history). Preserve headings, lists, and code fences so Obsidian renders it natively on day one. Add a 3-line YAML frontmatter block (source, topic, status: active) so you can query all ongoing AI projects in one view. One-Click Export & Cross-AI Relay (Free Core Extension) To skip manual copy-pasting and messy JSON scripts altogether, I built ContextRelay (v2.3.0 is now live on the Chrome Web Store and Edge Add-ons): Clean Markdown export for Obsidian & Notion: Turn any ChatGPT, Claude, Gemini, or DeepSeek thread into a readable .md file in one click. 1-click cross-AI handoff: Hit a usage cap or switching tools mid-project? Package your active context and continue in another model instantly. 100% local in your browser: No account required, no API keys, and zero server uploads. Get Started (Including 50% Off Launch Special) Install Free on Chrome Web Store (v2.3.0): https://chromewebstore.google.com/detail/contextrelay-%E2%80%94-cross-ai-h/bjoecgeoinplbmomkjgmhoookiconahp Free Obsidian AI Vault Starter Kit ($0+): https://zibotastic.gumroad.com/l/fnohkm ContextRelay Pro Lifetime \u2014 50% Off Early Bird ($9.50 one-time, reg. $19, code LAUNCH50, first 10 spots): https://zibotastic.gumroad.com/l/contextrelay-lifetime/LAUNCH50 How are you keeping old AI chats out of your main Obsidian notes? Are you filtering manually or keeping a separate archive folder?",
+      "link": "https://dev.to/zibo_836062585e4e9cfcee32/dont-dump-conversationsjson-into-obsidian-how-to-export-clean-ai-chats-100-local-1aid",
+      "source": "Dev Community",
+      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp16gxevvogmtgu33x2w0.png",
+      "published": "2026-12-21 11:25:50",
+      "category": [
+        "technology"
+      ],
+      "country": [
+        "united states of america"
       ]
     }
   ]

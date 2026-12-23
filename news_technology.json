@@ -1,21 +1,51 @@
 {
   "status": "success",
-  "totalResults": 1,
+  "totalResults": 3,
   "results": [
     {
-      "title": "China vows retaliation for new U.S. curbs on exports of advanced computer chips",
-      "description": "China plans retaliatory action against new congressional legislation restricting U.S. exports of advanced semiconductors, the Chinese Commerce Ministry said Tuesday.",
-      "link": "https://www.washingtontimes.com/news/2026/dec/22/china-vows-retaliation-new-us-curbs-exports-advanced-computer-chips/",
-      "source": "The Washington Times",
-      "image": "https://twt-thumbs.washtimes.com/media/image/2026/04/25/China_Auto_Show_81819_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-      "published": "2026-12-22 20:18:00",
+      "title": "GAC CARE+ Officially Launches in Thailand, Redefining Full-Lifecycle Worry-Free Mobility",
+      "description": "BANGKOK, Dec. 22, 2026 /PRNewswire/ -- In 2026, the 43rd Thailand International Motor Expo opened in Bangkok. At the event, Andrew Wang, General Manager of GAC Thailand, delivered a speech marking the official launch of GAC's global service brand, GAC CARE+, in Thailand. He also announced...",
+      "link": "https://www.prnewswire.co.uk/news-releases/gac-care-officially-launches-in-thailand-redefining-full-lifecycle-worry-free-mobility-302974178.html",
+      "source": "Pr Newswire Uk",
+      "image": "https://mmx.prnewswire.com/media/MS2057997/20261222220933EST_image_1.jpg?id=OA3142866&p=original",
+      "published": "2026-12-23 04:16:00",
+      "category": [
+        "business",
+        "technology"
+      ],
+      "country": [
+        "united kingdom"
+      ]
+    },
+    {
+      "title": "US senator questions ICE officer training",
+      "description": "Digital Desk | Washington, Dec 23 (IANS) A senior US senator has demanded answers from Homeland Security Secretary Markwayne Mullin after an internal government investigation found that...",
+      "link": "https://bhaskarlive.in/international/us-senator-questions-ice-officer-training-2182174",
+      "source": "Bhaskarlive",
+      "image": "https://assets.bhaskarlive.in/h-upload/2026/12/23/1449883-202612234057727.webp",
+      "published": "2026-12-23 04:15:59",
       "category": [
         "top",
         "technology",
         "politics"
       ],
       "country": [
-        "united states of america"
+        "india"
+      ]
+    },
+    {
+      "title": "REDMI Turbo 6 Pro Max Leak Reveals 7-Inch 2K Display, 200MP Camera and 10,000mAh Battery",
+      "description": "REDMI could be preparing one of its most ambitious performance smartphones yet. The rumored REDMI Turbo 6 Pro Max has reportedly surfaced with a combination of high-end hardware, including a massive 7-inch 2K display, a 200MP main camera and a battery in the 10,000mAh class. According to information shared by Chinese tipster Digital Chat Station, [...] The post REDMI Turbo 6 Pro Max Leak Reveals 7-Inch 2K Display, 200MP Camera and 10,000mAh Battery appeared first on IGeeKphone China Phone, Tablet PC, VR, RC Drone News, Reviews.",
+      "link": "https://www.igeekphone.com/redmi-turbo-6-pro-max-leak-reveals-7-inch-2k-display-200mp-camera-and-10000mah-battery/",
+      "source": "Igeekphone China Phone, Tablet Pc, Vr, Rc Drone Ne",
+      "image": "https://www.igeekphone.com/wp-content/uploads/2026/12/S349d786e-fa74-4913-97c3-f8dc1.jpg",
+      "published": "2026-12-23 04:15:36",
+      "category": [
+        "top",
+        "technology"
+      ],
+      "country": [
+        "china"
       ]
     }
   ]

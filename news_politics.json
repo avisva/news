@@ -1,19 +1,53 @@
 {
   "status": "success",
-  "totalResults": 1,
+  "totalResults": 3,
   "results": [
     {
-      "title": "Editorial cartoon for Tuesday, Dec. 22, 2026",
-      "description": "AI is even influencing Christmas, opines editorial cartoonist John Darkow",
-      "link": "https://www.duluthnewstribune.com/opinion/cartoons/editorial-cartoon-for-tuesday-dec-22-2026",
-      "source": "Duluth News Tribune",
-      "image": "https://cdn.forumcomm.com/dims4/default/62cf4a2/2147483647/resize/800x/quality/90/?url=https%3A%2F%2Fforum-communications-production-web.s3.us-west-2.amazonaws.com%2Fbrightspot%2F39%2F72%2Fbf79b8194b9487a8d331f75a17b8%2F122226-op-dnt-dailytoon.jpg",
-      "published": "2026-12-22 13:00:00",
+      "title": "\u2018She\u2019s Made Coming to Work Miserable\u2019: Employee Refuses to Donate PTO to Coworker Who Bullied Them for Years After Manager Steps In",
+      "description": "A Reddit user posted to the subreddit r/PickAorB on Dec. 21, asking other users for advice about a situation involving a coworker they haven\u2019t gotten along with. At the time of publication, the post had garnered 386 upvotes and 331 comments. Reddit user u/vivian_banshee03 explained that their coworker had spent years telling them they couldn\u2019t\u2026 Sign up to receive the Daily Dot\u2019s Internet Insider newsletter for urgent news from the frontline of online. The post \u2018She\u2019s Made Coming to Work Miserable\u2019: Employee Refuses to Donate PTO to Coworker Who Bullied Them for Years After Manager Steps In appeared first on The Daily Dot.",
+      "link": "https://dailydot.com/shes-made-coming-to-work-miserable-employee-refuses-to-donate-pto-to-coworker-who-bullied-them-for-years-after-manager-steps-in/",
+      "source": "The Daily Dot",
+      "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/DD362.png?w=564",
+      "published": "2026-12-22 20:18:00",
       "category": [
+        "business",
+        "top",
         "politics"
       ],
       "country": [
         "united states of america"
+      ]
+    },
+    {
+      "title": "China vows retaliation for new U.S. curbs on exports of advanced computer chips",
+      "description": "China plans retaliatory action against new congressional legislation restricting U.S. exports of advanced semiconductors, the Chinese Commerce Ministry said Tuesday.",
+      "link": "https://www.washingtontimes.com/news/2026/dec/22/china-vows-retaliation-new-us-curbs-exports-advanced-computer-chips/",
+      "source": "The Washington Times",
+      "image": "https://twt-thumbs.washtimes.com/media/image/2026/04/25/China_Auto_Show_81819_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+      "published": "2026-12-22 20:18:00",
+      "category": [
+        "top",
+        "technology",
+        "politics"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "\u2018Extraordinarily positive\u2019 response to Rape Crisis Centre\u2019s WhatsApp service",
+      "description": "New WhatsApp text support service, launched on Tuesday, is designed to make it easier for people affected by sexual violence to 'seek help discreetly, even when surrounded by family and friends'",
+      "link": "https://www.irishexaminer.com/news/arid-41953933.html",
+      "source": "Irish Examiner",
+      "image": "https://www.irishexaminer.com/cms_media/module_img/10662/5331430_2_articlelarge_2.69143044.jpg.jpg",
+      "published": "2026-12-22 20:18:00",
+      "category": [
+        "top",
+        "lifestyle",
+        "politics"
+      ],
+      "country": [
+        "ireland"
       ]
     }
   ]

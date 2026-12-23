@@ -1,5 +1,36 @@
 {
   "status": "success",
-  "totalResults": 0,
-  "results": []
+  "totalResults": 2,
+  "results": [
+    {
+      "title": "US Diabetes Guidelines Prioritize Weight-Loss Drugs Over Metformin As First-Line Treatment",
+      "description": "WASHINGTON (dpa-AFX) - The American Diabetes Association or ADA has updated its diabetes treatment recommendations, placing GLP-1 receptor agonists and SGLT2 inhibitors ahead of metformin as prefe...",
+      "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70452873-us-diabetes-guidelines-prioritize-weight-loss-drugs-over-metformin-as-first-line-treatment-020.htm",
+      "source": "Finanznachrichten.de",
+      "image": "https://www.finanznachrichten.de/content/g/fb.png",
+      "published": "2026-12-22 20:18:00",
+      "category": [
+        "top",
+        "health"
+      ],
+      "country": [
+        "germany"
+      ]
+    },
+    {
+      "title": "Does Cooking At Home Lower Dementia Risk?",
+      "description": "WASHINGTON (dpa-AFX) - A new study from Japan explored whether regular cooking at home could lower the risk of dementia among older adults. To study the possible connection between cooking habits a...",
+      "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70452872-does-cooking-at-home-lower-dementia-risk-020.htm",
+      "source": "Finanznachrichten.de",
+      "image": "https://www.finanznachrichten.de/content/g/fb.png",
+      "published": "2026-12-22 20:18:00",
+      "category": [
+        "top",
+        "health"
+      ],
+      "country": [
+        "germany"
+      ]
+    }
+  ]
 }

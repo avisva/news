@@ -1,33 +1,47 @@
 {
   "status": "success",
-  "totalResults": 2,
+  "totalResults": 3,
   "results": [
     {
-      "title": "Trabzonspor close in on Richarlison as Spurs prepare to cut ties",
-      "description": "Tottenham Hotspur have reached an agreement with Trabzonspor over the transfer of Brazil international forward Richarlison, with the Turkish club set to pay up to 12 million euros...",
-      "link": "https://www.dailysabah.com/sports/football/trabzonspor-close-in-on-richarlison-as-spurs-prepare-to-cut-ties",
-      "source": "Daily Sabah",
-      "image": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/22/475986.jpg",
-      "published": "2026-12-22 08:11:00",
+      "title": "The Fed expects inflation to cool in 2027. But it was wrong about 2026.",
+      "description": "Federal Reserve officials expect inflation to ease to 2.4 percent in 2027. That's the same forecast they made for 2026 before the war with Iran and the AI boom pushed the rate closer to 3.7 percent.",
+      "link": "https://www.washingtonpost.com/business/2026/12/22/fed-2027-inflation-forecast-will-24-percent-projection-hold/",
+      "source": "The Washington Post",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2FTUVKTWGWBC5CG6VZTWY6RU6H4E_size-normalized.jpg&w=1600&h=900",
+      "published": "2026-12-22 13:00:00",
       "category": [
         "sports"
       ],
       "country": [
-        "turkey"
+        "united states of america"
       ]
     },
     {
-      "title": "Unbeaten Colombo FC stage late comeback to beat Red Star",
-      "description": "Colombo FC continued their unbeaten run in the FFSL Super League 2025/26 Super Six round with a thrilling 2\u20131 victory over Red Star SC last Saturday (19) at the Sugathadasa Stadium in Colombo.",
-      "link": "https://www.dailymirror.lk/sports/Unbeaten-Colombo-FC-stage-late-comeback-to-beat-Red-Star/244-357891",
-      "source": "Daily Mirror",
-      "image": null,
-      "published": "2026-12-22 08:11:00",
+      "title": "Winners & Standouts: 10 NFL Rookies Who Dominated Week 15",
+      "description": "Week 15 in the NFL featured huge performances from the 2026 NFL Draft rookie class, so we've identified the 10 biggest standouts and winners.",
+      "link": "https://www.si.com/nfl/draft/onsi/news/winners-standouts-10-nfl-rookies-who-dominated-week-15",
+      "source": "Sports Illustrated",
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_4120,h_2317,x_0,y_139/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/nfl_draft_on_si/01mac4agjg5xpmhvez3v.jpg",
+      "published": "2026-12-22 13:00:00",
       "category": [
         "sports"
       ],
       "country": [
-        "sri lanka"
+        "united states of america"
+      ]
+    },
+    {
+      "title": "The Grizzlies Are Winning Again. Why are the Pelicans Still Starting Over?",
+      "description": "The Grizzlies' resurgence reveals how two similar NBA markets have produced vastly different outcomes through roster construction, player development, and organizational leadership.",
+      "link": "https://www.si.com/nba/pelicans/onsi/the-grizzlies-are-winning-again-why-are-the-pelicans-still-starting-over",
+      "source": "Sports Illustrated",
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2597,h_1460,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/pelicans_scoop/01mae46tgdt9wwq9hn62.jpg",
+      "published": "2026-12-22 13:00:00",
+      "category": [
+        "sports"
+      ],
+      "country": [
+        "united states of america"
       ]
     }
   ]

@@ -1,32 +1,169 @@
 {
   "status": "success",
-  "totalResults": 17,
+  "totalResults": 14,
   "results": [
     {
-      "title": "DKBA Chief Vows to Crack Down on Telecom Scams Amid International Sanctions",
-      "description": "Democratic Karen Benevolent Army (DKBA) Commander-in-Chief Gen. Saw Shwe Wah has pledged to crack down on online telecom scams as the group faces international sanctions over alleged links to cyberfraud and human trafficking.",
-      "link": "https://www.bnionline.net/en/news/dkba-chief-vows-crack-down-telecom-scams-amid-international-sanctions",
-      "source": "Burma News International",
-      "image": "https://www.bnionline.net/sites/bnionline.net/files/news-images/122326_kic_eng_1.jpeg",
-      "published": "2026-12-23 14:13:00",
+      "title": "Fatal shooting in Birmingham ruled justified; suspects charged with felony murder",
+      "description": "A fatal shooting of a Birmingham man on Friday evening has been ruled justified.",
+      "link": "https://www.alabamas42.com/news/crime/fatal-shooting-in-birmingham-ruled-justified-suspects-charged-with-felony-murder/",
+      "source": "Cbs 42",
+      "image": "https://www.alabamas42.com/wp-content/uploads/sites/81/2026/12/1000014524.jpg?w=900",
+      "published": "2026-12-23 21:48:58",
+      "category": [
+        "crime",
+        "top"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Blue Cross brakes Christian Ebere's departure and blends his attack towards the tricampeonato",
+      "description": "The manager Math\u00edas Cardacio assured that the Nigerian forward enters plans for the 2027 Closure and praised the great moment of the Toro Fern\u00e1ndez",
+      "link": "https://www.news247plus.com/news/Sports/blue-cross-brakes-christian-ebere-s-departure-and-blends-his-attack-towards-the-tricampeonato-66236",
+      "source": "News247plus - Only News That Matters",
+      "image": "https://www.news247plus.com/images/66236/blue-cross-brakes-christian-ebere-s-departure-and-blends-his-attack-towards-the-tricampeonato-news-image-66236.webp",
+      "published": "2026-12-23 21:48:56",
+      "category": [
+        "top",
+        "sports"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "Coronado Water-Contact Advisories Listed At Five Beach And Bay Stations",
+      "description": null,
+      "link": "https://patch.com/california/coronado/coronado-water-contact-advisories-listed-five-beach-bay-stations",
+      "source": "Patch",
+      "image": null,
+      "published": "2026-12-23 21:48:54",
+      "category": [
+        "top",
+        "environment"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "US/China trade: an update on where things stand after the 6-month Busan Agreement extension",
+      "description": null,
+      "link": "https://vitalknowledge.net/article/2026/12/23/us-china-trade-an-update-on-where-things-stand-after-the-6-month-busan-agreement-extension",
+      "source": "Vital Knowledge",
+      "image": "https://vitalknowledge.net/assets/images/meta_logo.png",
+      "published": "2026-12-23 21:48:48",
+      "category": [
+        "top",
+        "business"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "WATCH LIVE: Frisco Bowl - Liberty vs. New Mexico",
+      "description": null,
+      "link": "https://www.tsn.ca/wires/article/watch-live-frisco-bowl-liberty-vs-new-mexico/",
+      "source": "Tsn",
+      "image": "https://www.tsn.ca/resizer/v2/EO7FUCFESGEOFUQMXEOZF7IAGU.jpg?auth=1e130c38be788f39a836bd4bcd0eb2cebc841394b701f9935a5eaed2ced9eb3a&smart=true&width=1400&height=933",
+      "published": "2026-12-23 21:48:44",
+      "category": [
+        "top",
+        "sports"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Fountain Valley City Hall Public Restrooms Reopen After Renovations",
+      "description": null,
+      "link": "https://patch.com/california/fountainvalley/fountain-valley-city-hall-public-restrooms-reopen-after-renovations",
+      "source": "Patch",
+      "image": null,
+      "published": "2026-12-23 21:48:44",
+      "category": [
+        "crime",
+        "top",
+        "business"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Alton Ronald Clark",
+      "description": "Alton Ronald Clark passed away on December 17, 2026",
+      "link": "https://www.suffolknewsherald.com/obituaries/alton-ronald-clark-9eb77065",
+      "source": "The Suffolk News-herald",
+      "image": "https://public-assets-prod.pubgen.ai/brand_c81e7f2b-dd5a-43f1-b936-5423fd3e43c4/asset_44fd97e0-ff46-4a10-b003-34960ec57f5c.jpg",
+      "published": "2026-12-23 21:48:42",
+      "category": [
+        "crime",
+        "top",
+        "lifestyle"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Running back Saquon Barkley placed on injured reserve, ending injury-plagued 2026 season",
+      "description": "Barkley suffered through an injury-plagued 2026 season but was one of the team's most dependable offensive performers when healthy.",
+      "link": "https://www.inquirer.com/eagles/saquon-barkley-injured-reserve-2026-season-20261223.html",
+      "source": "Inquirer",
+      "image": "https://www.inquirer.com/resizer/v2/7OWIYAXUORHLNDNATIWCMDNXCQ.jpg?auth=693306071edc6bf32774514337ee4f760881378fc61f5df7fa8411279aec976e&width=760&height=507&smart=true",
+      "published": "2026-12-23 21:48:41",
+      "category": [
+        "top",
+        "sports"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Multimedia Group rolls out Christmas live chicken discount sales on December 24 and 25",
+      "description": "The Multimedia Group Limited, in partnership with the Greater Accra Poultry Farmers Association, is set to hold a two-day live chicken discount sales event ahead of Christmas.",
+      "link": "https://www.myjoyonline.com/multimedia-group-rolls-out-christmas-live-chicken-discount-sales-on-december-24-and-25/",
+      "source": "Myjoyonline",
+      "image": "https://www.myjoyonline.com/wp-content/uploads/2026/12/group-of-brown-and-white-chickens-1024x682.jpg",
+      "published": "2026-12-23 21:48:33",
+      "category": [
+        "top",
+        "business"
+      ],
+      "country": [
+        "ghana"
+      ]
+    },
+    {
+      "title": "London city politician revives push for downtown transit hub",
+      "description": "Coun. David Ferreira says a lot near the Via Rail station could work as a transportation hub for local and regional public transit users.",
+      "link": "https://lfpress.com/news/london-city-hall/london-city-politician-revives-push-for-downtown-transit-hub/",
+      "source": "Lfpress",
+      "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/06/Ldn20260210MH0028-copy.LF_.jpg",
+      "published": "2026-12-23 21:48:33",
       "category": [
         "technology",
         "top",
-        "politics"
+        "business"
       ],
       "country": [
-        "myanmar"
+        "canada"
       ]
     },
     {
-      "title": "TL TEST KITCHEN: Christmas cookies NOT from scratch",
-      "description": "For more than half a century, I\u2019ve been baking Christmas cookies from scratch. Not the Carl Sagan \u201cfrom scratch,\u201d mind you, that\u2019s impossible. The late astronomer once said \u201cIf you wish to make an apple pie from scratch, you must first invent the universe.\u201d",
-      "link": "https://www.timesleader.com/features/1772368/tl-test-kitchen-christmas-cookies-not-from-scratch",
-      "source": "Times Leader",
-      "image": "https://www.timesleader.com/wp-content/uploads/2026/12/132878600_web1_cookies-1.webp",
-      "published": "2026-12-23 14:13:00",
+      "title": "Elon Musk Sparks Uproar With Baffling Confession on Ukraine",
+      "description": "Elon Musk is under fire after his aerospace manufacturing firm finally addressed why it restricted Ukraine\u2019s use of a military-grade communication system amid Russian attacks. SpaceX, which owns and operates the satellite internet company Starlink, said it decided to restrict speeds after learning that Ukraine was using the service for offensive drone strikes in violation of the contract terms with the U.S. government. Read more at The Daily Beast.",
+      "link": "https://www.thedailybeast.com/elon-musk-sparks-uproar-with-baffling-confession-on-ukraine",
+      "source": "The Daily Beast",
+      "image": "https://thedailybeast-thedailybeast-prod.web.arc-cdn.net/resizer/v2/XW5F7MM3VRAHXE4DNL6YMZ6UTE.JPG?auth=1a1a21e3046dcfd6ba5dc80d067dd98c87a76ef11109b18df0a3d394949a8af1&smart=true&width=5596&height=3148",
+      "published": "2026-12-23 21:48:29",
       "category": [
-        "food",
+        "technology",
         "top"
       ],
       "country": [
@@ -34,74 +171,15 @@
       ]
     },
     {
-      "title": "Obituary and funeral service: Roger Chestnut, 75, of Monroe",
-      "description": "Roger Chestnut, age 75 of Monroe, passed away on Saturday, December 19, 2026. A funeral service will be held at 1:00 PM on Wednesday, December 23, 2026, in the Monroe",
-      "link": "https://www.waltontribune.com/monroelocal/obituary-and-funeral-service-roger-chestnut-75-of-monroe/article_557508dc-c29a-4c0b-8730-718733d8f7e0.html",
-      "source": "Waltontribune.com",
-      "image": "https://bloximages.chicago2.vip.townnews.com/waltontribune.com/content/tncms/assets/v3/editorial/8/40/840800eb-2c1b-45e3-9073-94edf3d31000/6b2bd7188cce7.image.webp?resize=200%2C200",
-      "published": "2026-12-23 14:13:00",
-      "category": [
-        "crime",
-        "top"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Marcos' son will not block renewed attempt to impeach father",
-      "description": "MANILA, Philippines \u2014 House of Representatives Majority Leader Sandro Marcos said on Wednesday that he woould not block any renewed attempt to impeach his father, President Ferdinand Marcos Jr., next year. The Ilocos Norte representative\u2019s statement comes after the Makabayan bloc in the House bared plans to file another impeachment complaint against the chief executive. \u201cThat\u2019s their prerogative, they can do whatever they want. If they feel that they have to, it\u2019s okay,\u201d Marcos told reporters. \u201cIn my capacity as majority leader, hindi ko sila pipigilan (I will not stop them). We have to make sure that the impeachment complaint is heard,\u201d he added. The Makabayan bloc previously endorsed the impeachment complaint filed by former Gabriela Partylist representative Liza Maza and her allies. However, the complaint, along with a separate complaint filed by lawyer Andre de Jesus, was dismissed by the House Committee on Justice on Feb. 4, 2026, for insufficiency in substance. Marcos inhibited himself from participating in the proceedings.",
-      "link": "https://www.manilatimes.net/2026/12/23/news/marcos-son-will-not-block-renewed-attempt-to-impeach-father/2496972",
-      "source": "The Manila Times",
-      "image": null,
-      "published": "2026-12-23 14:13:00",
+      "title": "Renovating a Bathroom in a Rental or Investment Apartment: Smart Choices for Landlords",
+      "description": "Many Finns own a rental apartment as an investment, and bathrooms are one of the most important factors in both tenant satisfaction and property value. A worn bathroom can make an apartment harder to rent and increase the risk of costly water damage, while a well-renovated one attracts reliable tenants and protects the investment. But renovating a rental bathroom is different from renovating your own: durability, maintenance costs and rental downtime matter more than personal taste. This guide explains how landlords can plan smart bathroom renovations in rental and investment apartments.",
+      "link": "https://filmdaily.co/lifestyle/renovating-a-bathroom-in-a-rental-or-investment-apartment-smart-choices-for-landlords/",
+      "source": "Film Daily",
+      "image": "https://filmdaily.co/wp-content/uploads/2026/12/hartsipinnoitus-puulaatta-kalanruoto-turku.webp",
+      "published": "2026-12-23 21:48:29",
       "category": [
         "top",
-        "politics"
-      ],
-      "country": [
-        "philippines"
-      ]
-    },
-    {
-      "title": "Tom Farrell handed Munster start, Joey Carbery to make Thomond return",
-      "description": "Scotland international out-half Ross Thompson joined the province on loan this week and is set for his Munster debut as a replacement.",
-      "link": "https://www.irishexaminer.com/sport/rugby/arid-41954167.html",
-      "source": "Irish Examiner",
-      "image": "https://www.irishexaminer.com/cms_media/module_img/10663/5331931_3_articlelarge_96489_3099774.jpg",
-      "published": "2026-12-23 14:13:00",
-      "category": [
-        "top",
-        "sports"
-      ],
-      "country": [
-        "ireland"
-      ]
-    },
-    {
-      "title": "Former rugby international forced to retire with immediate effect over heart problems",
-      "description": "France international Hassane Kolingar has been forced to retire from professional rugby at just 28 after suffering repeated heart problems, bringing his Racing 92 career to an immediate end. The loosehead prop has called time on his career following several episodes of ventricular tachycardia, a pot...",
-      "link": "https://www.ruck.co.uk/france-rugby-news/former-rugby-international-forced-to-retire-with-immediate-effect-over-heart-problems",
-      "source": "Ruck",
-      "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fruck-co-uk%2Fimages%2F2026-12%2Fhassane-kolingar-6b2bd64235ef4.jpg",
-      "published": "2026-12-23 14:13:00",
-      "category": [
-        "top",
-        "sports"
-      ],
-      "country": [
-        "united kingdom"
-      ]
-    },
-    {
-      "title": "Retail traders flock to Xerox, Kodak as cyberattack fears revive analog bets",
-      "description": "* Xerox shares more than double in four sessions * About 47.5% of Xerox free float is sold short, Ortex data shows * Kodak return to microfilm after exiting the business in 2011 By Medha Singh Dec 23",
-      "link": "https://buffalonews.com/news/nation-world/business/article_41113030-55c7-5214-8994-9abedf88ed56.html",
-      "source": "Buffalonews",
-      "image": "https://bloximages.chicago2.vip.townnews.com/buffalonews.com/content/tncms/live/libraries/nova/components/x_config_buffalonews/resources/images/social.default.jpg?_dc=1797877602&resize=600",
-      "published": "2026-12-23 14:13:00",
-      "category": [
-        "top",
+        "lifestyle",
         "business"
       ],
       "country": [
@@ -109,199 +187,32 @@
       ]
     },
     {
-      "title": "ICE fires officer who fatally shot man in Maine, citing misuse of database - CBS News",
-      "description": "ICE fires officer who fatally shot man in Maine, citing misuse of database CBS News ICE officer involved in Maine shooting terminated ABC News - Breaking News, Latest News and Videos ICE Fires Rookie Officer Who Fatally Shot Colombian Motorist in Maine The New York Times ICE fires agent who fatally shot motorist in Maine traffic stop Reuters Family of 25-year-old Colombian man fatally shot by ICE calls for greater accountability after officer involved is fired CNN",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fVnB0SzVrUEpSNWphdGZ3dW1famtLUFh6MXd1M3FmWFNJTTVIMDQ1blZwa1FyV052X1Z6X0pTQ2wtSE1CMzJIY2tBR0FtT3MxVDdVdmNyTHBvanNpb2Q0NVZXQ2xlVnl1V0V0SFhyNHQ3SkpULUNF?oc=5",
-      "source": "Google News",
-      "image": null,
-      "published": "2026-12-23 14:13:00",
-      "category": [
-        "crime",
-        "top"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "ICE fires officer who fatally shot man in Maine, citing misuse of database",
-      "description": "ICE has fired the deportation officer who fatally shot a Colombian immigrant in Maine this summer, citing other alleged violations, two Department of Homeland Security officials tell CBS News.",
-      "link": "https://www.cbsnews.com/boston/news/ice-fires-officer-fatal-shooting-maine/",
-      "source": "Cbs Boston",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/07/14/e87a42e0-7f45-48a0-918f-894aa6e19c44/thumbnail/1024x576/97abda9910f9fe9e2ea7e9438f798d22/gettyimages-2285310857.jpg",
-      "published": "2026-12-23 14:13:00",
+      "title": "Convicted sex offender expected to live in Winnipeg: police",
+      "description": "A convicted sex offender is out of jail and Winnipeg police are warning the public he's a high risk to re-offend. Sheldon Nelson Flett was released from the Headingley Correctional Centre on Wednesday and he is expected to take up residence in Winnipeg.",
+      "link": "https://www.cbc.ca/news/canada/manitoba/convicted-sex-offender-expected-live-winnipeg-9.7473568?cmp=rss",
+      "source": "Cbc",
+      "image": "https://i.cbc.ca/ais/569ebade-2db9-478a-b7ea-55b91062dca3,1798062463712/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C20%2C1348%2C758%29%3B",
+      "published": "2026-12-23 21:48:27",
       "category": [
         "crime",
         "top",
         "politics"
       ],
       "country": [
-        "united states of america"
+        "canada"
       ]
     },
     {
-      "title": "Al Carns\u2019s military medals stolen - The Telegraph",
-      "description": "Al Carns\u2019s military medals stolen The Telegraph West Midlands MP and decorated war veteran appeals for help after military medals stolen in burglary - NATIONAL NEWS The Solihull Observer Just hand them back: Carns issues message to burglar as medals and SBS watches stolen Forces News 'Hand them back': Al Carns' plea after military medals stolen days before Christmas www.lbc.co.uk Labour MP and decorated war veteran Al Carns appeals for help after military medals stolen in burglary Conservative Post",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOTk0NTAtWElYUnJ1Qlp6WWRjQ1dHOW9hRUdmbnNOQkoyR1BmQUxwT2RQYTFuZG1IcTV0bDZ5cUZZSWV0TWtkMV9ORmVOOVBSRzBDSU1LU0Y5N3ZWVnZKbUhXLXJLU2xQSUl0WmVVZjdONGJTUjltYTVVTzZlbF9yWGxJb1FHeXM?oc=5",
-      "source": "Google News",
-      "image": null,
-      "published": "2026-12-23 14:13:00",
+      "title": "Gov. Ivey shares final Christmas message as Alabama\u2019s governor",
+      "description": "Gov. Ivey took time to reflect on her time in office, and expressed gratitude for the opportunity to serve.",
+      "link": "https://www.wsfa.com/2026/12/23/gov-ivey-shares-final-christmas-message-alabamas-governor/",
+      "source": "Wsfa",
+      "image": "https://gray-wsfa-prod.gtv-cdn.com/resizer/v2/CXSIN2PZ5RBHBIQJZXKGWHXGIU.jpg?auth=4ea5ace15a0ffed873a9e82112d942b649677f82ecfab5f8cf64b397b45727ad&width=1200&height=600&smart=true",
+      "published": "2026-12-23 21:48:25",
       "category": [
-        "crime",
         "top",
+        "lifestyle",
         "politics"
-      ],
-      "country": [
-        "united kingdom"
-      ]
-    },
-    {
-      "title": "Wells crash hotspot gets \u00a34m makeover amid 'waste of money' claims",
-      "description": "A \u00a34m roundabout has replaced Whitnell Corner near Wells after 67 injury collisions in 20 years",
-      "link": "https://www.somersetlive.co.uk/news/somerset-news/whitnell-corner-new-roundabout-wells-11291269",
-      "source": "Somerset Live",
-      "image": "https://i2-prod.somersetlive.co.uk/news/somerset-news/article11291262.ece/ALTERNATES/s615/0_Councillors-Richard-Wilkins-And-Edric-Hobbs-With-Contractors-At-The-Whitnell-Roundabout-Somerset-Council-181226.jpg",
-      "published": "2026-12-23 14:12:59",
-      "category": [
-        "crime",
-        "top"
-      ],
-      "country": [
-        "united kingdom"
-      ]
-    },
-    {
-      "title": "Eight Minors Hold Over 10 Billion Won in Korean Stocks",
-      "description": "Eight South Korean minors hold stock worth over 10 billion won each, including a 13-year-old with 30.8 billion won, CEO Score said.",
-      "link": "https://en.sedaily.com/market/2026/12/23/eight-minors-hold-over-10-billion-won-in-korean-stocks",
-      "source": "\uc11c\uc6b8\uacbd\uc81c",
-      "image": "https://wimg.sedaily.com/news/cms/2026/12/23/news-p.v1.20261223.871251ed987d4b2bab7dd762c1192331_P1.jpg",
-      "published": "2026-12-23 14:12:59",
-      "category": [
-        "top"
-      ],
-      "country": [
-        "south korea"
-      ]
-    },
-    {
-      "title": "This Avalyn Pharma Analyst Begins Coverage On A Bullish Note; Here Are Top 4 Initiations For Wednesday",
-      "description": null,
-      "link": "https://www.benzinga.com/analyst-stock-ratings/initiation/26/12/64401589/this-avalyn-pharma-analyst-begins-coverage-on-a-bullish-note-here-are-top-4-initiations-for-wednesday",
-      "source": "Benzinga",
-      "image": "https://cdn.benzinga.com/files/images/story/2026/12/23/Analyst-Woman-Working-With-Information-D.jpg?crop=600:400,smart&optimize=medium",
-      "published": "2026-12-23 14:12:59",
-      "category": [
-        "health",
-        "top"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Clint Eastwood obituary",
-      "description": "Superstar actor and director who won four Oscars for Unforgiven and Million Dollar Baby In the mid-1950s Clint Eastwood, who has died aged 96, was a Hollywood extra playing opposite Francis the Mule. He became the award-laden director of 45 movies, including the Oscar-winning Unforgiven (1992) and Million Dollar Baby (2004); the world\u2019s most recognisable superstar, whose performances were by then a far cry from the unyielding, laconic loners that he played in his early westerns; and a powerful businessman with a fortune quoted in the hundreds of millions of dollars. He was also an outspoken political figure, Republican and later libertarian, and spent a short period as mayor of Carmel in his native California. Such a rise suggests something way beyond Eastwood\u2019s easygoing charm, good looks and roguish smile. His ambition and massive energy were indeed supplemented by a ruthlessness normally associated with Hollywood moguls. Continue reading...",
-      "link": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-obituary",
-      "source": "Theguardiantheguardian",
-      "image": "https://i.guim.co.uk/img/media/26ec07dad7d7fa3839c3792d152277316dc5bd4f/323_0_3231_2584/master/3231.jpg?width=140&quality=85&auto=format&fit=max&s=43b6949fd1b9655d1385898936032149",
-      "published": "2026-12-23 14:12:56",
-      "category": [
-        "entertainment",
-        "top"
-      ],
-      "country": [
-        "united kingdom"
-      ]
-    },
-    {
-      "title": "Government Steps Up Support For Millet Exports, Processing And Startups",
-      "description": "(MENAFN - KNN India) New Delhi, Dec 23 (KNN) India's millet exports increased to USD 61.57 million (Rs 543.40 crore) in FY26 from USD 58.94 million (Rs 488.53 crore) in FY24, with shipments ...",
-      "link": "https://menafn.com/1112159244/Government-Steps-Up-Support-For-Millet-Exports-Processing-And-Startups",
-      "source": "Menafn",
-      "image": "https://menafn.com/rss/2026-12/23/KI_df5caimage_story.jpg",
-      "published": "2026-12-23 14:12:56",
-      "category": [
-        "top",
-        "business"
-      ],
-      "country": [
-        "iraq",
-        "maldives",
-        "vietnam",
-        "timor-leste",
-        "kuwait",
-        "turkmenistan",
-        "taiwan",
-        "philippines",
-        "qatar",
-        "azerbaijan",
-        "jordan",
-        "turkey",
-        "indonesia",
-        "israel",
-        "armenia",
-        "tajikistan",
-        "saudi arabia",
-        "kyrgyzstan",
-        "kazakhstan",
-        "japan",
-        "macau",
-        "cambodia",
-        "united arab emirates",
-        "myanmar",
-        "georgia",
-        "india",
-        "afghanistan",
-        "malaysia",
-        "north korea",
-        "brunei",
-        "china",
-        "sri lanka",
-        "cyprus",
-        "bhutan",
-        "mongolia",
-        "syria",
-        "lebanon",
-        "bahrain",
-        "yemen",
-        "singapore",
-        "pakistan",
-        "nepal",
-        "laos",
-        "bangladesh",
-        "thailand",
-        "iran",
-        "uzbekistan",
-        "south korea"
-      ]
-    },
-    {
-      "title": "Nestl\u00e9 issues urgent 'do not eat' warning as popular chocolate treat recalled",
-      "description": "Nestl\u00e9 is recalling Walnut Whip six-packs over missing egg information on individual wrappers. All batch codes and best-before dates are affected.",
-      "link": "https://www.glasgowtimes.co.uk/news/26843595.nestl-do-not-eat-warning-recalls-walnut-whip/",
-      "source": "Glasgow Times",
-      "image": "https://www.glasgowtimes.co.uk/resources/images/21281124/",
-      "published": "2026-12-23 14:12:55",
-      "category": [
-        "crime",
-        "top",
-        "business"
-      ],
-      "country": [
-        "united kingdom"
-      ]
-    },
-    {
-      "title": "Sony Issues PlayStation Account Security Alert After Reported PS5 Account Takeovers",
-      "description": "Sony is urging PS5 players to review their PlayStation account security after reports that attackers persuaded support agents to make unauthorized account changes. The notice, dated December 22, appeared in the PlayStation App and was also sent by email. It recommends switching to a passkey, keeping account details private and avoiding sites that promise free [\u2026] The post Sony Issues PlayStation Account Security Alert After Reported PS5 Account Takeovers appeared first on Cyber Security News.",
-      "link": "https://cybersecuritynews.com/playstation-account-security-alert/",
-      "source": "Cybersecuritynews",
-      "image": null,
-      "published": "2026-12-23 14:12:55",
-      "category": [
-        "top",
-        "sports"
       ],
       "country": [
         "united states of america"

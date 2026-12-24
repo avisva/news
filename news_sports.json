@@ -1,15 +1,46 @@
 {
   "status": "success",
-  "totalResults": 2,
+  "totalResults": 4,
   "results": [
     {
-      "title": "Roundup: Kelso hoops open on a 25-0 run, beat Orting",
-      "description": "Kelso shut out Orting 25-0 in the first quarter and went on to win 71-59 at home. Reece White led the Hilanders with 18 points.",
-      "link": "https://tdn.com/sports/high-school/article_77ed0352-a486-48e0-aeaa-4e9b4edd487e.html",
-      "source": "The Daily News",
-      "image": "https://bloximages.chicago2.vip.townnews.com/tdn.com/content/tncms/assets/v3/editorial/c/c2/cc2262ad-48e9-41b3-b6a9-4e49cc386975/6b226e063fe9d.image.jpg?resize=300%2C200",
-      "published": "2026-12-23 09:48:00",
+      "title": "Tom Farrell handed Munster start, Joey Carbery to make Thomond return",
+      "description": "Scotland international out-half Ross Thompson joined the province on loan this week and is set for his Munster debut as a replacement.",
+      "link": "https://www.irishexaminer.com/sport/rugby/arid-41954167.html",
+      "source": "Irish Examiner",
+      "image": "https://www.irishexaminer.com/cms_media/module_img/10663/5331931_3_articlelarge_96489_3099774.jpg",
+      "published": "2026-12-23 14:13:00",
       "category": [
+        "top",
+        "sports"
+      ],
+      "country": [
+        "ireland"
+      ]
+    },
+    {
+      "title": "Former rugby international forced to retire with immediate effect over heart problems",
+      "description": "France international Hassane Kolingar has been forced to retire from professional rugby at just 28 after suffering repeated heart problems, bringing his Racing 92 career to an immediate end. The loosehead prop has called time on his career following several episodes of ventricular tachycardia, a pot...",
+      "link": "https://www.ruck.co.uk/france-rugby-news/former-rugby-international-forced-to-retire-with-immediate-effect-over-heart-problems",
+      "source": "Ruck",
+      "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:800/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fruck-co-uk%2Fimages%2F2026-12%2Fhassane-kolingar-6b2bd64235ef4.jpg",
+      "published": "2026-12-23 14:13:00",
+      "category": [
+        "top",
+        "sports"
+      ],
+      "country": [
+        "united kingdom"
+      ]
+    },
+    {
+      "title": "Today in White Sox History: December 23",
+      "description": null,
+      "link": "https://sports.yahoo.com/mlb/articles/today-white-sox-history-december-141300393.html",
+      "source": "Yahoo! News",
+      "image": "https://s.yimg.com/lo/mysterio/api/98bec4a652277a610531925c5a2f6786ea382d5f82ab2bec1206f3993f9663f8/lightyear_networkapi/resizefill_w475_h594%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fd8e50dca4caa5797986982f97934c6b6.jpg",
+      "published": "2026-12-23 14:13:00",
+      "category": [
+        "breaking",
         "sports"
       ],
       "country": [
@@ -17,18 +48,18 @@
       ]
     },
     {
-      "title": "Man Utd transfer round-up: Espanyol want to keep Roberto Fernandez",
-      "description": "Espanyol striker Roberto Fernandez continues to be linked with a January move to Manchester United. The January transfer window is near, and Manchester United are...",
-      "link": "https://www.unitedinfocus.com/transfer-news/man-utd-transfer-round-up-espanyol-want-to-keep-roberto-fernandez/",
-      "source": "United In Focus",
-      "image": "https://cdn1.unitedinfocus.com/uploads/14/2026/12/GettyImages-2308312058-scaled.jpg",
-      "published": "2026-12-23 09:47:54",
+      "title": "Sony Issues PlayStation Account Security Alert After Reported PS5 Account Takeovers",
+      "description": "Sony is urging PS5 players to review their PlayStation account security after reports that attackers persuaded support agents to make unauthorized account changes. The notice, dated December 22, appeared in the PlayStation App and was also sent by email. It recommends switching to a passkey, keeping account details private and avoiding sites that promise free [\u2026] The post Sony Issues PlayStation Account Security Alert After Reported PS5 Account Takeovers appeared first on Cyber Security News.",
+      "link": "https://cybersecuritynews.com/playstation-account-security-alert/",
+      "source": "Cybersecuritynews",
+      "image": null,
+      "published": "2026-12-23 14:12:55",
       "category": [
         "top",
         "sports"
       ],
       "country": [
-        "nigeria"
+        "united states of america"
       ]
     }
   ]

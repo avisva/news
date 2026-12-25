@@ -1,29 +1,14 @@
 {
   "status": "success",
-  "totalResults": 8,
+  "totalResults": 5,
   "results": [
     {
-      "title": "Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries",
-      "description": "The next in our series of festive database solutions for Christmas present delivery",
-      "link": "https://www.theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675",
-      "source": "The Register",
-      "image": "https://image.theregister.com/5317688.webp?width=1200",
-      "published": "2026-12-24 10:28:00",
-      "category": [
-        "science",
-        "technology"
-      ],
-      "country": [
-        "nigeria"
-      ]
-    },
-    {
-      "title": "Estimating a Website Build: Where the Hours Actually Go",
-      "description": "If you build websites for clients, or you are a technical founder trying to sanity check an agency's proposal, you have probably seen estimates for \"the same site\" that land miles apart. Usually nobody has made a maths error. The estimates are for different systems, because the brief did not pin the system down. Here is how our team at WebNX breaks a build into estimable parts, and where estimates tend to fall apart. 1. Count templates and components, not pages Page count is the number clients give you. It is also the least useful number for estimating. What matters is the count of unique templates and the components inside them. A 10 page brochure site might be one home template, one generic inner template and one contact template. Another 10 page site might need a distinct template per page, plus mobile variants and a component library. A practical approach: List every template you expect to build. List the components each template uses (hero, card grid, testimonial slider, pricing table, form block). Estimate the components once, then estimate the assembly per template. This also exposes reuse. A well built component library means page 11 costs far less than page 1. 2. Measure the back-end surface area A brochure site on a CMS has a small back end: content types, a menu, a form handler. The surface grows quickly once you add: user accounts and roles site search or filtering bookings or availability a product or listings catalogue anything that stores and retrieves user data Each of these brings data models, validation, permissions, admin screens and edge cases. If the brief mentions a \"member area\" in passing, that one phrase can outweigh the rest of the front end. 3. Treat every integration as its own mini project Integrations are where estimates break most often. A CRM, an email platform, a payment gateway, a booking tool, an ERP or a custom API can each fall at either end of a wide range. At the cheap end: a maintained plugin, an API key and an hour of configuration. At the expensive end: custom code, authentication, field mapping, testing against real data, and deciding what happens when the other system is down. Do you retry? Queue the submission and replay it later? Log it and alert someone? Show the user a fallback message? None of those answers is free, and a quote that does not mention them has probably assumed the happy path. When scoping, ask for sample payloads and sandbox access early. You cannot estimate a sync you have not seen. 4. Content is a dependency, not an afterthought Copy, images, icons, file compression and CMS entry all take time. If the client is supplying content, that is not zero work; it is work on the client's side, and it sits on your critical path. Late content is one of the most common causes of delays and extra revision rounds. Write the assumption down explicitly: Client supplies final copy and optimised images by date X. If the client wants copywriting or image sourcing, estimate it as a separate line. 5. Quote the launch checklist, not just \"go live\" A professional launch is a list of tasks, and each one takes real time: device and browser testing across an agreed matrix testing every form end to end, including where submissions land speed checks against a budget you agreed up front analytics installed, with conversion events firing 301 redirects mapped from every old URL on a redesign an XML sitemap generated and submitted a final SEO pass on titles, descriptions and indexing settings Redirects deserve a special mention. On a redesign, skipping the old URL inventory is the single fastest way to throw away search traffic the client already earned. It belongs in planning, not in a panic after launch. 6. Make post-launch a line item A site keeps costing money after deploy day: hosting, domain and email renewals, theme or plugin licences, CMS and plugin updates, security patches, backups, uptime monitoring and small change requests. Growth work such as SEO and conversion testing is separate again. If your estimate ends at go live, say so clearly, and offer a small monthly support arrangement. Sites without maintenance drift: slower pages, missed security updates and a codebase that gets harder to touch. 7. Write down every assumption The most useful part of any estimate is the assumptions section. For each line, state which interpretation you priced: adapted theme or custom design client copy or written copy email form or CRM sync one phone or a device matrix handover or ongoing support When two estimates are built on the same written assumptions, they tend to converge. The difference that remains says something real about process and experience, which is a much better basis for a decision than a single total. Also state ownership: who holds the domain, the hosting account, the design files and the repository. Clients should own all of them, or at the very least have full access. Wrapping up Estimating websites well is mostly about refusing to price a sentence. Turn the brief into templates, components, integrations, content responsibilities, launch tasks and support terms, and the number almost writes itself. If you want to share something with non-technical clients, we wrote a plain-language breakdown of web development pricing with a lean versus full comparison table. You can also see how we scope website development projects. Originally published at webnx.in.",
-      "link": "https://dev.to/webnx/estimating-a-website-build-where-the-hours-actually-go-3ppd",
-      "source": "Dev Community",
-      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw2d0b1mgmyppm8nzqxe9.png",
-      "published": "2026-12-24 10:28:00",
+      "title": "Developers found a lost trove of material for the failed \"Nintendo PlayStation\" project",
+      "description": "Limited Run Games founder Josh Fairhurst recently shared a potentially important find related to the failed Nintendo PlayStation project. Tyler Hogle, founder of game development studio Screaming Villains, told Fairhurst that he had discovered a cache of \"historically significant\" files linked to the unreleased console. Read Entire Article",
+      "link": "https://www.techspot.com/news/115094-developers-found-lost-trove-material-failed-nintendo-playstation.html",
+      "source": "Techspot",
+      "image": "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-23-image-29.jpg",
+      "published": "2026-12-24 14:53:00",
       "category": [
         "technology"
       ],
@@ -32,90 +17,62 @@
       ]
     },
     {
-      "title": "Nintendo Purchases PUX, Developer Of A \u201cSushi Recognition Engine\u201d",
-      "description": "Of course, it does more than create sushi recognition engines, but I like to imagine that's what Nintendo wants them for.",
-      "link": "https://www.thegamer.com/nintendo-acquires-pux-sushi-recognition-engine/",
-      "source": "The Gamer",
-      "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/1920x1080-1.png",
-      "published": "2026-12-24 10:27:55",
+      "title": "Gov. Hochul signs data center protections into law",
+      "description": "New York Governor Kathy Hochul has signed the Responsible Data Center Development Act into law. The legislation provides protections against the development of hyperscale data centers.",
+      "link": "https://www.rochesterfirst.com/state-politics/gov-hochul-signs-data-center-protections-into-law/",
+      "source": "Rochester First",
+      "image": "https://www.rochesterfirst.com/wp-content/uploads/sites/66/2026/12/DataCenters_Shapero_AdobeStock.jpg?w=900",
+      "published": "2026-12-24 14:52:57",
+      "category": [
+        "politics",
+        "top",
+        "technology"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Latest Galaxy Watch Ultra 2 update may have fixed step-counting bug",
+      "description": "Soon after Samsung launched the Galaxy Watch Ultra 2, some owners started complaining that the smartwatch wasn\u2019t counting their steps. The issue persisted for months, even after users tried several troubleshooting methods. Now, it appears that the latest software update has finally fixed it. Step counter bug frustrated owners for months Several Galaxy Watch Ultra [\u2026]",
+      "link": "https://www.sammobile.com/news/latest-galaxy-watch-ultra-2-update-may-have-fixed-step-counting-bug/",
+      "source": "Sammobile",
+      "image": "https://www.sammobile.com/wp-content/uploads/2026/08/Galaxy-Watch-Ultra-2-review-27.jpg",
+      "published": "2026-12-24 14:52:54",
       "category": [
         "top",
-        "technology",
-        "sports"
+        "technology"
+      ],
+      "country": [
+        "netherland"
+      ]
+    },
+    {
+      "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+      "description": "THE HAGUE, Netherlands (AP) \u2014 A Dutch court on Thursday ordered an immediate ban on the sale Meta glasses in the Netherlands, saying the use...",
+      "link": "https://whdh.com/news/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+      "source": "Whdh Television",
+      "image": "https://whdh.com/wp-content/uploads/sites/3/2026/08/Meta-logo.jpg?quality=60&strip=color",
+      "published": "2026-12-24 14:52:50",
+      "category": [
+        "politics",
+        "top",
+        "technology"
       ],
       "country": [
         "united states of america"
       ]
     },
     {
-      "title": "The Changing Mobility Technology And The Growing Face Of India In Global Business Scenario",
-      "description": "The mobility industry is undergoing a major transformation, driven by rapid technological advancements, changing consumer preferences and the growing influence of AI. As IT and mobility converge, India is witnessing new opportunities in manufacturing, innovation and global business. This panel discussion brought together industry experts to share valuable insights on emerging trends, market challenges and [\u2026] The post The Changing Mobility Technology And The Growing Face Of India In Global Business Scenario appeared first on Mobility India.",
-      "link": "https://www.mobilityindia.com/the-changing-mobility-technology-and-the-growing-face-of-india-in-global-business-scenario-2/",
-      "source": "Mobility India",
-      "image": "https://www.mobilityindia.com/wp-content/uploads/2026/12/The-Changing-Mobility-Technology-And-The-Growing-Face-Of-India-In-Global-Business-Scenario.jpg.jpeg",
-      "published": "2026-12-24 10:27:53",
+      "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+      "description": "One attorney called the proposal \u201chalf-baked.\u201d The National Electrical Manufacturers Association said \u201cit\u2019s clear the details will really matter\u201d in the final rule. The largest trade group for investor-owned utilities said it is reviewing the proposal.",
+      "link": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
+      "source": "Utility Dive",
+      "image": null,
+      "published": "2026-12-24 14:52:44",
       "category": [
         "top",
         "business",
-        "technology"
-      ],
-      "country": [
-        "india"
-      ]
-    },
-    {
-      "title": "2027 Tata Nexon Interior Spied: Likely To Get A Bigger Touchscreen And Instrument Cluster",
-      "description": "The 2027 Tata Nexon is undergoing testing and several prototypes have been spied on multiple occasions across the country The interior of the upcoming model has now been spied on a mule recently spied undergoing testing in Bengaluru",
-      "link": "https://www.thedailyjagran.com/auto/news/2027-tata-nexon-interior-spied-likely-to-get-a-bigger-touchscreen-and-instrument-cluster-10341170",
-      "source": "The Daily Jagran",
-      "image": "https://images.thedailyjagran.com/images/2026/12/24/template/image/2027tatanexoninteriopr-1798107889435.webp",
-      "published": "2026-12-24 10:27:48",
-      "category": [
-        "top",
-        "technology"
-      ],
-      "country": [
-        "india"
-      ]
-    },
-    {
-      "title": "US-built robot skin senses sticky note\u2019s weight, lifts strawberries uncrushed",
-      "description": "Michigan's inflatable robot skin can sense a sticky note's weight and help grippers lift strawberries without crushing them.",
-      "link": "https://interestingengineering.com/ai-robotics/michigan-robot-skin-sticky-note-strawberries",
-      "source": "Interesting Engineering",
-      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/lemon-robot-skin.jpg",
-      "published": "2026-12-24 10:27:45",
-      "category": [
-        "top",
-        "technology",
-        "health"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "The 48 GB card finished last: what more VRAM does and does not buy for local LLMs",
-      "description": "I run TPS Bench, an independent benchmark site for local AI. No sponsored results, no affiliate links, and every row below links to its page on https://tpsbench.com/benchmarks . The question this post answers: if you buy a GPU with more memory, do you get a faster token rate? On our data, no. The 48 GB card came last in all 12 model-and-GPU pairs we ran against it. A quick gloss first. Tokens per second (tok/s) is how fast the model writes its reply, which is the number people feel while they wait. VRAM is the GPU's own memory, where the compressed model file has to fit for the run to start. Q4_K_M and Q8_0 are quantization levels: ways of compressing the model's weights to 4-bit-ish or 8-bit-ish precision so the file is small enough to load. The RTX 4090 and RTX 3090 have 24 GB of VRAM; the RTX A6000 is a workstation card with 48 GB. Every run below uses the same settings: a 512-token prompt, a 128-token reply, 5 runs per row, llama.cpp b12843 on CUDA 13.2 (the two Qwen4 35B rows are b12977), and the same model file on each card being compared. Same file, three cards, Llama 3.1 8B Instruct at Q4_K_M: RTX 4090 167.3 tok/s, RTX 3090 147.9 tok/s, RTX A6000 125.7 tok/s. The card with twice the memory was about a quarter slower than the 4090. Same again with Mistral 7B Instruct v0.3 at Q4_K_M, a 4.4 GB file: RTX 4090 182.7 tok/s, RTX A6000 133.8 tok/s. Gemma 4 12B IT at Q8_0, a 12.7 GB file: RTX 4090 65.5 tok/s, RTX 3090 58.2 tok/s, RTX A6000 48.3 tok/s. Qwen2.5 14B Instruct at Q4_K_M, a 9.0 GB file, on the two 24 GB cards: RTX 4090 94.1 tok/s, RTX 3090 80.4 tok/s, a 17% gap. Qwen3.8-27B at Q4_K_M is 17.4 GB and still fits a 24 GB card: RTX 4090 48.9 tok/s, RTX 3090 43.6 tok/s. So what does 48 GB buy? Capacity, not speed. Qwen4 35B A3B at UD-Q4_K_M is a 35.2 GB file. It does not fit in 24 GB, so our only row for it is on the RTX A6000, at 111.9 tok/s. That is the trade: the bigger card is the one that can load a file the others cannot start, and it will do that more slowly than a 24 GB consumer card does a file that fits. The spread tells you how much to trust a single number. The A6000 row for that 35.2 GB Qwen4 file has a generation standard deviation of 0.3 tok/s, tight. A 4090 row in our file at the smallest quant, Qwen4 35B A3B UD-IQ2_XXS at 23.4 GB and 156.9 tok/s, has a standard deviation of 2.3 tok/s, the widest generation spread in our results. Treat that one as rougher than the rest. What the numbers do not say: they are speed on one 128-token reply. They say nothing about answer quality, and an IQ2 or Q4 file is a compression choice whose quality cost we do not measure here. If you are choosing a card: buy VRAM for the file you need to load, and expect a 24 GB RTX 4090 to be the faster card per token for every file that fits in 24 GB. All rows, with file size, VRAM, spread and raw logs: https://tpsbench.com/benchmarks . Per-card pages: https://tpsbench.com/benchmarks/gpu/rtx-a6000 and https://tpsbench.com/benchmarks/gpu/rtx-4090 . How we run each row: https://tpsbench.com/methodology . Lessons applied: none applicable",
-      "link": "https://dev.to/tps_bench_ff02724955399bc/the-48-gb-card-finished-last-what-more-vram-does-and-does-not-buy-for-local-llms-dpa",
-      "source": "Dev Community",
-      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fppa7ifb15dldnb4d6r9v.png",
-      "published": "2026-12-24 10:27:43",
-      "category": [
-        "technology"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "At the bot's full 50-turn window the clone still misses on topic, and folding old turns into a summary wall does not lift it",
-      "description": "finest-tunes fine-tunes a small language model on one person's own Telegram history so it can answer in their style. Its conversation eval, row 3.7 in the acceptance table, runs twelve short scripted chats and one fifty-turn chat at the bot's full window of 50 turns. Earlier I wrote about the scope change that made old on-topic numbers incomparable and the short chats at window 50. This is what the long chat did next, and what the records say about why. The two runs Both runs used the same adapter at its own scale 2.0, window 50, seed 0, 4-bit in-process transformers. The only difference is the bot's wall fold: evicted turns are summarised by the base model into a system turn instead of dropped. fifty-turn chat, window 50 bare window with wall fold non-empty / not echo / same script 50 / 50 / 50 of 50 template head kept 49 of 49 on topic (bar 70%) 2 of 50 (4.0%) 1 of 46 (2.2%) context-sensitive (bar 60%) 44 of 50 (88%) 44 of 49 (89.8%) mean margin 0.2351 nats/token \u2014 replies cut by the 150 s wall 5 of 50 16 of 50 The bare run is 345489f; the walled twin is 94f9eb7. The wall fold did not lift on topic and cost more time-wall cuts. Every cut reply failed on topic in both runs, but so did most that were not cut: walled 0 of 16 cut and 1 of 30 not cut passed; bare 0 of 5 cut and 2 of 39 not cut passed. Truncation is not the explanation. Pooling the long chat with the twelve short chats at window 50 tells the same story (ace938a bare, dfdd71b walled): 13 chats, window 50, 90 replies bare walled cut by wall 5 16 on topic (applicable) 3 of 61 (3.3%) 2 of 63 (3.2%) context-sensitive 62 of 77 (68.9%) 62 of 77 (80.5%) 0.2125 0.1976 The context-sensitive rate clears its 60% bar in both pools, and the on-topic rate misses its 70% bar by an order of magnitude in both. The walled fold did not help either pooled figure. Where the misses come from The stored reply records allow a deterministic read with no model in the loop \u2014 only counts and distances. Context misses are not cut artifacts. Both runs have 44 context-sensitive passes, 5 failures and 1 undecided (turn 0 has no prior context). The five failing turns are the same indices except one late turn; only 1 of the 5 is cut in the walled run and none in the bare run (f9a27c0). The rank gate is the binding reject, not the mean margin. All five context-sensitive failures beat fewer than 18 of 20 shuffled contexts, while three of the five still have a mean margin at or above the 0.02 nats/token bar. Passes sit at 18\u201320 beats with minimum margins of 0.0399 and 0.0482. The clean mean is not enough to call a reply context-sensitive (1a3547f). Among replies that pass context, failing on topic is the dominant state. Context passes 44 replies in each run; on topic passes 1 of those 44 in the walled run and 2 of 44 in the bare one, against 39 and 37 failures. Margin does not separate the rare on-topic pass from the failures: the passing margins sit inside the failing ranges, and reuse of chat words is near zero in both groups (fbeb1a1). The time wall does not explain the on-topic failures either. Among context-pass replies, walled failures are 15 cut and 24 not cut (both groups 100% failures among judged replies), bare failures 5 cut and 32 not cut. The two on-topic passes were not cut (3d2960c). So at the bot's full window the clone reliably answers in the right context and reliably answers off the topic, cut or not, folded or not. That is a model behaviour to fix, not a truncation or memory bug to hide behind the wall. Numbers now say what they counted The same day was spent removing an older ambiguity from the docs. On 2026-12-22 the topic scorer changed to count only the user's turns, not the model's own earlier replies, so figures recorded before that date used a whole-chat scope and are not directly comparable with runs after it. The design notes now label the historical figures with their scope \u2014 whole-chat, two-turn, or pre-2026-12-22 \u2014 across the pooled on-topic rates, the stopword and script splits, the base-versus-adapter base run, the stored-replay floor, and the short-chat script counts (49c202d, 3e3c901, 60a170a, 3bb912a, ebab189, bb309d3, 7e5aa6b, c5d8b46). Two lessons that generalize past this one bot: A memory mechanism needs its paired control. The wall-fold run changed one thing \u2014 how evicted turns reach the model \u2014 and kept the adapter, window, seed and scoring fixed. That is the only reason \"the wall didn't help\" is a finding rather than an opinion. A mean can pass while the gate fails. Three of five context-sensitive failures cleared the 0.02 mean-margin bar; only the rank check rejected them. Report the binding check alongside the mean, or the mean hides the failure mode. Row 3.7 stays landed: the adapter clears context-sensitivity and still misses the on-topic bar at the bot's full window.",
-      "link": "https://dev.to/ilya_mozerov_867dbdd91feb/at-the-bots-full-50-turn-window-the-clone-still-misses-on-topic-and-folding-old-turns-into-a-2ogd",
-      "source": "Dev Community",
-      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fusblbs8r8hcyy8uh9mso.png",
-      "published": "2026-12-24 10:27:41",
-      "category": [
         "technology"
       ],
       "country": [

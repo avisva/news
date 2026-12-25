@@ -1,107 +1,77 @@
 {
   "status": "success",
-  "totalResults": 7,
+  "totalResults": 5,
   "results": [
     {
-      "title": "Orange County bakery busy before Christmas",
-      "description": "Charlie\u2019s Bakery & Creamery on Curry Ford Road was packed on Christmas Eve, with hundreds of pickup orders, early sellouts of popular items and customers continuing a holiday tradition at the longstanding shop.",
-      "link": "https://www.wesh.com/article/orange-county-bakery-busy-before-christmas/74791439",
-      "source": "Wesh 2 News",
-      "image": "https://hips.hearstapps.com/vidthumb/f62c4886-0989-4dfd-8e0e-ba2017cfbec8/b9c1e80d-e381-4618-9763-886a2513e38c.jpg",
-      "published": "2026-12-24 21:52:00",
+      "title": "Daily Featured Design: Blue Clay House, The Colour Beneath the Canopy",
+      "description": "An unbuilt St Thomas hillside home explores slate-blue roofing, clay interiors, covered dining and practical tropical resilience.",
+      "link": "https://news.jamaica-homes.com/2026/12/25/daily-featured-design-blue-clay-house-jamaica/",
+      "source": "Jamaica Homes",
+      "image": "https://i0.wp.com/news.jamaica-homes.com/wp-content/uploads/daily-featured-design-blue-clay-house-exterior.jpg?fit=788%2C440&ssl=1",
+      "published": "2026-12-25 05:02:00",
+      "category": [
+        "business"
+      ],
+      "country": [
+        "united kingdom"
+      ]
+    },
+    {
+      "title": "Stocks rise on US-China trade truce in thin pre-Christmas trade",
+      "description": "Stocks rise on US-China trade truce in thin pre-Christmas trade",
+      "link": "https://www.jamaicaobserver.com/2026/12/25/stocks-rise-us-china-trade-truce-thin-pre-christmas-trade/",
+      "source": "Jamaica Observer",
+      "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/9ae76518d63b9647675bee85f92b97cd-1024x576.jpg",
+      "published": "2026-12-25 05:02:00",
+      "category": [
+        "business"
+      ],
+      "country": [
+        "gabon"
+      ]
+    },
+    {
+      "title": "Trump Ends California Port Climate Rules, Cuts Hidden Tax",
+      "description": "President Trump signed two congressional resolutions ending California\u2019s costly port emissions mandates, a move Republicans say removes a hidden climate tax that raised costs for every American. The White House confirmed to Fox News that President Donald Trump signed the measures into law Wednesday, overturning federal EPA waivers that let California impose strict rules on [\u2026] The post Trump Ends California Port Climate Rules, Cuts Hidden Tax appeared first on CBNC.",
+      "link": "https://cbnc.com/trump-ends-california-port-climate-rules-cuts-hidden-tax/",
+      "source": "Cbnc",
+      "image": "https://cbnc.com/wp-content/uploads/2026/12/trump-ends-newsom-backed-california-port-climate-rules.webp.webp",
+      "published": "2026-12-25 05:02:00",
       "category": [
         "top",
         "business",
-        "food"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Your FSA money expires soon. Whether you lose it depends on one rule",
-      "description": null,
-      "link": "https://www.wane.com/news/national-world/your-fsa-money-expires-soon-whether-you-lose-it-depends-on-one-rule/",
-      "source": "Wane News Channel Fifteen",
-      "image": "https://www.wane.com/wp-content/uploads/sites/21/2026/12/GettyImages-985842598-1-2-e1701195873997_cc8ddc.jpg?w=136",
-      "published": "2026-12-24 21:51:59",
-      "category": [
-        "top",
-        "business"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Sofitel Expands into Africa with New Luxury Hotel in Benin",
-      "description": null,
-      "link": "https://hospitalitynews.in/news/sofitel-expands-into-africa-with-new-luxury-hotel-in-benin",
-      "source": "Hospitalitynews",
-      "image": "https://hospitalitynews.in/uploads/images/202409/image_870x580_66f6a9cbc70dc.jpg",
-      "published": "2026-12-24 21:51:48",
-      "category": [
-        "top",
-        "business"
+        "environment"
       ],
       "country": [
         "india"
       ]
     },
     {
-      "title": "Sportswear Outpaces Apparel Market As Wellness And Longevity Become New Status Symbols",
-      "description": "Sportswear Outpaces Apparel Market As Wellness And Longevity Become New Status Symbols The global sportswear market is forecast to grow at a CAGR of 2% between 2025 and 2030, outpacing\u2026",
-      "link": "https://independent.ng/sportswear-outpaces-apparel-market-as-wellness-and-longevity-become-new-status-symbols-2/",
-      "source": "Independentng",
-      "image": "https://independent.ng/wp-content/uploads/2026/12/Sportswear.jpg",
-      "published": "2026-12-24 21:51:44",
-      "category": [
-        "business"
-      ],
-      "country": [
-        "nigeria"
-      ]
-    },
-    {
-      "title": "La Salle Bakery to close Admiral St location, effective Friday",
-      "description": "NBC 10 WJAR is the news, sports and weather leader for Providence, Rhode Island and surrounding communities, including Cranston, Pawtucket, Woonsocket, Warwick, Newport, Bristol and Narragansett, Rhode Island and Attleboro, North Attleborough, Swansea, Fall River, Taunton and New Bedford, Massachusetts.",
-      "link": "https://turnto10.com/news/local/la-salle-bakery-to-close-admiral-st-location-effective-friday",
-      "source": "Turnto10",
-      "image": "https://turnto10.com/resources/media/45496d18-0ead-43de-beba-1e91775ff739-jumbo16x9_530PPSGHOCUSPOCUSBAKERY_frame_770.jpeg?1666112275383",
-      "published": "2026-12-24 21:51:31",
+      "title": "Donald Trump says he owns watch company, website tells another story",
+      "description": "Trump says he owns a watch company. Here's what the records show.",
+      "link": "https://us.headtopics.com/news/donald-trump-says-he-owns-watch-company-website-tells-91027302",
+      "source": "Headtopics",
+      "image": "https://i.headtopics.com/images/2026/12/25/newsweek/donald-trump-says-he-owns-watch-company-website-te-donald-trump-says-he-owns-watch-company-website-te-1D554961839AB1BE5D95B8664A21A475-16x9.webp",
+      "published": "2026-12-25 05:02:00",
       "category": [
         "top",
-        "business",
-        "sports"
+        "business"
       ],
       "country": [
         "united states of america"
       ]
     },
     {
-      "title": "Energy expert cautions against ideological policy changes as B.C. revamps rules - Castanet",
-      "description": "Energy expert cautions against ideological policy changes as B.C. revamps rules CastanetSee more headlines & perspectives on Google News",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN0Z0UER1WnoyMVJkcXlwMzRMQm80WmFCQjJ0U0xxN0J4TWtHUG50N2kwMmhsaVQ0SFROV2NJQ0hxajZyX1dsQUVXTWs3NGRHTTgtUjNaOUdVcUdnclMzbVF4YUpJWXYtbzFHZXMwcXlGaUhDOEdXWFNCVExWZUFlbGZMRzBLVXFRTkNBZFl3cHl4TFRVRVZ5b0NZU0c0VXNHdWpjRnY2eWFQRW1kOW9ZSjdtbnhLYVFMVWc?oc=5",
-      "source": "Google News",
-      "image": null,
-      "published": "2026-12-24 21:51:28",
-      "category": [
-        "business"
-      ],
-      "country": [
-        "canada"
-      ]
-    },
-    {
-      "title": "AP Business SummaryBrief at 4:51 p.m. EST",
-      "description": "US stocks rise to the finish of a second straight winning week",
-      "link": "https://www.mcalesternews.com/region/ap-business-summarybrief-at-4-51-p-m-est/article_d33fcb8c-e2b9-596d-9947-57de7662cc77.html",
-      "source": "Mcalesternews",
-      "image": "https://bloximages.chicago2.vip.townnews.com/mcalesternews.com/content/tncms/custom/image/2fc1ee00-018c-11e6-9e6b-a7c5ea2c23fd.jpg?resize=600%2C315",
-      "published": "2026-12-24 21:51:23",
+      "title": "Been Meaning To Pick Up A New Pastime? These 29 Options Are Beginner *And* Budget-Friendly",
+      "description": null,
+      "link": "https://us.headtopics.com/news/been-meaning-to-pick-up-a-new-pastime-these-29-options-are-91027301",
+      "source": "Headtopics",
+      "image": "https://i.headtopics.com/images/2026/12/25/buzzfeed/been-meaning-to-pick-up-a-new-pastime-these-29-opt-been-meaning-to-pick-up-a-new-pastime-these-29-opt-7444985DE6BA8BF43E72FAE159C22887-16x9.webp",
+      "published": "2026-12-25 05:02:00",
       "category": [
         "top",
-        "business"
+        "business",
+        "technology"
       ],
       "country": [
         "united states of america"

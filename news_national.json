@@ -1,31 +1,48 @@
 {
   "status": "success",
-  "totalResults": 2,
+  "totalResults": 3,
   "results": [
     {
-      "title": "Aamuktha becomes India\u2019s second youngest WGM",
-      "description": null,
-      "link": "https://www.thehansindia.com/sports/aamuktha-becomes-indias-second-youngest-wgm-1155563",
-      "source": "The Hans India",
-      "image": "https://assets.thehansindia.com/h-upload/2026/12/24/1739463-nh.webp",
-      "published": "2026-12-24 21:51:58",
+      "title": "McConnell Casts Final Senate Vote Before Retirement",
+      "description": "Kentucky Sen. Mitch McConnell cast his final recorded Senate vote Friday on a judicial nomination, then missed every roll call during a weekend extended session as retirement neared. Senate records show the longtime Republican\u2019s last recorded vote came Friday, Dec. 18, at 4:29 p.m. He voted yea on the motion to invoke cloture on Philip [\u2026] The post McConnell Casts Final Senate Vote Before Retirement appeared first on CBNC.",
+      "link": "https://cbnc.com/mcconnell-casts-final-senate-vote-before-retirement/",
+      "source": "Cbnc",
+      "image": "https://cbnc.com/wp-content/uploads/2026/12/mcconnell-logs-final-senate-vote-then-skips-every-roll-call.webp.webp",
+      "published": "2026-12-25 05:02:00",
       "category": [
-        "sports"
+        "politics",
+        "top"
       ],
       "country": [
         "india"
       ]
     },
     {
-      "title": "Sofitel Expands into Africa with New Luxury Hotel in Benin",
-      "description": null,
-      "link": "https://hospitalitynews.in/news/sofitel-expands-into-africa-with-new-luxury-hotel-in-benin",
-      "source": "Hospitalitynews",
-      "image": "https://hospitalitynews.in/uploads/images/202409/image_870x580_66f6a9cbc70dc.jpg",
-      "published": "2026-12-24 21:51:48",
+      "title": "Trump Ends California Port Climate Rules, Cuts Hidden Tax",
+      "description": "President Trump signed two congressional resolutions ending California\u2019s costly port emissions mandates, a move Republicans say removes a hidden climate tax that raised costs for every American. The White House confirmed to Fox News that President Donald Trump signed the measures into law Wednesday, overturning federal EPA waivers that let California impose strict rules on [\u2026] The post Trump Ends California Port Climate Rules, Cuts Hidden Tax appeared first on CBNC.",
+      "link": "https://cbnc.com/trump-ends-california-port-climate-rules-cuts-hidden-tax/",
+      "source": "Cbnc",
+      "image": "https://cbnc.com/wp-content/uploads/2026/12/trump-ends-newsom-backed-california-port-climate-rules.webp.webp",
+      "published": "2026-12-25 05:02:00",
       "category": [
         "top",
-        "business"
+        "business",
+        "environment"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "Oxfordshire Christmas Day weather forecast: overcast skies and mild 12\u201314\u00b0C",
+      "description": "Oxfordshire is forecast to remain overcast on Christmas Day, with temperatures between 12\u00b0C and 14\u00b0C. Rain chances are below five per cent, while humidity reaches 87 per cent and winds may reach 25.75 kph. Forecast information gives no hourly details, rainfall total, snow probability, or timing for the strongest winds.",
+      "link": "https://timesofindia.indiatimes.com/weather/uk/oxfordshire-christmas-day-weather-forecast-overcast-skies-and-mild-1214c/articleshow/137033006.cms",
+      "source": "The Times Of India",
+      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137033005/137033005.jpg",
+      "published": "2026-12-25 05:01:57",
+      "category": [
+        "top",
+        "environment"
       ],
       "country": [
         "india"

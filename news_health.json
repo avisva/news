@@ -1,5 +1,37 @@
 {
   "status": "success",
-  "totalResults": 0,
-  "results": []
+  "totalResults": 2,
+  "results": [
+    {
+      "title": "Twins among 29 babies born at Western Cape hospitals on Christmas Day",
+      "description": "Twenty-nine babies, including a set of twins, were born at Western Cape public health facilities on Christmas Day. The newborns included 13 boys and 16 girls, with the first arriving shortly after midnight.",
+      "link": "https://capetimes.co.za/news/2026-12-26-twins-among-29-babies-born-at-western-cape-hospitals-on-christmas-day/",
+      "source": "Cape Times",
+      "image": null,
+      "published": "2026-12-26 04:00:00",
+      "category": [
+        "top",
+        "health"
+      ],
+      "country": [
+        "south africa"
+      ]
+    },
+    {
+      "title": "Looking back at 2026: Major milestones and achievements at south Essex hospitals",
+      "description": "From multimillion-pound investments to pioneering medical treatments and national awards, hospitals across Essex have celebrated a year of achievements",
+      "link": "https://www.echo-news.co.uk/news/26844182.major-milestones-achievements-essex-hospitals-2026/",
+      "source": "Southend Echo",
+      "image": "https://www.echo-news.co.uk/resources/images/21881245/",
+      "published": "2026-12-26 04:00:00",
+      "category": [
+        "top",
+        "lifestyle",
+        "health"
+      ],
+      "country": [
+        "united kingdom"
+      ]
+    }
+  ]
 }

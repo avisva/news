@@ -1,52 +1,85 @@
 {
   "status": "success",
-  "totalResults": 3,
+  "totalResults": 5,
   "results": [
     {
-      "title": "Potsdam village board makes annual appointments",
-      "description": null,
-      "link": "https://www.nny360.com/news/watertown_daily_times/potsdam-village-board-makes-annual-appointments/article_e376946a-4316-50e8-91b1-debc05c8d952.html",
-      "source": "Nny360",
-      "image": null,
-      "published": "2026-12-25 21:25:00",
+      "title": "COLUMN: God's plans for us are not always safe",
+      "description": "Billy Graham tells the story about a little child who was playing with a very valuable vase. He put his hand into it and could not withdraw it.",
+      "link": "https://www.yoursun.com/venice/religion/column-gods-plans-for-us-are-not-always-safe/article_a146daf0-ad5f-4a7c-ab18-ee881a349205.html",
+      "source": "Yoursun.com",
+      "image": "https://bloximages.newyork1.vip.townnews.com/yoursun.com/content/tncms/assets/v3/editorial/e/fb/efbbf634-1e97-11ef-a0dd-f70707597057/665898e2438ac.image.jpg?resize=300%2C366",
+      "published": "2026-12-26 04:00:00",
       "category": [
-        "top",
-        "lifestyle",
-        "politics"
+        "politics",
+        "entertainment",
+        "top"
       ],
       "country": [
         "united states of america"
       ]
     },
     {
-      "title": "[VIDEO] \u2018We\u2019ve Done Our Bit,\u2019 Tunde Bakare Urges Youths To Speak Against Bad Governance",
-      "description": "He also advised them to devise new approaches to achieve their objectives and recognise that strategies that worked in the past might no longer be effective. The post [VIDEO] \u2018We\u2019ve Done Our Bit,\u2019 Tunde Bakare Urges Youths To Speak Against Bad Governance appeared first on Channels Television.",
-      "link": "https://www.channelstv.com/2026/12/25/video-weve-done-our-bit-tunde-bakare-urges-youths-to-speak-against-bad-governance/",
-      "source": "Channels Television",
-      "image": "https://www.channelstv.com/wp-content/uploads/2026/12/awtx7aeckzq.jpg",
-      "published": "2026-12-25 21:24:38",
+      "title": "Three new laws put SA\u2019s public service to the accountability test",
+      "description": "President Cyril Ramaphosa\u2019s signing of the Public Service Commission Act completes a trio of laws aimed at professionalising South Africa\u2019s public service. By shifting administrative powers away from ministers and extending oversight to municipalities, the reforms raise the bar on accountability \u2013 but the real test lies in enforcement.",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-26-three-new-laws-put-sas-public-service-to-the-accountability-test/",
+      "source": "Daily Maverick",
+      "image": "https://cdn.dailymaverick.co.za/i/UfMYKwZQn8gMVxTNLTd_oTij62g=/800x0/smart/filters:strip_exif()/file/dailymaverick/wp-content/uploads/2023/04/MC-Pensioners-Estelle_4.jpg",
+      "published": "2026-12-26 04:00:00",
       "category": [
         "politics",
         "business",
         "top"
       ],
       "country": [
-        "nigeria"
+        "south africa"
       ]
     },
     {
-      "title": "'Christmas truce' between Russia and Ukraine ends",
-      "description": "'Christmas truce' between Russia and Ukraine ends Nhk World Japan . 10 Saat \u00d6nce 'Christmas truce' between Russia and Ukraine ends Nhk World Japan . 10 Saat \u00d6nc",
-      "link": "https://www.bundle.app/en/breaking-news/christmas-truce-between-russia-and-ukraine-ends-EC74DE3A-2FF8-5CDF-B529-6ADA8C9E471D",
-      "source": "Bundle",
-      "image": "https://static.bundle.app/news/8a320f23-d3f9-52f0-bbf7-e4d623475336.jpg",
-      "published": "2026-12-25 21:24:19",
+      "title": "'Utter madness': Alarm over thousands of south Essex homes as road plans vanish",
+      "description": "South Essex MP Mark Francois has challenged ministers over plans for more than 100,000 homes.",
+      "link": "https://www.echo-news.co.uk/news/26836308.south-essex-100-000-homes-spark-road-capacity-fears/",
+      "source": "Southend Echo",
+      "image": "https://www.echo-news.co.uk/resources/images/21870981/",
+      "published": "2026-12-26 04:00:00",
       "category": [
         "politics",
-        "top"
+        "top",
+        "crime"
       ],
       "country": [
-        "united states of america"
+        "united kingdom"
+      ]
+    },
+    {
+      "title": "Abuse victims say trial prolonged trauma as south Essex man jailed for 20 years",
+      "description": "Two women abused as children by south Essex man Adam Joslin said his decision to put them through a trial had worsened their psychological trauma.",
+      "link": "https://www.echo-news.co.uk/news/26844185.aaron-joslin-abuse-victims-told-basildon-court-trauma/",
+      "source": "Southend Echo",
+      "image": "https://www.echo-news.co.uk/resources/images/21881253/",
+      "published": "2026-12-26 04:00:00",
+      "category": [
+        "politics",
+        "top",
+        "crime"
+      ],
+      "country": [
+        "united kingdom"
+      ]
+    },
+    {
+      "title": "UK drivers warned they face \u00a31,000 fines for driving in these winter clothes",
+      "description": "What the Highway Code says about clothing at the wheel, and why gloves, scarves and coats may affect driving.",
+      "link": "https://www.echo-news.co.uk/news/26846115.uk-drivers-face-1-000-fines-driving-winter-clothes/",
+      "source": "Southend Echo",
+      "image": "https://www.echo-news.co.uk/resources/images/16146746/",
+      "published": "2026-12-26 04:00:00",
+      "category": [
+        "politics",
+        "top",
+        "crime"
+      ],
+      "country": [
+        "united kingdom"
       ]
     }
   ]

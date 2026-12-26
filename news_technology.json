@@ -1,15 +1,16 @@
 {
   "status": "success",
-  "totalResults": 5,
+  "totalResults": 2,
   "results": [
     {
-      "title": "What Has Bitcoin Historically Done in the 30 Days After Christmas?",
-      "description": "What Has Bitcoin Historically Done in the 30 Days After Christmas? While Bitcoin (CRYPTO: BTC) has seen a little bounce in the past week, the holiday season hasn\u2019t offered much joy to crypto holders this year. Bitcoin trades at $49,559, up 8.4% over the past seven days but down 17.9% over the past\u2026",
-      "link": "https://biztoc.com/x/d476b9342a15d855",
-      "source": "Biztoc",
-      "image": "https://cdn.biztoc.com/d476b9342a15d855_s.webp",
-      "published": "2026-12-25 14:43:57",
+      "title": "Security expert says companies need to address AI threat as Orlando Health defends against cyberattack",
+      "description": "A security expert addresses AI thread as Orlando Health enters the fifth day of system outages that are disrupting patient services and communications.",
+      "link": "https://www.wesh.com/article/security-expert-talks-ai-threat-orlando-health-defends-cyberattack/74794513",
+      "source": "Wesh 2 News",
+      "image": "https://hips.hearstapps.com/vidthumb/1dda951b-1c0e-4372-bf0d-a5fc53d41995/a3c23b66-2c83-4c88-b3b4-e47b0ca1d62e.jpg",
+      "published": "2026-12-25 21:25:00",
       "category": [
+        "top",
         "technology"
       ],
       "country": [
@@ -17,54 +18,12 @@
       ]
     },
     {
-      "title": "Ripple Is Bigger Than Ever: So Why Is XRP Losing Ground to Bitcoin, Solana?",
-      "description": "XRP trades where it did in July 2023 despite Ripple\u2019s SEC win, $2.7 billion acquisition spree and 48 new partnerships",
-      "link": "https://biztoc.com/x/519aeba592196952",
-      "source": "Biztoc",
-      "image": "https://cdn.biztoc.com/519aeba592196952_s.webp",
-      "published": "2026-12-25 14:43:56",
-      "category": [
-        "technology"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Occidental Petroleum Stock is Up - How to Play OXY's Rebound",
-      "description": "The Entire Business World on a Single Page with the Web's Most Comprehensive One-Stop Finance News Hub.",
-      "link": "https://biztoc.com/x/8d2a3138c9bf9317",
-      "source": "Biztoc",
-      "image": "https://biztoc.com/cdn/996/og.png",
-      "published": "2026-12-25 14:43:52",
-      "category": [
-        "technology"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "The Best Investing Advice I Ever Got - 4 Stocks I'd Buy",
-      "description": "Introduction Merry Christmas to everyone who celebrates! If you\u2019re reading this on the day this article went live, the stock market is closed. And hopefully, you\u2019re spending the time with family, loved ones, or just using the opportunity to This article was written by Analyst\u2019s Disclosure: I/we\u2026",
-      "link": "https://biztoc.com/x/c654b30af630ffd3",
-      "source": "Biztoc",
-      "image": "https://cdn.biztoc.com/c654b30af630ffd3_s.webp",
-      "published": "2026-12-25 14:43:49",
-      "category": [
-        "technology"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "Trips to St. Barts, ski slopes, and a 7-fish feast: How business and tech leaders are celebrating the holidays",
-      "description": "Elon Musk, Alexis Ohanian, and Lucy Guo. Joe Raedle/Getty Images; Harriet Lander - Chelsea FC/Chelsea FC via Getty Images; Chloe Kern/Getty Images Business leaders are posting their pets, presents, and luxe escapes over the holidays. Elon Musk has been gaming and Tom Brady hit the slopes. Execs\u2026",
-      "link": "https://biztoc.com/x/3580085bd17b2a45",
-      "source": "Biztoc",
-      "image": "https://cdn.biztoc.com/3580085bd17b2a45_s.webp",
-      "published": "2026-12-25 14:43:47",
+      "title": "Can a WAF buy time against CVE-2026-159443? Parameter-name inspection and its limits",
+      "description": "Can a WAF buy time against CVE-2026-159443? Parameter-name inspection and its limits CVE-2026-159443 is an unauthenticated SQL injection in facileManager before 6.0.11. Teams that cannot patch immediately often ask whether a web application firewall can block it. A carefully tuned proxy can reduce obvious attempts; it does not remove the vulnerability. Why ordinary SQL signatures are weak here The payload sits in POST parameter names consumed by module update logic through admin-servers.php?addserial. Generic rules inspect values, URL paths or a few named fields. They often miss dynamic form keys, and SQL syntax can appear with unusual spacing or encoding. Keyword matching against SELECT or SLEEP creates bypass and false-positive problems at the same time. Controls with a narrower target An application-aware proxy that parses the request body can reject POST requests to admin-servers.php whose parameter names fall outside the exact client field set expected in the deployment. Enforce the intended module_type=CLIENT, source allow-lists for managed networks, and limits on body size and parameter count. Remove or block administrative access from untrusted networks at the same time. Preserve legitimate client behavior Build the allow-list from a real patched client under normal operation. Client fields include host identity and platform metadata; security-sensitive names such as server_status and server_installed have no place in a client update. Test registering, updating and removing a lab node before enforcing the rule. A broken registration path can leave DNS, DHCP or firewall changes unapplied. The bypass and operational limits Reverse proxies differ in how they parse duplicate keys, unusual encodings and nested form data. A rule that reads one normalization while the application reads another can be bypassed. ?genserial discovery and direct requests to buildconf.php also need monitoring. These are compensating controls, not a vendor-supported security boundary. Patch and verify Keep the upgrade to facileManager 6.0.11 on the shortest practical timeline. After upgrading, confirm the core and module versions and remove field-name rules that block future legitimate client releases. Review proxy logs for blocked requests that used update_from_client=1 or suspicious parameter names, and preserve them if a deeper investigation is needed. Exposure context Formal ZoomEye observations stored for article-509b0bc0719540d9 recorded 106 matches for Search title=\"facileManager\", 0 matches for Filter vul.cve=\"CVE-2026-159443\", and 0 for the earlier app=\"facileManager\" probe. Exposure uses the Search maximum of 106. These are page-title fingerprint matches, not confirmed vulnerable versions, exposed vulnerable endpoints, or compromised systems. References CVE Program record for CVE-2026-159443 NVD record for CVE-2026-159443 facileManager advisory GHSA-5qxh-hgqp-268p facileManager fixing commit 57e43f91 facileManager v6.0.11 release notes CWA Security technical analysis VulnCheck advisory for CVE-2026-159443 ZoomEye Search evidence",
+      "link": "https://dev.to/andreagomez/can-a-waf-buy-time-against-cve-2026-159443-parameter-name-inspection-and-its-limits-5191",
+      "source": "Dev Community",
+      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fijvmmi7qlme6o2cgsmvm.png",
+      "published": "2026-12-25 21:24:40",
       "category": [
         "technology"
       ],

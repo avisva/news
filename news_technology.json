@@ -1,50 +1,84 @@
 {
   "status": "success",
-  "totalResults": 3,
+  "totalResults": 5,
   "results": [
     {
-      "title": "I tried new Flash Power Mop Pro and mop and bucket to clean my floor \u2014 one is best",
-      "description": "I put it head-to-head with my usual method to find out if it delivers and here is what I found.",
-      "link": "https://www.express.co.uk/life-style/property/2272052/new-flash-power-mop-pro-test",
-      "source": "Express",
-      "image": "https://cdn.images.express.co.uk/img/dynamic/51/237x141/2272052_1.jpg",
-      "published": "2026-12-26 04:00:00",
-      "category": [
-        "technology"
-      ],
-      "country": [
-        "united kingdom"
-      ]
-    },
-    {
-      "title": "Essex introduces UK's first planning approach to tackle battery storage fire risks",
-      "description": "A new approach to planning applications in Essex aims to reduce the risk of fires and explosions at battery storage sites and protect nearby communities",
-      "link": "https://www.gazette-news.co.uk/news/26844288.essex-fire-planners-agree-condition-battery-storage/",
-      "source": "The Gazette",
-      "image": null,
-      "published": "2026-12-26 04:00:00",
+      "title": "Astronauts to make second spacewalk to replace ISS cooling pump",
+      "description": "WASHINGTON: Two astronauts on the International Space Station will make a second spacewalk on Sunday to continue replacing a failed cooling pump on the orbiting laboratory, NASA sa...",
+      "link": "https://kuwaittimes.com/article/56185/world/astronauts-to-make-second-spacewalk-to-replace-iss-cooling-pump/",
+      "source": "Kuwait Times",
+      "image": "https://kuwaittimes.com/kuwaittimes/uploads/images/2026/12/26/491965.jpg",
+      "published": "2026-12-26 08:37:00",
       "category": [
         "top",
         "technology"
       ],
       "country": [
+        "kuwait"
+      ]
+    },
+    {
+      "title": "I asked ChatGPT to find me the next \u2018Nvidia stock\u2019 and it gave me this\u2026",
+      "description": "Our writer is searching for growth stocks that can outperform like Nvidia did for years. Which name did AI give him to look at? The post I asked ChatGPT to find me the next \u2018Nvidia stock\u2019 and it gave me this\u2026 appeared first on The Twelfth Magpie.",
+      "link": "https://www.twelfthmagpie.com/2026/12/26/i-asked-chatgpt-to-find-me-the-next-nvidia-stock-and-it-gave-me-this/",
+      "source": "Fool Uk",
+      "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/Searching-1200x675.jpg",
+      "published": "2026-12-26 08:36:58",
+      "category": [
+        "top",
+        "business",
+        "technology"
+      ],
+      "country": [
         "united kingdom"
       ]
     },
     {
-      "title": "Lookback: Three of the biggest stories across south Essex during April 2026",
-      "description": "From plans for 850 homes to a vandalised AI speed camera and the reopening of a historic Southend pub, we revisit three major stories from April 2026",
-      "link": "https://www.echo-news.co.uk/news/26804192.looking-back-three-big-south-essex-stories-april/",
-      "source": "Southend Echo",
-      "image": "https://www.echo-news.co.uk/resources/images/21872746/",
-      "published": "2026-12-26 04:00:00",
+      "title": "Tech Founder Says She Was Booted From United Airlines Flight Because She Had a Headache\u2026 The Internet Isn\u2019t Buying It",
+      "description": "A tech founder claims she was booted from a United Airlines flight after telling a crew member she was feeling better after a headache, leading to an impromptu emergency room visit after flight attendants declared her unfit to fly. The passenger claimed the incident was evidence that American Airlines and Delta are better than United, [\u2026] The post Tech Founder Says She Was Booted From United Airlines Flight Because She Had a Headache\u2026 The Internet Isn\u2019t Buying It appeared first on PYOK.",
+      "link": "https://www.paddleyourownkanoo.com/2026/12/26/tech-founder-says-she-was-booted-from-united-airlines-flight-because-she-had-a-headache-the-internet-isnt-buying-it/",
+      "source": "Paddleyourown",
+      "image": "https://www.paddleyourownkanoo.com/wp-content/uploads/2026/12/united-airlines-airbus-a321-HarrisonKim1-Shutterstock.com_.webp",
+      "published": "2026-12-26 08:36:58",
       "category": [
         "top",
         "technology",
         "crime"
       ],
       "country": [
-        "united kingdom"
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Significant Changes Ahead for Driving Regulations in India",
+      "description": "The Indian government is preparing to introduce significant changes to driving regulations, including allowing 16-year-olds to operate certain electric two-wheelers and implementing stricter penalties for traffic violations. Proposed amendments to the Motor Vehicle Act will also extend the duration for vehicle registration in other states and modify medical certificate requirements for drivers. These changes aim to enhance road safety and streamline vehicle regulations. The new rules are expected to be presented in Parliament soon, but current regulations remain in effect until then. Stay tuned for more updates on this important legislative development.",
+      "link": "https://gyanhigyan.com/national/significant-changes-ahead-for-driving-regulations-in-india/cid19769897.htm",
+      "source": "Gyanhigyan",
+      "image": "https://gyanhigyan.com/static/c1e/client/99589/downloaded/58916108d05db93c2692dfca5101848a.webp?width=1280&height=720&resizemode=4",
+      "published": "2026-12-26 08:36:55",
+      "category": [
+        "politics",
+        "top",
+        "technology"
+      ],
+      "country": [
+        "india"
+      ]
+    },
+    {
+      "title": "DEVGN CINEX targets premium entertainment market in Guwahati with 3D and Dolby Atmos experience",
+      "description": "DEVGN CINEX is looking to strengthen its presence in Guwahati\u2019s entertainment sector by offering a premium cinematic experience featuring advanced 3D",
+      "link": "https://guwahatiobserver.com/devgn-cinex-targets-premium-entertainment-market-in-guwahati-with-3d-and-dolby-atmos-experience/",
+      "source": "Guwahati Observer",
+      "image": "https://guwahatiobserver.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-1.25.18-PM-2.jpeg",
+      "published": "2026-12-26 08:36:42",
+      "category": [
+        "top",
+        "entertainment",
+        "technology"
+      ],
+      "country": [
+        "india"
       ]
     }
   ]

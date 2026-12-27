@@ -1,17 +1,31 @@
 {
   "status": "success",
-  "totalResults": 1,
+  "totalResults": 2,
   "results": [
     {
-      "title": "AI's next big leap shrouded in Silicon Valley secrecy",
-      "description": "For a dismal reminder of our moral shortcomings, look no further than how humans treat animals destined for our dinner plates.",
-      "link": "https://pantagraph.com/article_78aa47d6-cd6d-58e5-9bb3-3dd0edfa43a7.html",
-      "source": "Pantagraph",
-      "image": "https://bloximages.chicago2.vip.townnews.com/pantagraph.com/content/tncms/assets/v3/editorial/7/88/788442b5-4b6e-5a28-b1c9-0bd257224e61/6b2fb11f1d4d7.image.jpg",
-      "published": "2026-12-26 12:21:00",
+      "title": "New restrictions are coming to Instagram teen accounts in Feb.",
+      "description": "PORTSMOUTH, Va. (WAVY) \u2014 Earlier this month, Meta announced a new set of regulations to help parents limit teen Instagram and Facebook accounts and provide safeguards for social media. Instagram and Facebook 'teen accounts' now have two new features: break reminders and parental algorithm controls. Break reminders are automatic pop-up reminders when a teen has [...]",
+      "link": "https://www.wavy.com/news/national/new-restrictions-are-coming-to-instagram-teen-accounts-in-feb/",
+      "source": "Wavy Television",
+      "image": "https://www.wavy.com/wp-content/uploads/sites/3/2025/09/Instagram_teens_AP.png?w=900",
+      "published": "2026-12-26 18:49:49",
       "category": [
         "top",
-        "environment",
+        "technology"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "North Korean Hackers Used American AI In Massive Crypto Theft: Report",
+      "description": "According to The Wall Street Journal, North Korean cyber actors used U.S. AI tools at every stage of a $400 million crypto-theft campaign.",
+      "link": "https://www.ibtimes.com/north-korean-hackers-ai-tools-binance-breach-3811301",
+      "source": "International Business Times",
+      "image": "https://d.ibtimes.com/en/full/4450428/north-korean-hackers-reportedly-used-american-ai-tools-target-victims.jpg?w=1600&h=900&q=88&f=f2242282c9fb8ddce6a1c894fc25ff0b",
+      "published": "2026-12-26 18:49:38",
+      "category": [
+        "top",
         "technology"
       ],
       "country": [

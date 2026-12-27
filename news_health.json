@@ -1,22 +1,5 @@
 {
   "status": "success",
-  "totalResults": 1,
-  "results": [
-    {
-      "title": "Can Sparkling Water Increase Your Risk of Colorectal Cancer?",
-      "description": null,
-      "link": "https://www.verywellhealth.com/sparkling-water-and-colorectal-cancer-risk-11956491",
-      "source": "Verywell Health",
-      "image": "https://www.verywellhealth.com/thmb/v88TbI2fAE9ZXI-D7_vE0iP5Vxk=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/VWH-GettyImages-2261770170-86e5f681c65243158d79deaa27f4b3cc.jpg",
-      "published": "2026-12-27 02:12:04",
-      "category": [
-        "environment",
-        "top",
-        "health"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    }
-  ]
+  "totalResults": 0,
+  "results": []
 }

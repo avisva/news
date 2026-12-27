@@ -1,5 +1,22 @@
 {
   "status": "success",
-  "totalResults": 0,
-  "results": []
+  "totalResults": 1,
+  "results": [
+    {
+      "title": "The Rest Is History hosts discuss the American Revolution from a British perspective",
+      "description": "David Remnick speaks with Dominic Sandbrook and Tom Holland about how British historians view the American Revolution and its place in world history compared to other events.",
+      "link": "https://us.headtopics.com/news/the-rest-is-history-hosts-discuss-the-american-revolution-91069063",
+      "source": "Headtopics",
+      "image": "https://i.headtopics.com/images/2026/12/27/wnyc/the-rest-is-history-hosts-discuss-the-american-rev-the-rest-is-history-hosts-discuss-the-american-rev-B51479E1887EA11C54AAC719FF8F02F3-16x9.webp",
+      "published": "2026-12-27 11:28:00",
+      "category": [
+        "politics",
+        "top",
+        "science"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    }
+  ]
 }

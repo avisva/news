@@ -1,5 +1,22 @@
 {
   "status": "success",
-  "totalResults": 0,
-  "results": []
+  "totalResults": 1,
+  "results": [
+    {
+      "title": "Disney pulls the plug on spousal insurance for 200,000 employees",
+      "description": "Disney is pulling the plug on some of its health insurance policies.",
+      "link": "https://us.headtopics.com/news/disney-pulls-the-plug-on-spousal-insurance-for-200-000-91074276",
+      "source": "Headtopics",
+      "image": null,
+      "published": "2026-12-27 16:46:00",
+      "category": [
+        "top",
+        "business",
+        "health"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    }
+  ]
 }

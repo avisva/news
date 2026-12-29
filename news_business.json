@@ -1,21 +1,50 @@
 {
   "status": "success",
-  "totalResults": 1,
+  "totalResults": 3,
   "results": [
     {
-      "title": "Zelensky appoints three new members to National Securities Commission",
-      "description": "President Volodymyr Zelensky has appointed three new members to the National Securities and Stock Market Commission and dismissed Irakli Baramia from the Commission.",
-      "link": "https://www.ukrinform.net/rubric-economy/4199655-zelensky-appoints-three-new-members-to-national-securities-commission.html",
-      "source": "Ukrinform",
-      "image": "https://static.ukrinform.com/photos/2024_12/thumb_files/630_360_1734720786-787.png",
-      "published": "2026-12-29 02:32:00",
+      "title": "Roundabout Sisters: A changing city",
+      "description": "Sisters hit the 4,000-population mark in 2026 \u2013 4,074 according to extracted data from the gold standard of population statistics for Oregon, Portland State University. That makes us an entirely different place from only 25 years ago when the population sat at 959. The explosion came between 2000 and 2010 when we doubled to 2,038. Since then, we have been growing at a compound annual rate of 4.42...",
+      "link": "https://www.nuggetnews.com/story/2026/12/30/opinion/roundabout-sisters-a-changing-city/39980.html",
+      "source": "The Nugget Newspaper",
+      "image": "https://www.nuggetnews.com/home/cms_data/dfault/images/companylogo_facebook.png",
+      "published": "2026-12-29 09:43:00",
       "category": [
         "top",
-        "politics",
+        "business",
+        "science"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Cyberattack at Canadian Blood Services Impacting National Supply - VOCM",
+      "description": "Cyberattack at Canadian Blood Services Impacting National Supply VOCM Canadian Blood Services says it's responding to cybersecurity incident as donor centres remain open CBC Cyber attack on CBS at worst possible time Quinte News Canadian Blood Services makes urgent appeal for donors amid cybersecurity incident CityNews Toronto Canadian Blood Services urges walk-ins amid cyberattack online bookings outage Global News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONUFZWk5USFlwUU5vNmFHbVRFX09RZmV1TVc3Y00wd0x1UEJOSzZLMUczT3BGMzc5VlRkN2RLeDNDOTN4Y0owMEhfMnFob3lpUURBZllZMWVWYklFUE9WUEJad2E3eTJ2dlZSeUxNbFZLbElNMVAwbHVxa3lRQzFudEcyNGxqQ1lrRkdMeVM3ZDRnbXZxMjZGQQ?oc=5",
+      "source": "Google News",
+      "image": null,
+      "published": "2026-12-29 09:43:00",
+      "category": [
         "business"
       ],
       "country": [
-        "ukraine"
+        "canada"
+      ]
+    },
+    {
+      "title": "Delayed filed Form 10-IE do not disentitle of New Tax Regime in subsequent years",
+      "description": "Delayed Filing of Form 10-IE Does Not Automatically Disentitle Assessee from New Tax Regime in Subsequent Years ITAT Allows Benefit of Section 115BAC Holding That Filing of Form 10-IE Is Directory; New Tax Regime Cannot Be Denied for Subsequent Assessment Year Merely Because Form Was Filed Belatedly in Earlier Year Without Its Benefit Having Been Disallowed Head Notes Income-tax Act, 1961 \u2013 Section 115BAC \u2013 New Tax Regime \u2013 Form 10-IE \u2013 Belated Filing \u2013 Directory or Mandatory Requirement \u2013 Continuity of Option \u2013 Subsequent Assessment Year \u2013 Assessee opted for the new tax regime for AY 2022-23 by filing The post Delayed filed Form 10-IE do not disentitle of New Tax Regime in subsequent years appeared first on Abcaus.",
+      "link": "https://abcaus.in/income-tax/delayed-filed-form-10-ie-do-not-disentitle-of-new-tax-regime-in-subsequent-years.html",
+      "source": "Abcaus",
+      "image": "https://abcaus.in/wp-content/uploads/2025/08/new-tax-regime.avif",
+      "published": "2026-12-29 09:42:59",
+      "category": [
+        "top",
+        "business"
+      ],
+      "country": [
+        "india"
       ]
     }
   ]

@@ -1,18 +1,33 @@
 {
   "status": "success",
-  "totalResults": 1,
+  "totalResults": 2,
   "results": [
     {
-      "title": "U.S. Navy Enhances On-Ship Manufacturing to Reduce Supply Chain Delays",
-      "description": "The U.S. Navy is adding new capabilities to allow warships and Marines to manufacture specific replacement items onboard, avoiding weeks of waits for traditional supply chain deliveries. Parts, tools, and aircraft-related items have been produced aboard USS Makin Island (LHD 8) to maintain essential equipment and force availability.",
-      "link": "https://us.headtopics.com/news/u-s-navy-enhances-on-ship-manufacturing-to-reduce-supply-91120805",
-      "source": "Headtopics",
-      "image": "https://i.headtopics.com/images/2026/12/29/intengineering/u-s-navy-enhances-on-ship-manufacturing-to-reduce--u-s-navy-enhances-on-ship-manufacturing-to-reduce--D14645853B68785A43999A47ABDA1797-16x9.webp",
-      "published": "2026-12-29 14:25:00",
+      "title": "NASA Satellite Data Proves This Year's El Ni\u00f1o Is Much Worse Than We Thought",
+      "description": "You've likely heard talk about this winter's El Ni\u00f1o weather pattern, but now NASA satellite data has revealed the extent of its impact.",
+      "link": "https://www.bgr.com/2359263/nasa-satellite-shows-record-breaking-el-nino-climate-change/",
+      "source": "Bgr",
+      "image": "https://www.bgr.com/img/gallery/nasa-satellite-data-proves-this-years-el-nio-is-much-worse-than-we-thought/l-intro-1798571056.jpg",
+      "published": "2026-12-29 22:17:00",
       "category": [
-        "top",
+        "technology"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Measles surges toward 10,000 U.S. cases",
+      "description": "Measles continues to surge in the United States, with cases now approaching 10,000 this year.",
+      "link": "https://www.washingtontimes.com/news/2026/dec/29/us-cases-measles-surges-toward-10000/",
+      "source": "The Washington Times",
+      "image": "https://twt-thumbs.washtimes.com/media/image/2026/12/09/Measles_Infants_693_3_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+      "published": "2026-12-29 22:16:59",
+      "category": [
+        "entertainment",
+        "health",
         "technology",
-        "business"
+        "environment"
       ],
       "country": [
         "united states of america"

@@ -1,45 +1,29 @@
 {
   "status": "success",
-  "totalResults": 3,
+  "totalResults": 4,
   "results": [
     {
-      "title": "Marco Rubio Emerges as Key Figure in US Strikes on Cuba",
-      "description": "Rubio, the son of Cuban immigrants, has long opposed Havana\u2019s communist government and advocated tougher US policies against Cuba.",
-      "link": "https://www.newsofbahrain.com/en/article/marco-rubio-emerges-as-key-figure-in-us-strikes-on-cuba",
-      "source": "News Of Bahrain",
-      "image": "https://mdisebzgyrtdwsnwlszm.supabase.co/storage/v1/object/public/og-cards/article/en/marco-rubio-emerges-as-key-figure-in-us-strikes-on-cuba/1798537380931-v2.jpg",
-      "published": "2026-12-29 09:43:00",
+      "title": "Nearly 60,000 displaced people shelter in Myanmar's Myitkyina township",
+      "description": "YANGON: Nearly 60,000 people displaced by armed conflicts in Kachin State have fled to Myitkyina township, where they are currently taking shelter, according to local administrative officials.",
+      "link": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/29/nearly-60000-displaced-people-shelter-in-myanmar039s-myitkyina-township",
+      "source": "The Star",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/29/4284380.png",
+      "published": "2026-12-29 14:25:00",
       "category": [
         "top",
         "politics"
       ],
       "country": [
-        "bahrain"
+        "malaysia"
       ]
     },
     {
-      "title": "Holmes selection to Arkansas Supreme Court a good start",
-      "description": "If Gov. Sarah Sanders thought of it herself, I admit surprise and compliment her. If she didn't, I thank the person who put the idea in her head. Either way, due credit is eventually hers. Thank you, ma'am. I like to encourage people when they try to do better.",
-      "link": "https://www.nwaonline.com/news/2026/dec/29/holmes-selection-to-arkansas-supreme-court-a-good/",
-      "source": "Nwaonline",
-      "image": null,
-      "published": "2026-12-29 09:43:00",
-      "category": [
-        "top",
-        "politics",
-        "lifestyle"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "US strikes on Cuba spark emergency UN Security Council meeting: live",
-      "description": "The United Nations Security Council is holding an emergency meeting Tuesday to discuss U.S. strikes on Cuba.",
-      "link": "https://www.thespectrum.com/story/news/world/2026/12/29/cuba-us-strikes-trump-updates--live/93403082007/",
-      "source": "The Spectrum",
-      "image": "https://www.thespectrum.com/gcdn/authoring/authoring-images/2026/12/28/USAT/93403147007-20261228-t-234544-z-1215262172-rc-2-ahpaimhsq-rtrmadp-3-cubacrisisusanewyork.JPG",
-      "published": "2026-12-29 09:43:00",
+      "title": "Chicagoans Protest Trump\u2019s Bombing Of Cuba",
+      "description": "Monday's protest in the Loop saw hundreds of Chicagoans decry the Trump administration's bombing of Cuba.",
+      "link": "https://blockclubchicago.org/2026/12/29/chicagoans-protest-trumps-bombing-of-cuba/",
+      "source": "Block Club Chicago",
+      "image": "https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/12/122826-Cuba-Protest_40-scaled.jpg?fit=2560%2C1707&ssl=1",
+      "published": "2026-12-29 14:25:00",
       "category": [
         "top",
         "politics",
@@ -47,6 +31,35 @@
       ],
       "country": [
         "united states of america"
+      ]
+    },
+    {
+      "title": "What to Watch Out For in Central Asia in 2027",
+      "description": "An incomplete survey of predictable expectations and unpredictable currents.",
+      "link": "https://thediplomat.com/2026/12/what-to-watch-out-for-in-central-asia-in-2027/",
+      "source": "The Diplomat",
+      "image": "https://images.thediplomat.com/v1/td-list-l-2/2025/06/thediplomat_2025-06-27-164116.jpg",
+      "published": "2026-12-29 14:25:00",
+      "category": [
+        "politics"
+      ],
+      "country": [
+        "japan"
+      ]
+    },
+    {
+      "title": "\"Was called for a meeting\": MEA on Indian High Commissioner's meeting with Bangladesh Foreign Minister",
+      "description": "The Ministry of External Affairs MEA on Tuesday confirmed that the Indian High Commissioner to Bangladesh was called for a meeting by the neighbouring countrys Foreign Ministry after Dhaka conveyed its concerns regarding ousted Prime Minister Sheikh Hasinas attempt to return home New Delhi also called on Bangladesh to guarantee the safety of Indian diplomatic premises and personnel in the wake of threats directed at its missions",
+      "link": "https://www.devdiscourse.com/article/international/4026761-was-called-for-a-meeting-mea-on-indian-high-commissioners-meeting-with-bangladesh-foreign-minister",
+      "source": "Devdiscourse",
+      "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/29_12_2026_19_54_56_4445628.jpg&amp;width=920",
+      "published": "2026-12-29 14:24:59",
+      "category": [
+        "top",
+        "politics"
+      ],
+      "country": [
+        "india"
       ]
     }
   ]

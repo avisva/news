@@ -3,12 +3,12 @@
   "totalResults": 4,
   "results": [
     {
-      "title": "Fail-Closed Agent Security in Practice: Combining NVIDIA OpenShell, Nym Mixnet, and Bittensor VerifyNet (NetUID 827)",
-      "description": "Most autonomous AI agents today fail open: when a sandbox proxy hiccups, a privacy relay drops, or a tool returns malformed data, the agent silently falls back to direct network access or blindly approves the action. Across three open-source ArcanumFleet builds this month, we tested a stricter pattern \u2014 fail-closed defaults at every layer: 1. Execution & Egress Boundary: NVIDIA OpenShell (v0.1.12) In ArcanumFleet Workshop Guard (live web app), we wrapped an OpenClaw x402 workflow in an openshell policy lint-verified v0.1.12 policy using Landlock filesystem isolation, a strict binary allowlist (/usr/local/bin/python3.11), and an L7 REST egress allowlist (arcanumfleet.com, api.arcanumfleet.com, clawhub.ai). Approved calls: All 3 public x402 endpoints returned 200 OK and generated /sandbox/out/report.md. Out-of-policy probes: Reading .env.demo, requesting https://example.com (Errno 13 Permission denied), and invoking ssh -V were all blocked live at the sandbox boundary. 2. Network Privacy Boundary: Nym Mixnet (v1.1.91) Even read-only DeFi agents leak their watchlist when polling public RPCs directly. In ArcanumFleet ShadowAgent (live simulator), we built a zero-dependency Python stdlib RFC 1928 SOCKS5h (remote DNS) client over TLS for BNB Smart Chain Testnet (Chain ID 97): Transport Live Gas Measured Latency Leaked Direct Requests Verdict Direct Public RPC 0.1 gwei 213.3 ms 1 (origin IP visible) ALLOW Nym Mixnet (127.0.0.1:1080) 1367.9 ms (+1.15s) 0 (origin IP hidden) Nym Disconnected (Fail-Closed) 0.0 gwei 7.3 ms 0 (never falls back) PAUSE Every shadow verdict stays auto_promote: false until an explicit human approval gate signs off on an ALLOW tick. 3. Consensus Verification Boundary: Bittensor VerifyNet (NetUID 827) In Arcanum VerifyNet (live simulator, registered live on Bittensor Testnet NetUID 827), validators issue fresh randomized x402 & DeFi risk-gate challenges (50% subtly poisoned) every epoch. Any miner that blindly approves a poisoned payload scores 0.0. SubnetGuard Stress-Test (50 rounds): Honest Verifier (1.00 avg, 47.6% weight) dominates Lazy Always-ALLOW (0.36), Weight-Copier (0.26), and Random Guesser (0.48) at 89,211 ops/sec (p50: 0.002ms). x402 Consumer Router: Aggregates weighted miner votes into SHA-256 Consensus Verification Receipts, rejecting poisoned payloads even when adversarial minority miners vote ALLOW. Explore ArcanumFleet Live Architecture & x402/MCP Comparison: https://arcanumfleet.tech/compare.html x402 v2 Portal (25 Live MCP Tools, Zero API Keys): https://arcanumfleet.tech/x402 Full Open-Source Portfolio: https://arcanumfleet.tech/overview",
-      "link": "https://dev.to/larynab/fail-closed-agent-security-in-practice-combining-nvidia-openshell-nym-mixnet-and-bittensor-43e9",
-      "source": "Dev Community",
-      "image": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fizwz749bgjqpbkpb10ww.png",
-      "published": "2026-12-31 03:58:00",
+      "title": "Where Will Nvidia Stock Be in 2028?",
+      "description": "After a terrible performance in the past three months, Nvidia (NASDAQ:NVDA) investors are probably wondering if it is worth holding on to the chip giant's shares in the New Year, given the recent state of affairs at the company. Co-founder and CEO Jensen Huang's resignation over his alleged\u2026",
+      "link": "https://biztoc.com/x/d2f7afed0d968c7e",
+      "source": "Biztoc",
+      "image": "https://cdn.biztoc.com/d2f7afed0d968c7e_s.webp",
+      "published": "2026-12-31 09:45:59",
       "category": [
         "technology"
       ],
@@ -17,43 +17,40 @@
       ]
     },
     {
-      "title": "India And Russia Eye Major Upgrade of 270 Su-30MKI Fighters To Keep Fleet Flying Into The 2050s",
-      "description": "India and Russia are exploring an ambitious modernisation plan covering more than 270 Su-30MKI multirole fighters, potentially transforming the Indian Air Force's largest combat aircraft fleet with advanced engines, indigenous radar, electronic warfare systems and upgraded avionics, Army Recognition reported. The proposed overhaul could extend the operational life of these Russian-origin fighters",
-      "link": "https://www.indiandefensenews.in/2026/12/india-and-russia-eye-major-upgrade-of.html",
-      "source": "Indiandefensenews",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYnApHQHWiamXXnCmgIvI0Wox-i1yRr90lGFciKUYHKIDpBwpTQEuQRxMNI0Ec0yEuU9G96VEe6fgLNk-A-BkhhR7gJ_MSYKekGIU7mHQLYSEjbnAvlwGZNchJMNmpVdXuYeqCyf8WExqFaeF98laRcvq5LTTVx3A2kmgNw4rtQti3CiwqcKQMK4gj-8k/s72-c/Sukhoi_Su-30MKI_Fighter.jpg",
-      "published": "2026-12-31 03:58:00",
+      "title": "What Is One of the Best Dividend Stocks to Buy With $5,000 Right Now?",
+      "description": "Does your portfolio need another income investment for 2027 (and perhaps beyond)? Do you already own all the most obvious dividend payers, like Coca-Cola (NYSE:KO) and oil giant Chevron (NYSE:CVX)? Take a look off the beaten path at grocery store chain Kroger (NYSE:KR). Seriously. This ticker\u2026",
+      "link": "https://biztoc.com/x/1bc969c1e832fc34",
+      "source": "Biztoc",
+      "image": "https://cdn.biztoc.com/1bc969c1e832fc34_s.webp",
+      "published": "2026-12-31 09:45:55",
       "category": [
-        "top",
-        "technology",
-        "politics"
-      ],
-      "country": [
-        "india"
-      ]
-    },
-    {
-      "title": "Samsung Odyssey Neo G9 Announced for CES 2027: Dual FHD Mode Cuts 75% of Pixels for 50% More Refresh",
-      "description": "Samsung Odyssey Neo G9 lists a Dual FHD mode for CES 2027 that cuts 75% of pixels for only 50% more refresh, up to 360Hz. Samsung has not published link requirements, panel type, price or release date, and its two Razer-collaboration 45-inch OLED G9 monitors list no refresh rate either, ahead of the January 6-9 show.",
-      "link": "https://www.techtimes.com/articles/333190/20261230/samsung-odyssey-neo-g9-announced-ces-2027-dual-fhd-mode-cuts-75-pixels-50-more-refresh.htm",
-      "source": "Techtimes",
-      "image": "https://d.techtimes.com/en/full/480458/samsung-odyssey-neo-g9.jpg",
-      "published": "2026-12-31 03:57:38",
-      "category": [
-        "top",
         "technology"
       ],
       "country": [
-        "united kingdom"
+        "united states of america"
       ]
     },
     {
-      "title": "Grok copied from Claude until Anthropic cut it off",
-      "description": "SpaceX engineers resorted to personal Claude accounts after January's shutoff, but Anthropic suspended those too.",
-      "link": "https://premium.boingboing.net/p/grok-copied-from-claude-until-anthropic",
-      "source": "Boing Boing",
-      "image": "https://substackcdn.com/image/fetch/$s_!APQI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7fe84320-3672-4209-8d99-0287b00f4392_1200x675.jpeg",
-      "published": "2026-12-31 03:57:34",
+      "title": "Is a Reckoning Coming for the Second-Priciest Stock Market in 2027? History Couldn't Be Any Clearer",
+      "description": "For the better part of the last four years, the artificial intelligence (AI) revolution has been powering the iconic Dow Jones Industrial Average (DJINDICES:^DJI), benchmark S&P 500 (SNPINDEX:^GSPC), and innovation-inspired Nasdaq Composite (NASDAQINDEX:^IXIC) to all-time highs. Empowering\u2026",
+      "link": "https://biztoc.com/x/0495330e9f5397cb",
+      "source": "Biztoc",
+      "image": "https://cdn.biztoc.com/0495330e9f5397cb_s.webp",
+      "published": "2026-12-31 09:45:49",
+      "category": [
+        "technology"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "\u2018Very Good Idea\u2019: Bill Ackman Urges Trump, Scott Bessent to Back Housing Proposal to Ease Tax Rules for\u2026",
+      "description": "Bill Ackman backs proposal urging Trump administration to change tax rules to encourage rental-to-condo conversions.",
+      "link": "https://biztoc.com/x/25f5b82fb4e17cea",
+      "source": "Biztoc",
+      "image": "https://cdn.biztoc.com/25f5b82fb4e17cea_s.webp",
+      "published": "2026-12-31 09:45:42",
       "category": [
         "technology"
       ],

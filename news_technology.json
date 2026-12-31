@@ -1,5 +1,38 @@
 {
   "status": "success",
-  "totalResults": 0,
-  "results": []
+  "totalResults": 2,
+  "results": [
+    {
+      "title": "Judge Rules Trump Paid Truth Social Early Access Likely Unconstitutional",
+      "description": "A Barack Obama-appointed federal judge says Trump's $100,000 Truth API subscription for early access to his posts likely violates the Constitution. The ruling came as at least 12 entities, including Wall Street firms, subscribed.",
+      "link": "https://us.headtopics.com/news/judge-rules-trump-paid-truth-social-early-access-likely-91154125",
+      "source": "Headtopics",
+      "image": null,
+      "published": "2026-12-30 19:40:00",
+      "category": [
+        "top",
+        "technology",
+        "politics"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Today's Wordle Hints & Answer - December 30, 2026 (Puzzle #2020)",
+      "description": "Discovering the answer to today's Wordle requires you to break apart the puzzle, without falling to the same tricks that ruin other players' streaks.",
+      "link": "https://screenrant.com/todays-wordle-hints-answer-december-30-2026-puzzle-2020/",
+      "source": "Screenrant",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/image-psd-30d7c5a8d7bc082984f6756985e7e632.jpg",
+      "published": "2026-12-30 19:39:53",
+      "category": [
+        "top",
+        "technology",
+        "business"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    }
+  ]
 }

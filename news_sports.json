@@ -1,14 +1,30 @@
 {
   "status": "success",
-  "totalResults": 2,
+  "totalResults": 4,
   "results": [
     {
-      "title": "Colney Heath climb to third after 1-0 win over AFC Welwyn",
-      "description": "Colney Heath beat AFC Welwyn 1-0 through Bradley Dixon-Smith\u2019s goal, moving third on 45 points before Saturday\u2019s away trip to Tring Athletic.",
-      "link": "https://www.hertsad.co.uk/sport/26852666.colney-heath-beat-afc-welwyn-1-0-move-third/",
-      "source": "Hertsad",
-      "image": "https://www.hertsad.co.uk/resources/images/21399847/",
-      "published": "2026-12-30 12:18:00",
+      "title": "Security prep underway for Times Square New Year's Eve festivities",
+      "description": "The eyes of the world will be on New York City again this year for the iconic New Year's Eve ball drop.",
+      "link": "http://www.ny1.com/nyc/all-boroughs/public-safety/2027/12/30/security-prep-underway-for-times-square-new-years-eve-festivities",
+      "source": "New York 1",
+      "image": null,
+      "published": "2026-12-30 19:40:00",
+      "category": [
+        "top",
+        "sports",
+        "crime"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Kemi Badenoch is winning the battle with Andy Burnham",
+      "description": null,
+      "link": "https://www.thetimes.com/comment/columnists/article/kemi-badenoch-andy-burnham-tony-sewell-m5rdsczhv",
+      "source": "The Times",
+      "image": null,
+      "published": "2026-12-30 19:40:00",
       "category": [
         "sports"
       ],
@@ -17,17 +33,34 @@
       ]
     },
     {
-      "title": "'I\u2019m a big prospect' \u2013 Novak Djokovic jokes about reinventing himself at 39 with racket tweaks kept secret",
-      "description": "At the age of 39, Novak Djokovic is still trying to find ways of improving his craft on the tennis court. It seems to be working, with the Serbian ageing like wine on the court after reaching the final of the Six Kings Slam.",
-      "link": "https://www.yardbarker.com/tennis/articles/im_a_big_prospect_novak_djokovic_jokes_about_reinventing_himself_at_39_with_racket_tweaks_kept_secret/s1_17460_44777412",
-      "source": "Yardbarker",
-      "image": "https://us-west-2-gw-2.yardbarker.com/images/yb_white_on_black_medium.jpg",
-      "published": "2026-12-30 12:18:00",
+      "title": "Botafogo announce their first signing for 2027",
+      "description": "Now it's official. Botafogo confirmed the signing of defensive midfielder Jair on Wednesday (30). The 32-year-old signed a contract with the Glorioso through the end of 2028. He joined on a free transf...",
+      "link": "https://sports.yahoo.com/soccer/articles/botafogo-announce-first-signing-2027-194000351.html",
+      "source": "Yahoo! News",
+      "image": "https://s.yimg.com/lo/mysterio/api/73ab9ce23c29a6f443ad39f65560155347c333bda57935ff16fe89b879182046/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fonefootball_articles_802%2F016cd761dee5fb745df7e23bfcd3120d.png_up.jpg",
+      "published": "2026-12-30 19:40:00",
       "category": [
-        "sports"
+        "sports",
+        "breaking"
       ],
       "country": [
         "united states of america"
+      ]
+    },
+    {
+      "title": "Aaron Rodgers' potential move to the New York Giants has taken an interesting turn after a new claim surfaced online",
+      "description": "With McCarthy expected to miss weeks because of a fractured thumb, Winston will start for the Giants. Meanwhile, an X user\u2019s claim of a Zoom call with Aaron Rodgers has not been verified. New York reportedly explored Rodgers and made preliminary contact, though talks were not described as advanced. Harbaugh says another quarterback remains a possibility. Rodgers is available after Pittsburgh, but no Giants deal has been announced.",
+      "link": "https://timesofindia.indiatimes.com/sports/nfl/news/aaron-rodgers-potential-move-to-the-new-york-giants-has-taken-an-interesting-turn-after-a-new-claim-surfaced-online/articleshow/137181664.cms",
+      "source": "The Times Of India",
+      "image": null,
+      "published": "2026-12-30 19:39:48",
+      "category": [
+        "top",
+        "sports",
+        "crime"
+      ],
+      "country": [
+        "india"
       ]
     }
   ]

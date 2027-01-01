@@ -1,16 +1,31 @@
 {
   "status": "success",
-  "totalResults": 3,
+  "totalResults": 5,
   "results": [
     {
-      "title": "Judge: Trump post access likely violates Constitution",
-      "description": "A federal judge said Tuesday that President Donald Trump and other senior White House officials probably violated the Constitution by allowing Trump's media company to sell investors early access to the president's Truth Social posts.",
-      "link": "https://www.nwaonline.com/news/2026/dec/31/judge-trump-post-access-likely-violates/",
-      "source": "Nwaonline",
+      "title": "Bossier City Police Urge Residents to Celebrate New Year\u2019s Eve Safely and Drive Sober",
+      "description": "As we prepare to welcome the New Year, the Bossier City Police Department wants to remind everyone to celebrate responsibly and make safety a priority. New Year\u2019s Eve is a time for celebration, family, and friends, but we want to \u2026 Read More",
+      "link": "https://bossierpress.com/bossier-city-police-urge-residents-to-celebrate-new-years-eve-safely-and-drive-sober/",
+      "source": "Bossier Press-tribune",
       "image": null,
-      "published": "2026-12-31 09:46:00",
+      "published": "2026-12-31 14:25:00",
       "category": [
         "top",
+        "politics",
+        "lifestyle"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "David Shribman | January brings uncertain future for Florida, DeSantis",
+      "description": "VERO BEACH, Florida \u2014 For eight years, this state has been a petri dish of political experimentation. It defied widespread pandemic restrictions. It sharply limited abortion. It went to war against diversity programs. It declared a state of immigration emergency.\u2026",
+      "link": "https://www.times-news.com/opinion/david-shribman-january-brings-uncertain-future-for-florida-desantis/article_847606f1-0429-4d71-9c45-28d26ffca34d.html",
+      "source": "The Cumberland Times-news",
+      "image": "https://bloximages.chicago2.vip.townnews.com/times-news.com/content/tncms/assets/v3/editorial/7/c1/7c1d5686-98e1-45f1-a10e-43e68157727f/69aae9c6cb26e.image.jpg?resize=300%2C194",
+      "published": "2026-12-31 14:25:00",
+      "category": [
         "politics"
       ],
       "country": [
@@ -18,35 +33,50 @@
       ]
     },
     {
-      "title": "Trump ends Rwanda and South Africa\u2019s beneficiary trade status from January 1",
+      "title": "Jamaican man faced US marriage fraud claims; second marriage petition granted",
       "description": null,
-      "link": "https://cms.cnbcafrica.com/2026/trump-ends-rwanda-and-south-africas-beneficiary-trade-status-from-january-1/",
-      "source": "Consumer News And Business Channel Africa",
+      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/a-jamaican-man-entered-the-us-on-a-tourist-visa-in-2004-married-two-american-citizens-and-faced-allegations-of-marriage-fraud-although-a-petition-based-on-his-second-marriage-was-later-granted/articleshow/137170350.cms",
+      "source": "The Times Of India",
       "image": null,
-      "published": "2026-12-31 09:45:55",
+      "published": "2026-12-31 14:25:00",
       "category": [
         "top",
-        "business",
+        "lifestyle",
         "politics"
       ],
       "country": [
-        "south africa"
+        "india"
       ]
     },
     {
-      "title": "Scottish minister Fergus Ewing pitched \u2018all star\u2019 Old Firm game to curb sectarianism",
-      "description": "Fergus Ewing suggested Celtic and Rangers players should team up to tackle sectarianism in a 2011 paper to cabinet",
-      "link": "https://news.stv.tv/politics/scottish-minister-fergus-ewing-pitched-all-star-old-firm-game-to-curb-sectarianism",
-      "source": "Stv News",
-      "image": "https://news.stv.tv/wp-content/uploads/2026/12/9a99eeb7b4700ad6383c73bb06256ddc-1798710231-819x720.jpg",
-      "published": "2026-12-31 09:45:41",
+      "title": "Gurez Avalanche: BJP Targets Omar Abdullah Over 'Delayed' Response, NC Hits Back As Political Blame Game Erupts",
+      "description": "The BJP accused Omar Abdullah's government of failing to ensure timely evacuation before the deadly Gurez avalanche, with Sunil Sharma alleging ministers were busy making reels. The National Conference hit back, accusing the BJP of politicising the tragedy. Meanwhile, Omar sought Centre's assistance for rescue operations, while Mehbooba Mufti urged political parties to avoid blame games.",
+      "link": "https://www.freepressjournal.in/india/gurez-avalanche-bjp-targets-omar-abdullah-over-delayed-response-nc-hits-back-as-political-blame-game-erupts",
+      "source": "The Free Press Journal",
+      "image": "https://media.assettype.com/freepressjournal/2026-12-31/vw1ogmwi/Untitled-Design-2026-12-31T195401.766.jpg",
+      "published": "2026-12-31 14:24:55",
       "category": [
-        "sports",
-        "politics",
-        "top"
+        "top",
+        "politics"
       ],
       "country": [
-        "united kingdom"
+        "india"
+      ]
+    },
+    {
+      "title": "CM Satheesan\u2019s new age Kerala dream takes centre stage in New Year message",
+      "description": "Thiruvananthapuram, Dec 31 (SocialNews.XYZ) Kerala Chief Minister V.D. Satheesan on Thursday thanked the people for bringing the United Democratic Front (UDF) to power and said that the Congress government was entering 2027 with steps to... The post CM Satheesan\u2019s new age Kerala dream takes centre stage in New Year message appeared first on Social News XYZ.",
+      "link": "https://www.socialnews.xyz/2026/12/31/cm-satheesans-new-age-kerala-dream-takes-centre-stage-in-new-year-message/",
+      "source": "Social News Xyz",
+      "image": "https://s3.socialnews.xyz/wp-content/uploads/2026/12/31/202612314068225.jpg",
+      "published": "2026-12-31 14:24:54",
+      "category": [
+        "top",
+        "politics",
+        "lifestyle"
+      ],
+      "country": [
+        "india"
       ]
     }
   ]

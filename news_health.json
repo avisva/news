@@ -1,20 +1,36 @@
 {
   "status": "success",
-  "totalResults": 1,
+  "totalResults": 2,
   "results": [
     {
-      "title": "Make 2027 the year you quit smoking, PHA urges as new tobacco laws come into force",
-      "description": "Northern Ireland is set to usher in a smoke-free generation from January 1, as the Public Health Agency urges smokers to make 2027 the year they quit, with free support available across the region",
-      "link": "https://www.irishnews.com/life/health/make-2027-the-year-you-quit-smoking-pha-urges-as-new-tobacco-laws-come-into-force-ENFQJWFNLZH5XLYZ4C5FT3BXLI/",
-      "source": "The Irish News",
-      "image": "https://irishnews-irishnews-prod.web.arc-cdn.net/resizer/PUT7tyiJ04JwP9_N_7Et5t2DXsg=/cloudfront-eu-central-1.images.arcpublishing.com/irishnews/6E27L4XXAVLZXJ6FCMT6GV27ZE.jpg",
-      "published": "2026-12-31 09:46:00",
+      "title": "InvestorNewsBreaks \u2013 Nutriband Inc. (NASDAQ: NTRB) Highlights AVERSA (TM) Issues Shareholder Letter Highlighting 2026 Progress and 2027 Clinical Targets",
+      "description": null,
+      "link": "https://www.financialcontent.com/article/nnwire-2026-12-31-investornewsbreaks-nutriband-inc-nasdaq-ntrb-highlights-aversa-tm-issues-shareholder-letter-highlighting-2026-progress-and-2027-clinical-targets",
+      "source": "Financialcontent",
+      "image": null,
+      "published": "2026-12-31 14:25:00",
       "category": [
         "health",
-        "top"
+        "business"
       ],
       "country": [
-        "united kingdom"
+        "united states of america"
+      ]
+    },
+    {
+      "title": "WHO says household contact of MERS patient in China tests positive",
+      "description": "China confirmed three MERS cases in Urumqi in December, its first since 2015.",
+      "link": "https://www.straitstimes.com/asia/east-asia/who-says-household-contact-of-mers-patient-in-china-tests-positive",
+      "source": "Straitstimes",
+      "image": null,
+      "published": "2026-12-31 14:25:00",
+      "category": [
+        "health",
+        "top",
+        "crime"
+      ],
+      "country": [
+        "singapore"
       ]
     }
   ]

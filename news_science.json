@@ -1,5 +1,22 @@
 {
   "status": "success",
-  "totalResults": 0,
-  "results": []
+  "totalResults": 1,
+  "results": [
+    {
+      "title": "Sanjay Raut Mocks Sharad Pawar Biopic Announcement",
+      "description": "/ Agencies: Shiv Sena (UBT) MP Sanjay Raut has taken a sarcastic swipe at the upcoming biop...",
+      "link": "https://itdcindia.com/sanjay-raut-mocks-sharad-pawar-biopic-announcement/",
+      "source": "Itdc India Epress",
+      "image": "https://itdcindia.com/wp-content/uploads/2027/01/mumbai-1-29.jpg",
+      "published": "2027-01-01 06:43:00",
+      "category": [
+        "top",
+        "politics",
+        "science"
+      ],
+      "country": [
+        "india"
+      ]
+    }
+  ]
 }

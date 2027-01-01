@@ -1,37 +1,5 @@
 {
   "status": "success",
-  "totalResults": 2,
-  "results": [
-    {
-      "title": "InvestorNewsBreaks \u2013 Nutriband Inc. (NASDAQ: NTRB) Highlights AVERSA (TM) Issues Shareholder Letter Highlighting 2026 Progress and 2027 Clinical Targets",
-      "description": null,
-      "link": "https://www.financialcontent.com/article/nnwire-2026-12-31-investornewsbreaks-nutriband-inc-nasdaq-ntrb-highlights-aversa-tm-issues-shareholder-letter-highlighting-2026-progress-and-2027-clinical-targets",
-      "source": "Financialcontent",
-      "image": null,
-      "published": "2026-12-31 14:25:00",
-      "category": [
-        "health",
-        "business"
-      ],
-      "country": [
-        "united states of america"
-      ]
-    },
-    {
-      "title": "WHO says household contact of MERS patient in China tests positive",
-      "description": "China confirmed three MERS cases in Urumqi in December, its first since 2015.",
-      "link": "https://www.straitstimes.com/asia/east-asia/who-says-household-contact-of-mers-patient-in-china-tests-positive",
-      "source": "Straitstimes",
-      "image": null,
-      "published": "2026-12-31 14:25:00",
-      "category": [
-        "health",
-        "top",
-        "crime"
-      ],
-      "country": [
-        "singapore"
-      ]
-    }
-  ]
+  "totalResults": 0,
+  "results": []
 }

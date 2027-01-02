@@ -1,5 +1,49 @@
 {
   "status": "success",
-  "totalResults": 0,
-  "results": []
+  "totalResults": 3,
+  "results": [
+    {
+      "title": "Cloquet entrepreneur finds 'no limits' in metalworking",
+      "description": "Matthew Nickles started Nickle Metalworks from his garage.",
+      "link": "https://www.pinejournal.com/business/cloquet-entrepreneur-finds-no-limits-in-metalworking",
+      "source": "Cloquet Pine Journal",
+      "image": "https://cdn.forumcomm.com/dims4/default/7d11aaf/2147483647/resize/800x/quality/90/?url=https%3A%2F%2Fforum-communications-production-web.s3.us-west-2.amazonaws.com%2Fbrightspot%2F5d%2Ff8%2F67c163264a1bae57539fdbb09b06%2Fimg-0444.jpg",
+      "published": "2027-01-01 12:27:00",
+      "category": [
+        "top",
+        "technology"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "Critics say the new Sam Altman movie, 'Artificial', picks up where The Social Network left off",
+      "description": "One of them is GQ's Josh Svetz, who thinks the new movie is the bleaker of the two. The Social Network at least left some room for redemption, he argues. Artificial, by contrast, seems to suggest \"it's already too late.\" Read Entire Article",
+      "link": "https://www.techspot.com/news/115193-critics-new-sam-altman-movie-artificial-picks-up.html",
+      "source": "Techspot",
+      "image": "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-31-image-36.jpg",
+      "published": "2027-01-01 12:27:00",
+      "category": [
+        "technology"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    },
+    {
+      "title": "What to Expect in Tech in 2027, From AI Economics to Africa\u2019s Digital Future",
+      "description": "Happy New Year to TechBooky readers. The technology industry\u2019s first task in 2027 is not to invent another spectacular promise. It is to show which of the promises made during the AI boom can survive contact with budgets, electricity bills, security requirements and ordinary users. That test will play out differently in Silicon Valley, London, [\u2026] The post What to Expect in Tech in 2027, From AI Economics to Africa\u2019s Digital Future appeared first on TechBooky.",
+      "link": "https://www.techbooky.com/what-to-expect-in-tech-in-2027-from-ai-economics-to-africas-digital-future/",
+      "source": "Techbooky",
+      "image": "https://d1s6vdzy36jczj.cloudfront.net/wp-content/uploads/2027/01/01132109/Shutterstock_1674892390-1.jpg",
+      "published": "2027-01-01 12:26:53",
+      "category": [
+        "technology"
+      ],
+      "country": [
+        "united states of america"
+      ]
+    }
+  ]
 }
